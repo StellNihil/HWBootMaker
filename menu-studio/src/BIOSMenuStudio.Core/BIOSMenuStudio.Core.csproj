@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <AssemblyName>BIOSMenuStudio.Core</AssemblyName>
+    <RootNamespace>BIOSMenuStudio.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\assets\BIOSState\field_map.json" LogicalName="BIOSMenuStudio.Core.field_map.json" />
+  </ItemGroup>
+</Project>

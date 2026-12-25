@@ -1,0 +1,3 @@
+NATIVE_PICKER file dialog_seen=True returned_null_after_cancel=True
+NATIVE_PICKER folder dialog_seen=True returned_null_after_cancel=True
+NATIVE_PICKER_BOTH_OK=True

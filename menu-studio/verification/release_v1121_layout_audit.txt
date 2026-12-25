@@ -1,0 +1,186 @@
+WINDOW_AUDIT target_dip=1262x848 raster_scale=2.00 root_actual=1262.0x848.0 window_client=2524x1697
+CAPTURE w1262-01-guide.png 2524x1696 328274 bytes
+LAYOUT page=w1262/guide root_dip=1262.0x848.0 nodes=53 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+CAPTURE w1262-02-browser-main.png 2524x1696 270884 bytes
+LAYOUT page=w1262/browser-main root_dip=1262.0x848.0 nodes=302 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+CAPTURE w1262-03-browser-inspector.png 2524x1696 406661 bytes
+LAYOUT page=w1262/browser-inspector root_dip=1262.0x848.0 nodes=676 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+CAPTURE w1262-04-generator-top.png 2524x1696 271693 bytes
+LAYOUT page=w1262/generator-top root_dip=1262.0x848.0 nodes=555 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-05-generator-bottom.png 2524x1696 386380 bytes
+LAYOUT page=w1262/generator-bottom root_dip=1262.0x848.0 nodes=555 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-06-generator-usb-warning.png 2524x1696 374674 bytes
+LAYOUT page=w1262/generator-usb-warning root_dip=1262.0x848.0 nodes=557 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-07-history.png 2524x1696 398168 bytes
+LAYOUT page=w1262/history root_dip=1262.0x848.0 nodes=399 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-08-history-all.png 2524x1696 410646 bytes
+LAYOUT page=w1262/history-all root_dip=1262.0x848.0 nodes=496 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-09-default-comparison.png 2524x1696 318182 bytes
+LAYOUT page=w1262/default-comparison root_dip=1262.0x848.0 nodes=1966 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-10-about-tool.png 2524x1696 367022 bytes
+LAYOUT page=w1262/about-tool root_dip=1262.0x848.0 nodes=165 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar_loaded=True avatar_render=62x62 avatar_credit=头像：可灵（Kling）为 DeepSeek 制作 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+CAPTURE w1262-10b-about-thirdparty-license.png 2524x1696 400228 bytes
+ABOUT_LICENSES_SCROLLED vertical_offset=904 scrollable_height=904 outer_content_height=1646
+CAPTURE w1262-10c-about-gpl-module-end.png 2524x1696 436533 bytes
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=904
+INITIATOR_LETTER_BELOW_THRESHOLD clicks=6 count=6 dialog_open=False shown_delta=0
+INITIATOR_LETTER_DIALOG dialog_open=True shown_delta=1 action=showing required_clicks=7 window_seconds=8 title=来自项目发起人的一封信 close=收下这份心意 default=Close primary_empty=True body_chars=287 exact_source_match=True mentions_DeepSeek_V4_1=True mentions_Acend=True mentions_GPL=True signature=True
+CAPTURE w1262-10d-about-initiator-letter-root-underlay.png 2524x1696 436533 bytes
+INITIATOR_LETTER_CLOSED dialog_open=False action=closed shown_total=1
+AUTHOR_WHALE_BELOW_THRESHOLD clicks=8 count=8 overlay_visible=False shown_delta=0
+AUTHOR_WHALE_REVEAL overlay_visible=True shown_delta=1 action=showing required_clicks=9 window_seconds=12 title=一只蓝鲸浮上来换气 close=收下这片海 full_body_loaded=True full_body_render=198x350 avatar_badge_loaded=True avatar_badge_render=68x68 artwork_credit=立绘《大肥鱼原装》高清微调版 · 版权所属：BiliBili@ZipZipPipe　｜　圆形头像由可灵（Kling）为 DeepSeek 制作 ambient_bubbles=24 storyboard_active=True body_chars=446 exact_source_match=True mentions_open_source=True mentions_blue_whale=True mentions_GPL=True
+CAPTURE w1262-10e-author-whale-letter.png 2524x1696 744770 bytes
+LAYOUT page=w1262/author-whale root_dip=1262.0x848.0 nodes=68 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+AUTHOR_WHALE_SCROLL viewport=848 scrollable_height=0 vertical_offset=0
+AUTHOR_WHALE_CLOSED overlay_visible=False action=closed shown_total=1
+ABOUT_BACK visible_after=False browser_visible=True
+LAYOUT_PAGE_DONE w1262
+WINDOW_AUDIT target_dip=1100x760 raster_scale=2.00 root_actual=1100.0x788.5 window_client=2200x1578
+CAPTURE w1100-01-guide.png 2200x1577 299236 bytes
+LAYOUT page=w1100/guide root_dip=1100.0x788.5 nodes=53 viewport_overflow=0 max_right=1100.0 child_beyond_parent=0
+CAPTURE w1100-02-browser-main.png 2200x1577 252052 bytes
+LAYOUT page=w1100/browser-main root_dip=1100.0x788.5 nodes=305 viewport_overflow=0 max_right=1100.0 child_beyond_parent=0
+CAPTURE w1100-03-browser-inspector.png 2200x1577 377007 bytes
+LAYOUT page=w1100/browser-inspector root_dip=1100.0x788.5 nodes=671 viewport_overflow=0 max_right=1100.0 child_beyond_parent=0
+CAPTURE w1100-04-generator-top.png 2200x1577 251140 bytes
+LAYOUT page=w1100/generator-top root_dip=1100.0x788.5 nodes=555 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-05-generator-bottom.png 2200x1577 329524 bytes
+LAYOUT page=w1100/generator-bottom root_dip=1100.0x788.5 nodes=555 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-06-generator-usb-warning.png 2200x1577 340049 bytes
+LAYOUT page=w1100/generator-usb-warning root_dip=1100.0x788.5 nodes=557 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-07-history.png 2200x1577 372904 bytes
+LAYOUT page=w1100/history root_dip=1100.0x788.5 nodes=399 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-08-history-all.png 2200x1577 369868 bytes
+LAYOUT page=w1100/history-all root_dip=1100.0x788.5 nodes=496 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-09-default-comparison.png 2200x1577 306753 bytes
+LAYOUT page=w1100/default-comparison root_dip=1100.0x788.5 nodes=1966 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-10-about-tool.png 2200x1577 331145 bytes
+LAYOUT page=w1100/about-tool root_dip=1100.0x788.5 nodes=165 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar_loaded=True avatar_render=62x62 avatar_credit=头像：可灵（Kling）为 DeepSeek 制作 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+CAPTURE w1100-10b-about-thirdparty-license.png 2200x1577 388591 bytes
+ABOUT_LICENSES_SCROLLED vertical_offset=981 scrollable_height=981 outer_content_height=1664
+CAPTURE w1100-10c-about-gpl-module-end.png 2200x1577 388591 bytes
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=981
+ABOUT_BACK visible_after=False browser_visible=True
+LAYOUT_PAGE_DONE w1100
+WINDOW_AUDIT target_dip=1024x720 raster_scale=2.00 root_actual=1024.0x748.5 window_client=2048x1498
+CAPTURE w1024-01-guide.png 2048x1497 283698 bytes
+LAYOUT page=w1024/guide root_dip=1024.0x748.5 nodes=53 viewport_overflow=0 max_right=1024.0 child_beyond_parent=0
+CAPTURE w1024-02-browser-main.png 2048x1497 256064 bytes
+LAYOUT page=w1024/browser-main root_dip=1024.0x748.5 nodes=321 viewport_overflow=0 max_right=1024.0 child_beyond_parent=0
+CAPTURE w1024-03-browser-inspector.png 2048x1497 365828 bytes
+LAYOUT page=w1024/browser-inspector root_dip=1024.0x748.5 nodes=663 viewport_overflow=0 max_right=1024.0 child_beyond_parent=0
+CAPTURE w1024-04-generator-top.png 2048x1497 236406 bytes
+LAYOUT page=w1024/generator-top root_dip=1024.0x748.5 nodes=571 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-05-generator-bottom.png 2048x1497 324902 bytes
+LAYOUT page=w1024/generator-bottom root_dip=1024.0x748.5 nodes=571 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-06-generator-usb-warning.png 2048x1497 303623 bytes
+LAYOUT page=w1024/generator-usb-warning root_dip=1024.0x748.5 nodes=573 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-07-history.png 2048x1497 359208 bytes
+LAYOUT page=w1024/history root_dip=1024.0x748.5 nodes=399 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-08-history-all.png 2048x1497 357904 bytes
+LAYOUT page=w1024/history-all root_dip=1024.0x748.5 nodes=496 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-09-default-comparison.png 2048x1497 284705 bytes
+LAYOUT page=w1024/default-comparison root_dip=1024.0x748.5 nodes=1966 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-10-about-tool.png 2048x1497 308912 bytes
+LAYOUT page=w1024/about-tool root_dip=1024.0x748.5 nodes=165 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar_loaded=True avatar_render=62x62 avatar_credit=头像：可灵（Kling）为 DeepSeek 制作 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+CAPTURE w1024-10b-about-thirdparty-license.png 2048x1497 361175 bytes
+ABOUT_LICENSES_SCROLLED vertical_offset=1076 scrollable_height=1076 outer_content_height=1718
+CAPTURE w1024-10c-about-gpl-module-end.png 2048x1497 360735 bytes
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1076
+ABOUT_BACK visible_after=False browser_visible=True
+LAYOUT_PAGE_DONE w1024
+WINDOW_AUDIT target_dip=960x700 raster_scale=2.00 root_actual=960.0x728.5 window_client=1920x1458
+CAPTURE w960-01-guide.png 1920x1457 270858 bytes
+LAYOUT page=w960/guide root_dip=960.0x728.5 nodes=53 viewport_overflow=0 max_right=960.0 child_beyond_parent=0
+CAPTURE w960-02-browser-main.png 1920x1457 230287 bytes
+LAYOUT page=w960/browser-main root_dip=960.0x728.5 nodes=321 viewport_overflow=0 max_right=960.0 child_beyond_parent=0
+CAPTURE w960-03-browser-inspector.png 1920x1457 326562 bytes
+LAYOUT page=w960/browser-inspector root_dip=960.0x728.5 nodes=632 viewport_overflow=0 max_right=960.0 child_beyond_parent=0
+CAPTURE w960-04-generator-top.png 1920x1457 223083 bytes
+LAYOUT page=w960/generator-top root_dip=960.0x728.5 nodes=571 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-05-generator-bottom.png 1920x1457 301502 bytes
+LAYOUT page=w960/generator-bottom root_dip=960.0x728.5 nodes=571 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-06-generator-usb-warning.png 1920x1457 295924 bytes
+LAYOUT page=w960/generator-usb-warning root_dip=960.0x728.5 nodes=573 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-07-history.png 1920x1457 338413 bytes
+LAYOUT page=w960/history root_dip=960.0x728.5 nodes=415 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-08-history-all.png 1920x1457 341771 bytes
+LAYOUT page=w960/history-all root_dip=960.0x728.5 nodes=512 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-09-default-comparison.png 1920x1457 278295 bytes
+LAYOUT page=w960/default-comparison root_dip=960.0x728.5 nodes=1982 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-10-about-tool.png 1920x1457 291254 bytes
+LAYOUT page=w960/about-tool root_dip=960.0x728.5 nodes=181 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar_loaded=True avatar_render=62x62 avatar_credit=头像：可灵（Kling）为 DeepSeek 制作 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+CAPTURE w960-10b-about-thirdparty-license.png 1920x1457 334661 bytes
+ABOUT_LICENSES_SCROLLED vertical_offset=1132 scrollable_height=1132 outer_content_height=1754
+CAPTURE w960-10c-about-gpl-module-end.png 1920x1457 334130 bytes
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1132
+ABOUT_BACK visible_after=False browser_visible=True
+LAYOUT_PAGE_DONE w960
+WINDOW_AUDIT target_dip=900x680 raster_scale=2.00 root_actual=900.0x708.5 window_client=1800x1418
+CAPTURE w900-01-guide.png 1800x1417 264394 bytes
+LAYOUT page=w900/guide root_dip=900.0x708.5 nodes=53 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+CAPTURE w900-02-browser-main.png 1800x1417 226226 bytes
+LAYOUT page=w900/browser-main root_dip=900.0x708.5 nodes=337 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+CAPTURE w900-03-browser-inspector.png 1800x1417 310550 bytes
+LAYOUT page=w900/browser-inspector root_dip=900.0x708.5 nodes=657 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+CAPTURE w900-04-generator-top.png 1800x1417 217410 bytes
+LAYOUT page=w900/generator-top root_dip=900.0x708.5 nodes=571 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-05-generator-bottom.png 1800x1417 264929 bytes
+LAYOUT page=w900/generator-bottom root_dip=900.0x708.5 nodes=571 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-06-generator-usb-warning.png 1800x1417 261337 bytes
+LAYOUT page=w900/generator-usb-warning root_dip=900.0x708.5 nodes=573 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-07-history.png 1800x1417 320956 bytes
+LAYOUT page=w900/history root_dip=900.0x708.5 nodes=415 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-08-history-all.png 1800x1417 328525 bytes
+LAYOUT page=w900/history-all root_dip=900.0x708.5 nodes=512 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-09-default-comparison.png 1800x1417 257920 bytes
+LAYOUT page=w900/default-comparison root_dip=900.0x708.5 nodes=1982 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-10-about-tool.png 1800x1417 280077 bytes
+LAYOUT page=w900/about-tool root_dip=900.0x708.5 nodes=181 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar_loaded=True avatar_render=62x62 avatar_credit=头像：可灵（Kling）为 DeepSeek 制作 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+CAPTURE w900-10b-about-thirdparty-license.png 1800x1417 338147 bytes
+ABOUT_LICENSES_SCROLLED vertical_offset=1156 scrollable_height=1156 outer_content_height=1758
+CAPTURE w900-10c-about-gpl-module-end.png 1800x1417 353636 bytes
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1156
+AUTHOR_WHALE_BELOW_THRESHOLD clicks=8 count=8 overlay_visible=False shown_delta=0
+AUTHOR_WHALE_REVEAL overlay_visible=True shown_delta=1 action=showing required_clicks=9 window_seconds=12 title=一只蓝鲸浮上来换气 close=收下这片海 full_body_loaded=True full_body_render=198x350 avatar_badge_loaded=True avatar_badge_render=68x68 artwork_credit=立绘《大肥鱼原装》高清微调版 · 版权所属：BiliBili@ZipZipPipe　｜　圆形头像由可灵（Kling）为 DeepSeek 制作 ambient_bubbles=24 storyboard_active=True body_chars=446 exact_source_match=True mentions_open_source=True mentions_blue_whale=True mentions_GPL=True
+CAPTURE w900-10e-author-whale-letter.png 1800x1417 685937 bytes
+LAYOUT page=w900/author-whale root_dip=900.0x708.5 nodes=87 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+AUTHOR_WHALE_SCROLL viewport=708 scrollable_height=164 vertical_offset=0
+CAPTURE w900-10f-author-whale-letter-bottom.png 1800x1417 673046 bytes
+AUTHOR_WHALE_CLOSED overlay_visible=False action=closed shown_total=2
+ABOUT_BACK visible_after=False browser_visible=True
+LAYOUT_PAGE_DONE w900
+WINDOW_AUDIT target_dip=860x640 raster_scale=2.00 root_actual=887.0x668.5 window_client=1774x1338
+CAPTURE w860-01-guide.png 1774x1337 250416 bytes
+LAYOUT page=w860/guide root_dip=887.0x668.5 nodes=53 viewport_overflow=0 max_right=887.0 child_beyond_parent=0
+CAPTURE w860-02-browser-main.png 1774x1337 217811 bytes
+LAYOUT page=w860/browser-main root_dip=887.0x668.5 nodes=337 viewport_overflow=0 max_right=887.0 child_beyond_parent=0
+CAPTURE w860-03-browser-inspector.png 1774x1337 294739 bytes
+LAYOUT page=w860/browser-inspector root_dip=887.0x668.5 nodes=626 viewport_overflow=0 max_right=887.0 child_beyond_parent=0
+CAPTURE w860-04-generator-top.png 1774x1337 195420 bytes
+LAYOUT page=w860/generator-top root_dip=887.0x668.5 nodes=571 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-05-generator-bottom.png 1774x1337 246995 bytes
+LAYOUT page=w860/generator-bottom root_dip=887.0x668.5 nodes=571 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-06-generator-usb-warning.png 1774x1337 254359 bytes
+LAYOUT page=w860/generator-usb-warning root_dip=887.0x668.5 nodes=573 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-07-history.png 1774x1337 308356 bytes
+LAYOUT page=w860/history root_dip=887.0x668.5 nodes=415 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-08-history-all.png 1774x1337 306773 bytes
+LAYOUT page=w860/history-all root_dip=887.0x668.5 nodes=512 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-09-default-comparison.png 1774x1337 254976 bytes
+LAYOUT page=w860/default-comparison root_dip=887.0x668.5 nodes=1982 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-10-about-tool.png 1774x1337 257782 bytes
+LAYOUT page=w860/about-tool root_dip=887.0x668.5 nodes=181 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar_loaded=True avatar_render=62x62 avatar_credit=头像：可灵（Kling）为 DeepSeek 制作 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+CAPTURE w860-10b-about-thirdparty-license.png 1774x1337 316090 bytes
+ABOUT_LICENSES_SCROLLED vertical_offset=1196 scrollable_height=1196 outer_content_height=1758
+CAPTURE w860-10c-about-gpl-module-end.png 1774x1337 316899 bytes
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1196
+ABOUT_BACK visible_after=False browser_visible=True
+LAYOUT_PAGE_DONE w860
+LAYOUT_AUDIT_OK

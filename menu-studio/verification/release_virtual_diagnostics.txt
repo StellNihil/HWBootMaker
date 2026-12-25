@@ -1,0 +1,7 @@
+source=VirtualDemo_BIOS_1.0.vbios.json virtual=True formsets=6
+CAPTURE 01-virtual-main.png 2520x1584 501565 bytes
+CAPTURE 02-virtual-advanced.png 2520x1584 476721 bytes
+virtual_sim_mode=Performance simulated_count=1
+CAPTURE 03-virtual-power-simulated.png 2520x1584 463601 bytes
+CAPTURE 04-virtual-hidden-formset.png 2520x1584 493549 bytes
+DIAGNOSTICS_OK

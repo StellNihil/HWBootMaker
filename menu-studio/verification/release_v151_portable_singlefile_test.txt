@@ -1,0 +1,38 @@
+BIOS Menu Studio v1.5.1 — portable single-file (clean EXE, adjacent data only)
+--- final single EXE ---
+outer_exe_bytes=107325952
+outer_exe_sha256=75880BB2721C1295E34A4C3102E0CACCCEFF820B6F6D164A2D0162F5BCE83B2A
+outer_file_version=1.5.1.0
+outer_product=1.5.1-portable-single-file-win11
+outer_manifest_asInvoker=True
+outer_manifest_requireAdministrator=False
+--- embedded inner runtime ---
+inner_exe_bytes=293376
+inner_exe_sha256=2471CBFAEAAADF69738EB95F675D1BBFE0E750BC96D0963B2EF49C4372A81554
+inner_file_version=1.5.1.0
+inner_product=1.5.1-responsive-layout-constraints
+inner_manifest_requireAdministrator=True
+inner_manifest_asInvoker=False
+payload_zip_bytes=107300292
+payload_zip_sha256=EC6B8236EF1F92BFE2184ADF4F05D14447DFB3B90062C85ED265C1A365A463FD
+payload_entry_count=512
+--- same-source LAUNCHER_TEST build ---
+test_variant_exe_bytes=107312128
+test_variant_exe_sha256=B50DCC8F65FF4DD68F893CA73AFCB5ECD6CDAF4CA6C97B98106A9CBFC51A2EDC
+win10_simulated_build=19045
+win10_policy_exit_code=86
+adjacent_BIOSMenuStudio_Data_after_win10=False
+win11_actual_embedded_payload_extract_exit=0
+first_prepare_wall_seconds=3.4 (cold; observations vary with Defender scanning)
+extracted_runtime_version=v1.5.1
+extracted_runtime_files=513 (512 runtime + marker)
+extracted_all_key_binary_hashes_match_publish=True
+adjacent_data_top_entries=Runtime, Workspace
+workspace_created_adjacent=True
+second_prepare_cache_exit=0 wall_ms=144
+second_prepare_runtime_files_still=513
+--- no system-drive locations ---
+program_files_BIOSMenuStudio_exists=False
+localappdata_HWBootMaker_MenuStudio_exists=False
+--- boundary ---
+actual_interactive_UAC_launch_of_final_outer_not_executed_in_automation=True

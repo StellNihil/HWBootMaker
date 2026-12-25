@@ -1,0 +1,140 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+IMPORT_FOLDER folder=E:\ added=1 skipped_duplicates=0 total_events=10 total_changes=29 warnings=0
+EVENT id=log-38295a1e28ab7c48 captured=2026-12-25T08:25:14.0000000+00:00 label=2026-12-25 16:25
+  srep has=False version= applied=False summary= patches=
+  launcher has=False version= flow= summary=
+  state has=True status=原始变量已读取（目录格式无 PAK CRC） kind=BIOSSTATE 原始变量目录 mode=manual/raw-folder reader=BIOSStateReader v1.0 summary=BIOSStateReader v1.0	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=0 raw_changed_names=
+  baseline=True previous= changes=0 snapshot_sha=278384FA1237965869E6716B9D48C42A57B0FF0183AFFB184F8EDC8D94931541
+EVENT id=log-03605ef7beff9c76 captured=2026-12-25T09:19:58.0000000+00:00 label=2026-12-25 17:19
+  srep has=False version= applied=False summary= patches=
+  launcher has=False version= flow= summary=
+  state has=True status=原始变量已读取（目录格式无 PAK CRC） kind=BIOSSTATE 原始变量目录 mode=manual/raw-folder reader=BIOSStateReader v1.0 summary=BIOSStateReader v1.0	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=4 raw_changed_names=Setup,CpuSetup,SaSetup,SiSetup
+  baseline=False previous=2026-12-25 16:25 changes=22 snapshot_sha=A30C6A1C05A02B40A37A200041494121D2DDB5749C5A7F4D12E4FAEB5ADF79A8
+  CHANGE Advanced › ACPI Table/Features Control › ACPI Settings › PCI Delay Optimization :: PCI Delay Optimization | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › GT VR Settings › VR Current Limit :: VR Current Limit | 220 (raw=220) -> 600 (raw=600)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › GT VR Settings › TDC Current Limit :: TDC Current Limit | 300 (raw=300) -> 600 (raw=600)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › GT VR Settings › TDC Time Window :: TDC Time Window | 1 sec (raw=1000) (raw=1000) -> 20 sec (raw=20000) (raw=20000)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › RFI Settings › RFI Spread Spectrum :: RFI Spread Spectrum | 1.5% (raw=8) (raw=8) -> 0.5% (raw=0) (raw=0)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Configurable TDP Boot Mode :: Configurable TDP Boot Mode | Nominal (raw=0) (raw=0) -> Level1 (raw=1) (raw=1)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 :: Power Limit 1 | 35000（35.000 W） (raw=35000) -> 45000（45.000 W） (raw=45000)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 :: Power Limit 1 | 55625（55.625 W） (raw=55625) -> 60000（60.000 W） (raw=60000)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 Time Window :: Power Limit 1 Time Window | 40 (raw=40) (raw=40) -> 28 (raw=28) (raw=28)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 Time Window :: Power Limit 1 Time Window | 128 (raw=128) (raw=128) -> 40 (raw=40) (raw=40)
+  CHANGE Advanced › Memory Configuration › Safe Mode Support :: Safe Mode Support | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › System Agent (SA) Configuration › Control Iommu Pre-boot Behavior :: Control Iommu Pre-boot Behavior | Disable IOMMU (raw=0) (raw=0) -> Enable IOMMU during boot (raw=1) (raw=1)
+  CHANGE Advanced › System Agent (SA) Configuration › Graphics Configuration › Aperture Size :: Aperture Size | 256MB (raw=1) (raw=1) -> 512MB (raw=3) (raw=3)
+  CHANGE Advanced › Memory Configuration › Memory Training Algorithms › SenseAmp Offset Training :: SenseAmp Offset Training | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Memory Configuration › Memory Training Algorithms › Read MPR Training :: Read MPR Training | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Memory Configuration › Memory Training Algorithms › DIMM RON Training* :: DIMM RON Training* | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Memory Configuration › Memory Training Algorithms › Vddq Training :: Vddq Training | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › PCIE Configuration › IMR Configuration › PCIe RP Location for IMR :: PCIe RP Location for IMR | 0 (raw=0) -> PCH PCIE (raw=1) (raw=1)
+  CHANGE Advanced › Platform Settings › Charging Method :: Charging Method | Fast Charging (raw=1) (raw=1) -> Normal Charging (raw=0) (raw=0)
+  CHANGE Advanced › Platform Settings › Enable PowerMeter :: Enable PowerMeter | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Platform Settings › TCSS Platform Setting › Type C retimer TX Compliance Mode :: Type C retimer TX Compliance Mode | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Platform Settings › TCSS Platform Setting › Thunderbolt(TM) Configuration › Integrated Thunderbolt(TM) Configuration › Os Native Resource Balance :: Os Native Resource Balance | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+EVENT id=log-d1c201b82b4435d7 captured=2026-12-25T09:48:32.0000000+00:00 label=2026-12-25 17:48
+  srep has=False version= applied=False summary= patches=
+  launcher has=True version=BioToolLauncher v1.2 flow=diagnostic summary=已记录启动器诊断
+  highlight [child] collector target=\EFI\BOOT\BIOSSTATE.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x00000000390F9F98
+  state has=True status=原始变量已读取（目录格式无 PAK CRC） kind=BIOSSTATE 原始变量目录 mode=manual/raw-folder reader=BIOSStateReader v1.0 summary=BIOSStateReader v1.0	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=0 raw_changed_names=
+  baseline=False previous=2026-12-25 17:19 changes=0 snapshot_sha=1B30E9E58B5063FB35E16C434179AACA3921CEC1564165800EBC52B17508A3B5
+EVENT id=log-e93962b6a829a5cd captured=2026-12-25T09:58:18.0000000+00:00 label=2026-12-25 17:58
+  srep has=True version=0.1.4c applied=True summary=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 patches=SetupUtilityApp @ 0x2D5DC
+  launcher has=True version=BioToolLauncher v1.2 flow=diagnostic summary=已记录启动器诊断
+  highlight [child] collector target=\EFI\BOOT\BIOSSTATE.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x00000000392BDC18
+  state has=True status=原始变量已读取（目录格式无 PAK CRC） kind=BIOSSTATE 原始变量目录 mode=manual/raw-folder reader=BIOSStateReader v1.0 summary=BIOSStateReader v1.0	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=2 raw_changed_names=Setup,PchSetup
+  baseline=False previous=2026-12-25 17:48 changes=2 snapshot_sha=DDAEBDB76A272D69ECDEEFE4C24A1C50B8B5967B6E09F813F3A8E5AF540D6EC8
+  CHANGE Advanced › PCH-IO Configuration › Legacy IO Low Latency :: Legacy IO Low Latency | Disabled (raw=0) (raw=0) -> Enabled (raw=1) (raw=1)
+  CHANGE Advanced › Platform Settings › TCSS Platform Setting › Type C retimer TX Compliance Mode :: Type C retimer TX Compliance Mode | Enabled (raw=1) (raw=1) -> Disabled (raw=0) (raw=0)
+EVENT id=log-e6b5996805415de2 captured=2026-12-25T11:31:04.0000000+00:00 label=2026-12-25 19:31
+  srep has=False version= applied=False summary= patches=
+  launcher has=True version=BioToolLauncher v2.1-auto flow=collector_launched summary=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功
+  highlight [auto] PENDING MARKER FOUND: AUTOGRAB_PENDING v2.0 bootnext=0
+  highlight [auto] launching read-only collector automatically
+  highlight [child] collector target=\EFI\BOOT\BIOSSTATE.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x0000000039102498
+  state has=True status=原始变量已读取（目录格式无 PAK CRC） kind=BIOSSTATE 原始变量目录 mode=manual/raw-folder reader=BIOSStateReader v1.0 summary=BIOSStateReader v1.0	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=1 raw_changed_names=CpuSetup
+  baseline=False previous=2026-12-25 17:58 changes=3 snapshot_sha=C9447F664F593C2266C450249ACFCD0AF6329106348E4093895C56F48AED9199
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 :: Power Limit 1 | 60000（60.000 W） (raw=60000) -> 55000（55.000 W） (raw=55000)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › ConfigTDP Turbo Activation Ratio :: ConfigTDP Turbo Activation Ratio | 0 (raw=0) -> 26 (raw=26)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › ConfigTDP Turbo Activation Ratio :: ConfigTDP Turbo Activation Ratio | 0 (raw=0) -> 33 (raw=33)
+EVENT id=log-814354b14889174e captured=2026-12-25T11:54:18.0000000+00:00 label=2026-12-25 19:54
+  srep has=True version=0.1.4c applied=True summary=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 patches=SetupUtilityApp @ 0x2D5DC
+  launcher has=True version=BioToolLauncher v2.3-auto flow=collector_launched summary=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功
+  highlight [auto] PENDING MARKER FOUND: AUTOGRAB_PENDING v2.3 bootnext=1
+  highlight [auto] launching read-only collector automatically
+  highlight [child] collector target=\EFI\BOOT\BIOSSTATE.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x0000000038D6DA18
+  state has=True status=原始变量已读取（目录格式无 PAK CRC） kind=BIOSSTATE 原始变量目录 mode=manual/raw-folder reader=BIOSStateReader v1.1-progress summary=BIOSStateReader v1.1-progress	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=0 raw_changed_names=
+  baseline=False previous=2026-12-25 19:31 changes=0 snapshot_sha=C9E6CBB45BA2C5B0D54F6CCD41ABFFABFEF61E50E4F746985A1360BB63AC27CF
+EVENT id=log-6008591bf1878185 captured=2026-12-25T13:08:26.0000000+00:00 label=2026-12-25 21:08
+  srep has=True version=0.1.4c applied=True summary=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 patches=SetupUtilityApp @ 0x2D5DC
+  launcher has=True version=BioToolLauncher v3.0-auto flow=collector_launched summary=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功
+  highlight [auto] arming automatic post-save capture
+  highlight [auto] One-shot BootNext successfully armed
+  highlight [child] SREP/Setup target=\EFI\BOOT\SREP.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x00000000392BD718
+  highlight [auto] PENDING MARKER FOUND: AUTOGRAB_PENDING v2.3 bootnext=1
+  highlight [auto] launching read-only collector automatically
+  highlight [child] auto-collector target=\EFI\BOOT\BIOSAUTO.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x0000000038D6DA98
+  state has=True status=PAK CRC32 通过 · 20 条载荷 kind=BIOSSTATE.PAK mode=auto-cold-restart reader=BIOSStateReader v3.0-auto summary=BIOSStateReader v3.0-auto	read-only	GetVariable only	firmware_revision=0x00010015
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=0 raw_changed_names=
+  baseline=False previous=2026-12-25 19:54 changes=0 snapshot_sha=9A83BAC2CE32A22049C93A7557F877E7ED8A6A550A977DBE8AA95F8E3A570C33
+EVENT id=log-d756d0154d8c9566 captured=2026-12-25T13:21:34.0000000+00:00 label=2026-12-25 21:21
+  srep has=True version=0.1.4c applied=True summary=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 patches=SetupUtilityApp @ 0x2D5DC
+  launcher has=True version=BioToolLauncher v3.1-auto flow=collector_launched summary=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功
+  highlight [auto] arming automatic post-save capture
+  highlight [auto] One-shot BootNext successfully armed
+  highlight [child] SREP/Setup target=\EFI\BOOT\SREP.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x00000000392BD718
+  highlight [auto] PENDING MARKER FOUND: AUTOGRAB_PENDING v3.1 bootnext=1
+  highlight [auto] launching read-only collector automatically
+  highlight [child] auto-collector target=\EFI\BOOT\BIOSAUTO.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x0000000038A23C98
+  state has=True status=PAK CRC32 通过 · 20 条载荷 kind=BIOSSTATE.PAK mode=auto-cold-restart reader=BIOSStateReader v3.1-auto summary=BIOSStateReader v3.1-auto	read-only	GetVariable only	firmware_revision=0x00010015	ui=gop	reason=0x00000000	selected_mode=0x00000000	width=0x000009D8	height=0x00000690
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=0 raw_changed_names=
+  baseline=False previous=2026-12-25 21:08 changes=0 snapshot_sha=DF23969DB5F7DE7B1EEEDF29DF3AD99E3105E1859DDD309AE8338AEEF51F4709
+EVENT id=log-f860d42a9301c12c captured=2026-12-25T13:36:46.0000000+00:00 label=2026-12-25 21:36
+  srep has=True version=0.1.4c applied=True summary=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 patches=SetupUtilityApp @ 0x2D5DC
+  launcher has=True version=BioToolLauncher v3.1-auto flow=collector_launched summary=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功
+  highlight [auto] arming automatic post-save capture
+  highlight [auto] One-shot BootNext successfully armed
+  highlight [child] SREP/Setup target=\EFI\BOOT\SREP.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x00000000390F9D98
+  highlight [auto] PENDING MARKER FOUND: AUTOGRAB_PENDING v3.1 bootnext=1
+  highlight [auto] launching read-only collector automatically
+  highlight [child] auto-collector target=\EFI\BOOT\BIOSAUTO.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x0000000038D6D518
+  state has=True status=PAK CRC32 通过 · 20 条载荷 kind=BIOSSTATE.PAK mode=auto-cold-restart reader=BIOSStateReader v3.1-auto summary=BIOSStateReader v3.1-auto	read-only	GetVariable only	firmware_revision=0x00010015	ui=gop	reason=0x00000000	selected_mode=0x00000000	width=0x000009D8	height=0x00000690
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=0 raw_changed_names=
+  baseline=False previous=2026-12-25 21:21 changes=0 snapshot_sha=6C363502B1AA104DE31BA282048EA1213211B4F169746F7FBA3B8F1F492D1C86
+EVENT id=log-f068ed77b66a8e58 captured=2026-12-25T19:29:52.0000000+00:00 label=2026-12-26 03:29
+  srep has=True version=0.1.4c applied=True summary=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 patches=SetupUtilityApp @ 0x2D5DC
+  launcher has=True version=BioToolLauncher v3.1-auto flow=collector_launched summary=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功
+  highlight [auto] arming automatic post-save capture
+  highlight [auto] One-shot BootNext successfully armed
+  highlight [child] SREP/Setup target=\EFI\BOOT\SREP.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x00000000390EFA98
+  highlight [auto] PENDING MARKER FOUND: AUTOGRAB_PENDING v3.1 bootnext=1
+  highlight [auto] launching read-only collector automatically
+  highlight [child] auto-collector target=\EFI\BOOT\BIOSAUTO.EFI
+  highlight [ok] LoadImage status=0x0000000000000000 handle=0x0000000038D6D518
+  state has=True status=PAK CRC32 通过 · 20 条载荷 kind=BIOSSTATE.PAK mode=auto-cold-restart reader=BIOSStateReader v3.1-auto summary=BIOSStateReader v3.1-auto	read-only	GetVariable only	firmware_revision=0x00010015	ui=gop	reason=0x00000000	selected_mode=0x00000000	width=0x000009D8	height=0x00000690
+  vars=18/22 decoded_fields=4117 mapped=4117 map_hits=72 raw_changed_vars=1 raw_changed_names=CpuSetup
+  baseline=False previous=2026-12-25 21:36 changes=2 snapshot_sha=917758D6568510CB4697C61BBB812C767ACD48161BC4143AD43C6EF6B84214FC
+  CHANGE Advanced › CPU Configuration › CPU Flex Ratio Settings :: CPU Flex Ratio Settings | 20 (raw=20) -> 30 (raw=30)
+  CHANGE Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Configurable TDP Boot Mode :: Configurable TDP Boot Mode | Level1 (raw=1) (raw=1) -> Nominal (raw=0) (raw=0)
+LATEST_SNAPSHOT id=log-f068ed77b66a8e58 captured=2026-12-25T19:29:52.0000000+00:00 source=BIOSSTATE.PAK/BIOSSTATE.PAK rev=0x00010015 vars=22 fields=4117 with_default=3803 no_default=314 same_default=3609 differs_default=194
+  FIELD ConfigTDP Level1 Power Limit 1: default=0（默认/不覆盖或 AUTO；不是无限） (raw=0) current=55000（55.000 W） (raw=55000) matches=False
+  FIELD Hyper-Threading: default=Enabled (raw=1) (raw=1) current=Disabled (raw=0) (raw=0) matches=False
+  FIELD Configurable TDP Boot Mode: default=Nominal (raw=0) (raw=0) current=Nominal (raw=0) (raw=0) matches=True
+  FIELD Charging Method: default=Normal Charging (raw=0) (raw=0) current=Normal Charging (raw=0) (raw=0) matches=True

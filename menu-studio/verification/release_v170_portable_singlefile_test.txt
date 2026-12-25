@@ -1,0 +1,39 @@
+BIOS Menu Studio v1.7.0 — portable single-file (clean EXE, adjacent data only)
+--- final single EXE ---
+outer_exe_bytes=107338240
+outer_exe_sha256=9F71AE3E45394BAB9FCBD36CD11913BCA63D75677D48530368B48C63B75EF75A
+outer_file_version=1.7.0.0
+outer_product=1.7.0-portable-single-file-win11
+outer_manifest_asInvoker=True
+outer_manifest_requireAdministrator=False
+--- embedded inner runtime ---
+inner_exe_bytes=293376
+inner_exe_sha256=06BF3A48F9B0C848AE97104C443694B2DD1EEF53F9FBE659B02607C6A9701731
+inner_file_version=1.7.0.0
+inner_product=1.7.0-about-mit-license-deepseek
+inner_manifest_requireAdministrator=True
+inner_manifest_asInvoker=False
+payload_zip_bytes=107312616
+payload_zip_sha256=53E60226CB957E8586C339D12E48379477C2303EFD5DEB60F26573B1A727AF56
+payload_entry_count=512
+--- same-source LAUNCHER_TEST build ---
+test_variant_exe_bytes=107324416
+test_variant_exe_sha256=EBF434FD72AA5FC55D8F1DA42676304F25040721826F44CED8D152B00C9047FA
+win10_simulated_build=19045
+win10_policy_exit_code=86
+adjacent_BIOSMenuStudio_Data_after_win10=False
+win11_actual_embedded_payload_extract_exit=0
+cold_prepare_wall_ms=4264
+extracted_runtime_version=v1.7.0
+extracted_runtime_files=513 (512 runtime + marker)
+extracted_all_key_binary_hashes_match_publish=True
+adjacent_data_top_entries=Runtime, Workspace
+workspace_created_adjacent=True
+cached_prepare_exit=0 wall_ms=152
+cached_prepare_runtime_files_still=513
+launcher_test_error_log_exists=False
+--- no system-drive locations ---
+program_files_BIOSMenuStudio_exists=False
+localappdata_HWBootMaker_MenuStudio_exists=False
+--- boundary ---
+actual_interactive_UAC_launch_of_final_outer_not_executed_in_automation=True

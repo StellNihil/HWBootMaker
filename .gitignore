@@ -1,0 +1,39 @@
+# HWBootMaker / BIOS Menu Studio
+# 只追踪源码、文档和构建所需的固定资源；生成物与测试数据不进入 Git。
+
+# 本机工具链、下载缓存与临时环境
+/.buildtools/
+/.venv/
+/.vs/
+
+# 构建产物
+build/
+dist/
+publish/
+bin/
+obj/
+__pycache__/
+*.py[cod]
+*.user
+*.suo
+TestResults/
+
+# 根目录下的大型测试包与解包结果
+/final_test_v*/
+/final_test_v*.zip*
+/release/
+/tests/
+/winui/tests/
+
+# menu-studio：大量测试工作区、真实固件镜像和截图证据留在本机
+/menu-studio/tests/*
+!/menu-studio/tests/AnalyzerHarness/
+!/menu-studio/tests/NativePickerProbe/
+/menu-studio/verification/**/*.png
+/menu-studio/verification/**/*.xml
+/menu-studio/verification/**/*.log
+
+# 本地编辑器/系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini

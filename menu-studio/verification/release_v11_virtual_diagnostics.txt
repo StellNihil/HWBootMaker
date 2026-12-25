@@ -1,0 +1,13 @@
+source= virtual= formsets=
+FIRST_RUN_GUIDE_VISIBLE=true guide_completed_before=False
+CAPTURE 00-guide-first-run.png 2520x1584 323398 bytes
+GUIDE_DISMISSED_VIA_VIRTUAL_DEMO guide_completed_after=True selected_virtual=True
+CAPTURE 01-virtual-main.png 2520x1584 305770 bytes
+CAPTURE 02-virtual-advanced.png 2520x1584 268879 bytes
+virtual_sim_mode=Performance simulated_count=1 inspector_tech_collapsed=True
+CAPTURE 03-virtual-power-simulated.png 2520x1584 340385 bytes
+hidden_tab_auto_expanded=True inspector_closed_for_navigation=True
+CAPTURE 04-virtual-hidden-formset.png 2520x1584 269790 bytes
+DELETE_MANAGED_RECORD removed_from_library=True managed_dir_removed=True source_asset_still_exists=True
+GUIDE_COMPLETED_FINAL=True
+DIAGNOSTICS_OK

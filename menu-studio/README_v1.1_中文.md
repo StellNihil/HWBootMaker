@@ -1,0 +1,90 @@
+# BIOS Menu Studio v1.1.0
+
+原生 WinUI 3 的 BIOS 菜单浏览器，同时能从真实升级固件生成可启动的 EFI 与 SREP 配置。
+
+![真实1.15生成Full套件](docs/screenshots/09-generated-full-efi-config.png)
+
+## 使用
+
+1. 解压后运行 `BIOSMenuStudio.exe`，保留整个文件夹。
+2. 首次启动进入简短引导。选择“导入 BIOS 并开始”或“先浏览虚拟 BIOS 演示”。
+3. 导入真实固件后：
+   - 中央直接显示真实页签、子菜单与设置值；
+   - 点击设置项才按需打开右侧详情，技术详情默认折叠；
+   - 点击顶部 **生成 EFI / 配置**，选择候选和模式，生成到该源独立 `outputs` 目录。
+4. 右键左侧源记录可删除。只删除本应用管理的快照、菜单、生成输出和模拟状态，不删除原始文件。
+
+## 界面
+
+- **主区优先**：侧栏收窄至244，检查器只在点击设置项时覆盖显示，不再挤压中央菜单。
+- **隐藏不碍眼**：固件表隐藏的 FormSet 默认收起，需要时点击“显示固件内隐藏菜单”；变量偏移、条件表达式、IFR 来源放在“显示技术详情”里。
+- **真实导航**：点击 Ref 子菜单进入下一级，支持面包屑与返回；搜索可直接定位全部页面中的设置（含隐藏 FormSet）。
+- **真实源只读**：界面显示的是 IFR 的固件默认声明，不是当前 NVRAM 值，不写固件或硬件。
+
+![引导页](docs/screenshots/00-guide-first-run.png)
+
+## 生成 EFI 与配置
+
+导入后解析器会列出可生成的 SREP 候选及验证等级。真实1.15：
+
+| 候选 | 状态 | 结果 |
+|---|---|---|
+| `C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC` | 已验证配方 | 默认选中，可生成正式套件 |
+| `C1E0B01A-607E-4B75-B8BB-0631ECFAACF2` | 未验证候选 | 默认不生成；必须输入 `UNDERSTAND`，仅草稿 |
+
+两种模式：
+
+- **Full · v3.1**：`BOOTX64.EFI`（高分辨率启动器）、`SREP.EFI`、`BIOSSTATE.EFI`、`BIOSAUTO.EFI`、3份相同的 `SREP_Config.cfg`、README、清单；共9个文件。
+- **SREP · 直启**：`EFI\BOOT\BOOTX64.EFI`=`SREP.EFI`、3份配置、README、清单；共6个文件。
+
+结果显示真实输出目录、每个文件的类型/大小/SHA 前缀，并可“打开输出文件夹”。历史输出按源、按批次独立保存。生成调用冻结的 HWBootMaker v1.0.0 引擎，逐文件回读 SHA-256；不刷写 BIOS，不自动写U盘。
+
+![生成选项](docs/screenshots/08-generator-options.png)
+
+Release 实测真实1.15：
+
+- Full：4个EFI + 3份配置 + 清单 + README = **9文件，全部哈希匹配**。启动器 `BOOTX64.EFI` SHA-256 `D13728B5…BD01D00B`，SREP `53375D86…F7DCD6`。
+- SREP：1个EFI + 3份配置 + 清单 + README = **6文件，全部哈希匹配**；启动器 `BOOTX64.EFI` SHA-256 `53375D86…F7DCD6`。
+- 三份配置均为173字节，SHA-256 `830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA`。
+- 未验证候选无确认被核心拒绝，输出数仍为0；虚拟源不生成真实套件。
+
+## 菜单仿真范围
+
+真实1.15导入后实际还原：**8个Setup FormSet（6可见、2隐藏）、210个Form、4460个问题项、8283个选项**。默认只展示 `Main / Advanced / Security / Power / Boot / Exit` 六个真实可见页签；隐藏的 `Main` 和完整 `Advanced` 在展开后才出现，仅静态查看，未执行解锁。
+
+内置 [VirtualDemo_BIOS_1.0.vbios.json](VirtualBIOS/VirtualDemo_BIOS_1.0.vbios.json) 是合成的交互演示，91,718字节，SHA-256 `F68928CD26A681A91C6571C42E0AACFB56114F98ABAB94221CE3FB0417FFD122`。它有5个可见中文页签和一个隐藏演示页签；虚拟源可修改模拟值并保存在本地台账，真实源不可模拟。虚拟样本不是真实固件，不启动、不刷写、不生成真实 EFI。
+
+![虚拟BIOS模拟](docs/screenshots/03-virtual-power-simulated.png)
+
+## 目录与身份
+
+工作区默认 `%LOCALAPPDATA%\HWBootMaker\MenuStudio`，不可写时回退程序旁 `Workspace\`。
+
+```text
+<workspace>\sources\<recordId>\
+  source\<源快照>
+  catalog\menu_catalog.json                虚拟演示
+  artifacts\menu_catalog.json             真实菜单目录
+  artifacts\fwatlas\report.json           候选、验证等级、扫描报告
+  artifacts\ifr_work\...                  真实IFR文本
+  outputs\<时间>_<profile>_<GUID>\         生成的EFI、SREP配置与清单
+```
+
+本发布包：
+
+```text
+BIOSMenuStudio.exe           v1.1.0  292,864 bytes
+  SHA-256 9A7C1F9BC29895C914B1B886C8A28ADDD28ACDB8EDCFA087FCA2B96ADCA5001D
+engine\BIOSMenuCore.exe      菜单重建后台
+  SHA-256 13E52D717EBFAC502775C63DCE94EA343B2010D9ECF015D605086A350909DA04
+engine\HWBootMaker.exe       冻结EFI/配置生成引擎 v1.0.0
+  SHA-256 2E528BDFCD1C6412C5C21729D7C8B264FDA1C951637B48AB1DD90141B12A09E3
+```
+
+## 边界
+
+- 仅对真实 HKFG-XX 官方1.15配方做过完整端到端验证；其它固件会解析候选，但未验证的只能生成警告草稿。
+- 菜单是 HII/IFR 静态还原；动态日期/时间等显示为运行时值，条件默认不求值，只作为徽标保留。
+- GUI 不提供格式化/写入U盘。生成的套件目录可交给既有 HWBootMaker 流程；错误候选、错误固件或真实硬件设置风险仍需自行承担。
+
+完整 Release 诊断、生成文件哈希、删除与首次引导测试见 `verification\VERIFICATION_v1.1.md`。源码在 `source\`，重建脚本 `source\build_release.ps1`。

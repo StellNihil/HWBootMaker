@@ -1,0 +1,29 @@
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar=🐳 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+ABOUT_LICENSES_SCROLLED vertical_offset=890 scrollable_height=890 outer_content_height=1632
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=890
+INITIATOR_LETTER_BELOW_THRESHOLD clicks=6 count=6 dialog_open=False shown_delta=0
+INITIATOR_LETTER_DIALOG dialog_open=True shown_delta=1 action=showing required_clicks=7 window_seconds=8 title=来自项目发起人的一封信 close=收下这份心意 default=Close primary_empty=True body_chars=287 exact_source_match=True mentions_DeepSeek_V4_1=True mentions_Acend=True mentions_GPL=True signature=True
+INITIATOR_LETTER_CLOSED dialog_open=False action=closed shown_total=1
+AUTHOR_WHALE_BELOW_THRESHOLD clicks=8 count=8 overlay_visible=False shown_delta=0
+AUTHOR_WHALE_REVEAL overlay_visible=True shown_delta=1 action=showing required_clicks=9 window_seconds=12 title=一只蓝鲸浮上来换气 close=收下这片海 glyph=🐳 ambient_bubbles=24 storyboard_active=True body_chars=446 exact_source_match=True mentions_open_source=True mentions_blue_whale=True mentions_GPL=True
+AUTHOR_WHALE_SCROLL viewport=848 scrollable_height=0 vertical_offset=0
+AUTHOR_WHALE_CLOSED overlay_visible=False action=closed shown_total=1
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar=🐳 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+ABOUT_LICENSES_SCROLLED vertical_offset=967 scrollable_height=967 outer_content_height=1650
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=967
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar=🐳 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+ABOUT_LICENSES_SCROLLED vertical_offset=1062 scrollable_height=1062 outer_content_height=1704
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1062
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar=🐳 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+ABOUT_LICENSES_SCROLLED vertical_offset=1118 scrollable_height=1118 outer_content_height=1740
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1118
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar=🐳 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+ABOUT_LICENSES_SCROLLED vertical_offset=1142 scrollable_height=1142 outer_content_height=1744
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1142
+AUTHOR_WHALE_BELOW_THRESHOLD clicks=8 count=8 overlay_visible=False shown_delta=0
+AUTHOR_WHALE_REVEAL overlay_visible=True shown_delta=1 action=showing required_clicks=9 window_seconds=12 title=一只蓝鲸浮上来换气 close=收下这片海 glyph=🐳 ambient_bubbles=24 storyboard_active=True body_chars=446 exact_source_match=True mentions_open_source=True mentions_blue_whale=True mentions_GPL=True
+AUTHOR_WHALE_SCROLL viewport=708 scrollable_height=131 vertical_offset=0
+AUTHOR_WHALE_CLOSED overlay_visible=False action=closed shown_total=2
+ABOUT_UI visible=True footer_same_bar=True guide_content=使用引导 about_content=关于本工具 author=DeepSeek initiator=StellNihil test_device=提供测试设备：MateBook14s 2023 (HKFG-16) free_use=免费使用 · 无需付费 reserved_tester_count=0 avatar=🐳 badge_loaded=True badge_render=121x20 third_party_count=10 third_party_badge=10 项标注 license=GPL-3.0-or-later gpl_title=True gpl_version3=True gpl_no_warranty=True gpl_chars=35128 gpl_module_height=300 gpl_viewport=274 gpl_viewer_scrollable=11858 margin=22,18,14,10
+ABOUT_LICENSES_SCROLLED vertical_offset=1182 scrollable_height=1182 outer_content_height=1744
+ABOUT_GPL_MODULE height=300 viewer_height=274 viewport=274 scrollable_height=11858 vertical_offset=11858 at_end=True chars=35128 outer_scrollable_height=1182

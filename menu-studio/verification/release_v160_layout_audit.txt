@@ -1,0 +1,121 @@
+WINDOW_AUDIT target_dip=1262x848 raster_scale=2.00 root_actual=1262.0x848.0 window_client=2524x1697
+CAPTURE w1262-01-guide.png 2524x1696 328531 bytes
+LAYOUT page=w1262/guide root_dip=1262.0x848.0 nodes=53 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+CAPTURE w1262-02-browser-main.png 2524x1696 269529 bytes
+LAYOUT page=w1262/browser-main root_dip=1262.0x848.0 nodes=298 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+CAPTURE w1262-03-browser-inspector.png 2524x1696 403470 bytes
+LAYOUT page=w1262/browser-inspector root_dip=1262.0x848.0 nodes=672 viewport_overflow=0 max_right=1262.0 child_beyond_parent=0
+CAPTURE w1262-04-generator-top.png 2524x1696 269841 bytes
+LAYOUT page=w1262/generator-top root_dip=1262.0x848.0 nodes=429 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-05-generator-bottom.png 2524x1696 383482 bytes
+LAYOUT page=w1262/generator-bottom root_dip=1262.0x848.0 nodes=429 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-06-generator-usb-warning.png 2524x1696 383300 bytes
+LAYOUT page=w1262/generator-usb-warning root_dip=1262.0x848.0 nodes=431 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-07-history.png 2524x1696 395798 bytes
+LAYOUT page=w1262/history root_dip=1262.0x848.0 nodes=399 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-08-history-all.png 2524x1696 408327 bytes
+LAYOUT page=w1262/history-all root_dip=1262.0x848.0 nodes=496 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+CAPTURE w1262-09-default-comparison.png 2524x1696 315707 bytes
+LAYOUT page=w1262/default-comparison root_dip=1262.0x848.0 nodes=1966 viewport_overflow=0 max_right=1248.0 child_beyond_parent=0
+LAYOUT_PAGE_DONE w1262
+WINDOW_AUDIT target_dip=1100x760 raster_scale=2.00 root_actual=1100.0x788.5 window_client=2200x1578
+CAPTURE w1100-01-guide.png 2200x1577 299487 bytes
+LAYOUT page=w1100/guide root_dip=1100.0x788.5 nodes=53 viewport_overflow=0 max_right=1100.0 child_beyond_parent=0
+CAPTURE w1100-02-browser-main.png 2200x1577 250592 bytes
+LAYOUT page=w1100/browser-main root_dip=1100.0x788.5 nodes=301 viewport_overflow=0 max_right=1100.0 child_beyond_parent=0
+CAPTURE w1100-03-browser-inspector.png 2200x1577 373613 bytes
+LAYOUT page=w1100/browser-inspector root_dip=1100.0x788.5 nodes=667 viewport_overflow=0 max_right=1100.0 child_beyond_parent=0
+CAPTURE w1100-04-generator-top.png 2200x1577 248520 bytes
+LAYOUT page=w1100/generator-top root_dip=1100.0x788.5 nodes=429 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-05-generator-bottom.png 2200x1577 327092 bytes
+LAYOUT page=w1100/generator-bottom root_dip=1100.0x788.5 nodes=429 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-06-generator-usb-warning.png 2200x1577 325892 bytes
+LAYOUT page=w1100/generator-usb-warning root_dip=1100.0x788.5 nodes=431 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-07-history.png 2200x1577 370220 bytes
+LAYOUT page=w1100/history root_dip=1100.0x788.5 nodes=399 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-08-history-all.png 2200x1577 367722 bytes
+LAYOUT page=w1100/history-all root_dip=1100.0x788.5 nodes=496 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+CAPTURE w1100-09-default-comparison.png 2200x1577 304566 bytes
+LAYOUT page=w1100/default-comparison root_dip=1100.0x788.5 nodes=1966 viewport_overflow=0 max_right=1086.0 child_beyond_parent=0
+LAYOUT_PAGE_DONE w1100
+WINDOW_AUDIT target_dip=1024x720 raster_scale=2.00 root_actual=1024.0x748.5 window_client=2048x1498
+CAPTURE w1024-01-guide.png 2048x1497 283971 bytes
+LAYOUT page=w1024/guide root_dip=1024.0x748.5 nodes=53 viewport_overflow=0 max_right=1024.0 child_beyond_parent=0
+CAPTURE w1024-02-browser-main.png 2048x1497 240694 bytes
+LAYOUT page=w1024/browser-main root_dip=1024.0x748.5 nodes=301 viewport_overflow=0 max_right=1024.0 child_beyond_parent=0
+CAPTURE w1024-03-browser-inspector.png 2048x1497 353770 bytes
+LAYOUT page=w1024/browser-inspector root_dip=1024.0x748.5 nodes=643 viewport_overflow=0 max_right=1024.0 child_beyond_parent=0
+CAPTURE w1024-04-generator-top.png 2048x1497 233996 bytes
+LAYOUT page=w1024/generator-top root_dip=1024.0x748.5 nodes=429 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-05-generator-bottom.png 2048x1497 322487 bytes
+LAYOUT page=w1024/generator-bottom root_dip=1024.0x748.5 nodes=429 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-06-generator-usb-warning.png 2048x1497 321292 bytes
+LAYOUT page=w1024/generator-usb-warning root_dip=1024.0x748.5 nodes=431 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-07-history.png 2048x1497 357109 bytes
+LAYOUT page=w1024/history root_dip=1024.0x748.5 nodes=399 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-08-history-all.png 2048x1497 355286 bytes
+LAYOUT page=w1024/history-all root_dip=1024.0x748.5 nodes=496 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+CAPTURE w1024-09-default-comparison.png 2048x1497 282477 bytes
+LAYOUT page=w1024/default-comparison root_dip=1024.0x748.5 nodes=1966 viewport_overflow=0 max_right=1010.0 child_beyond_parent=0
+LAYOUT_PAGE_DONE w1024
+WINDOW_AUDIT target_dip=960x700 raster_scale=2.00 root_actual=960.0x728.5 window_client=1920x1458
+CAPTURE w960-01-guide.png 1920x1457 271119 bytes
+LAYOUT page=w960/guide root_dip=960.0x728.5 nodes=53 viewport_overflow=0 max_right=960.0 child_beyond_parent=0
+CAPTURE w960-02-browser-main.png 1920x1457 228582 bytes
+LAYOUT page=w960/browser-main root_dip=960.0x728.5 nodes=301 viewport_overflow=0 max_right=960.0 child_beyond_parent=0
+CAPTURE w960-03-browser-inspector.png 1920x1457 324544 bytes
+LAYOUT page=w960/browser-inspector root_dip=960.0x728.5 nodes=612 viewport_overflow=0 max_right=960.0 child_beyond_parent=0
+CAPTURE w960-04-generator-top.png 1920x1457 220810 bytes
+LAYOUT page=w960/generator-top root_dip=960.0x728.5 nodes=429 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-05-generator-bottom.png 1920x1457 299309 bytes
+LAYOUT page=w960/generator-bottom root_dip=960.0x728.5 nodes=429 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-06-generator-usb-warning.png 1920x1457 298115 bytes
+LAYOUT page=w960/generator-usb-warning root_dip=960.0x728.5 nodes=431 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-07-history.png 1920x1457 335386 bytes
+LAYOUT page=w960/history root_dip=960.0x728.5 nodes=399 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-08-history-all.png 1920x1457 340188 bytes
+LAYOUT page=w960/history-all root_dip=960.0x728.5 nodes=496 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+CAPTURE w960-09-default-comparison.png 1920x1457 274649 bytes
+LAYOUT page=w960/default-comparison root_dip=960.0x728.5 nodes=1966 viewport_overflow=0 max_right=946.0 child_beyond_parent=0
+LAYOUT_PAGE_DONE w960
+WINDOW_AUDIT target_dip=900x680 raster_scale=2.00 root_actual=900.0x708.5 window_client=1800x1418
+CAPTURE w900-01-guide.png 1800x1417 264649 bytes
+LAYOUT page=w900/guide root_dip=900.0x708.5 nodes=53 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+CAPTURE w900-02-browser-main.png 1800x1417 224691 bytes
+LAYOUT page=w900/browser-main root_dip=900.0x708.5 nodes=301 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+CAPTURE w900-03-browser-inspector.png 1800x1417 307262 bytes
+LAYOUT page=w900/browser-inspector root_dip=900.0x708.5 nodes=603 viewport_overflow=0 max_right=900.0 child_beyond_parent=0
+CAPTURE w900-04-generator-top.png 1800x1417 214570 bytes
+LAYOUT page=w900/generator-top root_dip=900.0x708.5 nodes=429 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-05-generator-bottom.png 1800x1417 262369 bytes
+LAYOUT page=w900/generator-bottom root_dip=900.0x708.5 nodes=429 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-06-generator-usb-warning.png 1800x1417 262439 bytes
+LAYOUT page=w900/generator-usb-warning root_dip=900.0x708.5 nodes=431 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-07-history.png 1800x1417 318643 bytes
+LAYOUT page=w900/history root_dip=900.0x708.5 nodes=399 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-08-history-all.png 1800x1417 325876 bytes
+LAYOUT page=w900/history-all root_dip=900.0x708.5 nodes=496 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+CAPTURE w900-09-default-comparison.png 1800x1417 255507 bytes
+LAYOUT page=w900/default-comparison root_dip=900.0x708.5 nodes=1966 viewport_overflow=0 max_right=886.0 child_beyond_parent=0
+LAYOUT_PAGE_DONE w900
+WINDOW_AUDIT target_dip=860x640 raster_scale=2.00 root_actual=887.0x668.5 window_client=1774x1338
+CAPTURE w860-01-guide.png 1774x1337 250653 bytes
+LAYOUT page=w860/guide root_dip=887.0x668.5 nodes=53 viewport_overflow=0 max_right=887.0 child_beyond_parent=0
+CAPTURE w860-02-browser-main.png 1774x1337 216103 bytes
+LAYOUT page=w860/browser-main root_dip=887.0x668.5 nodes=301 viewport_overflow=0 max_right=887.0 child_beyond_parent=0
+CAPTURE w860-03-browser-inspector.png 1774x1337 290927 bytes
+LAYOUT page=w860/browser-inspector root_dip=887.0x668.5 nodes=572 viewport_overflow=0 max_right=887.0 child_beyond_parent=0
+CAPTURE w860-04-generator-top.png 1774x1337 193014 bytes
+LAYOUT page=w860/generator-top root_dip=887.0x668.5 nodes=429 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-05-generator-bottom.png 1774x1337 244387 bytes
+LAYOUT page=w860/generator-bottom root_dip=887.0x668.5 nodes=429 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-06-generator-usb-warning.png 1774x1337 244142 bytes
+LAYOUT page=w860/generator-usb-warning root_dip=887.0x668.5 nodes=431 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-07-history.png 1774x1337 306026 bytes
+LAYOUT page=w860/history root_dip=887.0x668.5 nodes=399 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-08-history-all.png 1774x1337 305291 bytes
+LAYOUT page=w860/history-all root_dip=887.0x668.5 nodes=496 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+CAPTURE w860-09-default-comparison.png 1774x1337 252851 bytes
+LAYOUT page=w860/default-comparison root_dip=887.0x668.5 nodes=1966 viewport_overflow=0 max_right=873.0 child_beyond_parent=0
+LAYOUT_PAGE_DONE w860
+LAYOUT_AUDIT_OK

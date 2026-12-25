@@ -1,0 +1,25 @@
+source= virtual= formsets=
+FIRST_RUN_GUIDE_VISIBLE=true guide_completed_before=False
+CAPTURE 00-guide-first-run.png 2520x1584 309986 bytes
+GUIDE_DISMISSED_VIA_VIRTUAL_DEMO guide_completed_after=True selected_virtual=True
+CAPTURE 01-virtual-main.png 2520x1584 292003 bytes
+CAPTURE 02-virtual-advanced.png 2520x1584 265814 bytes
+ANIMATION_TAB cues=1 toast_visible=True toast_text=切换页签  ·  高级 toast_bounds_in_window=(957,686)-(1237,744) window=1260x792 bottom_right=True alignment=Right/Bottom toast_opacity=1.00 page_opacity=1.00 page_x=0.0
+virtual_sim_mode=Performance simulated_count=1 inspector_tech_collapsed=True
+CAPTURE 03-virtual-power-simulated.png 2520x1584 329776 bytes
+hidden_tab_inline=true same_formset_row_buttons=6 expected_formset_tabs=6 hidden_tab_buttons=1 hidden_tab_selected=True hidden_tab_amber_highlight=True inspector_closed_for_navigation=True
+CAPTURE 04-virtual-hidden-formset.png 2520x1584 262774 bytes
+VIRTUAL_MENU_STRUCTURE refs=9 fake_return_refs=0 forms=15
+VIRTUAL_EFI_BOOT_ORDER items=EFI 设备顺序 / 第一 EFI 设备 / 第二 EFI 设备 ref_count=0
+CAPTURE 18-virtual-efi-boot-order-no-back.png 2520x1584 248658 bytes
+VIRTUAL_LEGACY_BOOT_ORDER items=传统启动设备顺序（虚拟） / 第一传统设备 / 传统 USB 启动 ref_count=0
+CAPTURE 19-virtual-legacy-boot-order-no-back.png 2520x1584 257426 bytes
+DELETE_MANAGED_RECORD removed_from_library=True managed_dir_removed=True source_asset_still_exists=True
+SIDEBAR_GUIDE_OPENS_START_PAGE guide_visible=True highlighted=0 ready=1 selected=VirtualDemo_BIOS_1.0.vbios.json stayed_on_source=True generator_was_visible=False generator_visible=False guide_completed=True sidebar_footer_uses_guide_button=使用引导
+CAPTURE 11-start-page.png 2520x1584 312153 bytes
+GUIDE_EXISTING_SOURCES_LOCATE_LIBRARY entry=dismiss_button guide_visible=False highlighted=1 ready=1 selected=VirtualDemo_BIOS_1.0.vbios.json selected_highlighted=True guide_completed=True
+CAPTURE 12-library-highlight.png 2520x1584 238613 bytes
+GUIDE_DISMISS_HIGHLIGHT_PULSE_FINISHED highlighted_after=0 guide_visible=False status=源文件库就绪 · 已有 1 个解析源
+GUIDE_COMPLETED_FINAL=True
+NAV_ANIMATION_CUES_TOTAL=5
+DIAGNOSTICS_OK

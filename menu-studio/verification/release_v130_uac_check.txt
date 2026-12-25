@@ -1,0 +1,12 @@
+BIOS Menu Studio v1.3.0 — elevation and USB maker verification
+--- production Release exe ---
+release_exe_sha256=3A1F9912343E0F4FF78959A6AB1420F126DD7DC8D3422D71FF213A2AE85C4047
+release_version=1.3.0-elevated-usb-maker
+release_manifest_requireAdministrator=True
+release_manifest_asInvoker=False
+release_trustInfo=<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="requireAdministrator" uiAccess="false"></requestedExecutionLevel></requestedPrivileges></security></trustInfo>
+--- automated non-admin UI test copy (AsInvokerForTests only) ---
+nonadmin_test_manifest_has_requestedExecutionLevel=False
+test_session_elevated=False
+actual_elevated_usb_write_or_format_executed_in_this_round=False
+reason=automation session is a standard (medium integrity) user; UAC consent is interactive and was not bypassed

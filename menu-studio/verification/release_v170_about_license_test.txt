@@ -1,0 +1,27 @@
+BIOS Menu Studio v1.7.0 — About / author / MIT license verification
+--- source file ---
+path=menu-studio\LICENSE
+sha256=EBB4F09972AEE8608BE255DEBAF78451A68E95C290F55C240DEC2ECFA16EA6BE
+about_license_full_text_length=1064
+license_file_length=1064
+text_exact_match=True
+starts_with=MIT License
+copyright=Copyright (c) 2026 DeepSeek
+includes_permission_grant=True
+includes_no_warranty=True
+ends_with=SOFTWARE.
+--- in-app UI (final v1.7.0 debug asInvoker, 6 sizes) ---
+footer_same_bar=True
+guide_button=使用引导
+about_button=关于本工具
+about_author=DeepSeek
+about_license_name=MIT License
+about_margin=22,18,14,10
+visible_at_widths_dip=1262,1100,1024,960,900,887
+layout_checks_including_about=60
+zero_overflow_including_about=60
+--- screenshots ---
+docs\screenshots\26-about-tool.png (1262 DIP wide)
+docs\screenshots\27-narrow900-about-tool.png (900 DIP wide)
+--- attribution note ---
+The MIT copyright line applies to the original source code of this tool. The in-app About page separately notes that third-party runtimes, components and tools keep their own license terms.

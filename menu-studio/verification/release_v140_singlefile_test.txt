@@ -1,0 +1,31 @@
+BIOS Menu Studio v1.4.0 — single-file Windows 11 package verification
+--- final single EXE ---
+outer_exe_bytes=107312128
+outer_exe_sha256=580423904E3ED8FEAB61BB3F1E57828BC098457E4C400C6BD3698E4A4861EC8E
+outer_file_version=1.4.0.0
+outer_product=1.4.0-single-file-win11
+outer_embedded_manifest_requireAdministrator=False (asInvoker launcher; checks OS before UAC)
+outer_embedded_manifest_asInvoker=True
+--- inner WinUI payload built into outer ---
+inner_BIOSMenuStudio_exe_bytes=293376
+inner_BIOSMenuStudio_exe_sha256=F59154D42B836E81EEA1C3C83F4154D4A105B34F1C0E245489D7185559CCC8F6
+inner_manifest_requireAdministrator=True
+inner_manifest_asInvoker=False
+--- embedded payload ---
+payload_zip_bytes=107287022
+payload_zip_sha256=fb1a0f84d4cf6a8b716ea6966fa7d24a6d9613df5225f06bec96d467c06fc353
+runtime_publish_files=512
+launcher_embedded_payload_hash_check=PASS
+--- same-source LAUNCHER_TEST build ---
+test_variant_exe_sha256=B275A9FA4E1704BE276DB9C3E68A448BEDAAE6B4B6D4F676E7D5039F155C42F4
+win10_simulated_build=19045
+win10_policy_exit_code=86 (prompt-only branch; no extraction, no app start)
+win11_actual_payload_extract_exit=0 wall_seconds=1.7
+extracted_files=513 (512 runtime files + .payload.sha256 marker)
+extracted_file_set_matches_publish=True
+extracted_BIOSMenuStudio_exe_sha256_matches=True
+extracted_dll_pri_core_engines_match_publish=True
+second_run_cache_reuse_exit=0 wall_ms=140 extracted_files_still=513
+--- boundary ---
+actual_interactive_UAC_and_real_ProgramFiles_extraction_not_executed_in_automation=True
+reason=automation session is standard user; elevated-launch path uses one self runas prompt then elevated extraction to Program Files and launch with inherited admin token

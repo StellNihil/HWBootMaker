@@ -1,0 +1,41 @@
+BIOS Menu Studio v1.8.0 — portable single-file (clean EXE, adjacent data only)
+--- final single EXE ---
+outer_exe_bytes=107359744
+outer_exe_sha256=534447380A9A7039C9A726E88EF44217EBEF5351580A6885CEC051341FC11E06
+outer_file_version=1.8.0.0
+outer_product=1.8.0-portable-single-file-win11
+outer_manifest_asInvoker=True
+outer_manifest_requireAdministrator=False
+--- embedded inner runtime ---
+inner_exe_bytes=293376
+inner_exe_sha256=3CAE4EE20B64154604A0DBD08634D459A2EF1B497E64EE0D032AB5F2D6FF9AF1
+inner_file_version=1.8.0.0
+inner_product=1.8.0-virtual-clean-dsh-badge-notices
+inner_manifest_requireAdministrator=True
+inner_manifest_asInvoker=False
+payload_zip_bytes=107334191
+payload_zip_sha256=CBF4E584BEB6B4A3703E7B49A29314231042B2E22C29D8EE6E380920032C7296
+payload_entry_count=513 (includes official Assets/dsh-badge.png)
+--- same-source LAUNCHER_TEST build ---
+test_variant_exe_bytes=107346432
+test_variant_exe_sha256=D974DC83D5006621DEE04422C1BE6E78D82DA92EAAD503C3CB1C0DDAA9DB8AFD
+win10_simulated_build=19045
+win10_policy_exit_code=86
+adjacent_BIOSMenuStudio_Data_after_win10=False
+win11_actual_embedded_payload_extract_exit=0
+cold_prepare_wall_ms=5274
+extracted_runtime_version=v1.8.0
+extracted_runtime_files=514 (513 runtime/assets including official dsh-badge.png + marker)
+extracted_key_binary_and_asset_hashes_match_publish=True
+extracted_dsh_badge_sha256=F2C4F5EC9CBE847C0C763545C4D839EFA8485BC74203733D0A0E8259F233C653
+extracted_virtual_sample_sha256=4024F549A424CFEBFF120CAA939464A37ED29D4A8F9174AA70A9707252AEAEC4
+adjacent_data_top_entries=Runtime, Workspace
+workspace_created_adjacent=True
+cached_prepare_exit=0 wall_ms=154
+cached_prepare_runtime_files_still=514
+launcher_test_error_log_exists=False
+--- no system-drive locations ---
+program_files_BIOSMenuStudio_exists=False
+localappdata_HWBootMaker_MenuStudio_exists=False
+--- boundary ---
+actual_interactive_UAC_launch_of_final_outer_not_executed_in_automation=True

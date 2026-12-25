@@ -1,0 +1,9 @@
+BIOS Menu Studio v1.2.0 — managed history evidence check
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe
+source_sha256=4B527E81843E921803D42D8921F48022264D7130703FFB592E2DDD871E90E35D
+events=9
+snapshots=9
+managed_evidence_files=139
+evidence_sha_mismatches_or_missing=0
+original_files_still_present_and_equal=True
+history_file_sha256=9901CE6A48EA2E4DD733B23C28B6174F4DDB231172BAA6B6E1AB6061DAFD90B4

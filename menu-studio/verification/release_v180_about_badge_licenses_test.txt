@@ -1,0 +1,41 @@
+BIOS Menu Studio v1.8.0 — About badge, fish avatar and itemized third-party notices
+
+--- official DSH badge ---
+source_resource=official dsh-skill-badge PNG supplied with DSH
+asset=src\BIOSMenuStudio.Gui\Assets\dsh-badge.png
+asset_bytes=12339
+asset_sha256=F2C4F5EC9CBE847C0C763545C4D839EFA8485BC74203733D0A0E8259F233C653
+publish_asset_sha256=F2C4F5EC9CBE847C0C763545C4D839EFA8485BC74203733D0A0E8259F233C653
+launcher_extracted_asset_sha256=F2C4F5EC9CBE847C0C763545C4D839EFA8485BC74203733D0A0E8259F233C653
+render_size=121x20 DIP (source726x120, aspect preserved)
+runtime_diagnostic badge_loaded=True badge_render=121x20 at widths1262,1100,1024,960,900,887
+
+--- avatar ---
+old=DS text initials
+new=🐳 (spouting whale / 大肥鱼) Segoe UI Emoji on light-blue circular avatar
+runtime_diagnostic avatar=🐳 at all six widths; screenshots docs\screenshots\26-about-tool.png and 27-narrow900-about-tool.png
+
+--- itemized third-party/open-source/attribution list in About UI ---
+third_party_count=10 (runtime UI child count at all six widths)
+third_party_badge=10 项标注
+1 IFRExtractor RS v1.6.1 LongSoft — upstream release terms, unmodified ifrextractor.exe used for IFR extraction
+2 7-Zip (7z.exe/7z.dll) 25.01 Igor Pavlov — GNU LGPL + BSD-style terms, portions with unRAR restriction
+3 Python Runtime 3.12 — PSF License
+4 PyInstaller bootloader 6.22.3 — GPLv2-or-later with bootloader exception
+5 pefile 2024.8.26 — MIT License
+6 .NET Runtime/.NET SDK 8.0 Microsoft — MIT License with Microsoft Third-Party Notices
+7 Windows App SDK/WinUI 3 1.8.260921001 Microsoft — MIT License
+8 SREP 0.1.4c — third-party community component under upstream terms, optional generated-kit patcher; no endorsement
+9 Windows SDK BuildTools 10.0.28000.3231 Microsoft — Microsoft build-time SDK terms
+10 DeepSeek Harness (DSH) — development-platform attribution/official badge, project URL github.com/deepseek-ai/deepseek-harness
+introduction explicitly distinguishes original MIT source from third-party terms; FWAtlas/HWBootMaker original components identified as project components not external third parties.
+
+--- repository notices ---
+menu-studio\THIRD_PARTY_NOTICES.md updated with same itemized list, versions, copyright/terms/use.
+menu-studio\licenses\ contains 8 upstream texts copied from the earlier distribution:
+7zip_LICENSE.txt, dotNET_LICENSE.txt, dotNET_ThirdPartyNotices.txt, pefile_LICENSE.txt, PyInstaller_COPYING.txt, Python_LICENSE.txt, WindowsAppSDK_LICENSE.txt, WindowsAppSDK_NOTICE.txt.
+
+--- original MIT license remains ---
+LICENSE sha256=EBB4F09972AEE8608BE255DEBAF78451A68E95C290F55C240DEC2ECFA16EA6BE
+in-app MIT text == LICENSE after newline normalization: True (1064 chars each)
+copyright=(c) 2026 DeepSeek

@@ -1,0 +1,79 @@
+202 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+202 INFO: Python: 3.12.14
+231 INFO: Platform: Windows-11-10.0.26300-SP0
+231 INFO: Python environment: C:\Users\user\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python
+232 INFO: wrote D:\workspace\HWBootMaker\menu-studio\build\spec\BIOSMenuCore.spec
+235 INFO: Removing temporary files and cleaning cache in C:\Users\user\AppData\Local\pyinstaller
+245 INFO: Module search paths (PYTHONPATH):
+['D:\\workspace',
+ 'D:\\workspace\\HWBootMaker\\menu-studio\\backend',
+ 'D:\\workspace\\FWAtlas\\src',
+ 'D:\\workspace\\FWAtlas\\.builddeps',
+ 'C:\\Users\\user\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python312.zip',
+ 'C:\\Users\\user\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\DLLs',
+ 'C:\\Users\\user\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\Lib',
+ 'C:\\Users\\user\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python',
+ 'C:\\Users\\user\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\Lib\\site-packages',
+ 'D:\\workspace\\HWBootMaker\\menu-studio\\backend',
+ 'D:\\workspace\\FWAtlas\\src',
+ 'D:\\workspace\\FWAtlas\\.builddeps']
+610 INFO: Appending 'binaries' from .spec
+610 INFO: checking Analysis
+610 INFO: Building Analysis because Analysis-00.toc is non existent
+610 INFO: Looking for Python shared library...
+610 INFO: Using Python shared library: C:\Users\user\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python312.dll
+610 INFO: Running Analysis Analysis-00.toc
+610 INFO: Target bytecode optimization level: 0
+610 INFO: Initializing module dependency graph...
+612 INFO: Initializing module graph hook caches...
+621 INFO: Analyzing modules for base_library.zip ...
+1617 INFO: Processing standard module hook 'hook-encodings.py' from 'D:\\workspace\\FWAtlas\\.builddeps\\PyInstaller\\hooks'
+2087 INFO: Processing standard module hook 'hook-math.py' from 'D:\\workspace\\FWAtlas\\.builddeps\\PyInstaller\\hooks'
+2777 INFO: Processing standard module hook 'hook-pickle.py' from 'D:\\workspace\\FWAtlas\\.builddeps\\PyInstaller\\hooks'
+3394 INFO: Processing standard module hook 'hook-heapq.py' from 'D:\\workspace\\FWAtlas\\.builddeps\\PyInstaller\\hooks'
+3684 INFO: Caching module dependency graph...
+3711 INFO: Analyzing D:\workspace\HWBootMaker\menu-studio\backend\biosmenu_core.py
+3916 INFO: Processing standard module hook 'hook-platform.py' from 'D:\\workspace\\FWAtlas\\.builddeps\\PyInstaller\\hooks'
+3971 INFO: Processing module hooks (post-graph stage)...
+3975 INFO: Performing binary vs. data reclassification (4 entries)
+3977 INFO: Looking for ctypes DLLs
+3980 INFO: Analyzing run-time hooks ...
+3981 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'D:\\workspace\\FWAtlas\\.builddeps\\PyInstaller\\hooks\\rthooks'
+3984 INFO: Creating base_library.zip...
+3998 INFO: Looking for dynamic libraries
+4126 INFO: Extra DLL search directories (AddDllDirectory): []
+4126 INFO: Extra DLL search directories (PATH): []
+4313 INFO: Warnings written to D:\workspace\HWBootMaker\menu-studio\build\backend\BIOSMenuCore\warn-BIOSMenuCore.txt
+4324 INFO: Graph cross-reference written to D:\workspace\HWBootMaker\menu-studio\build\backend\BIOSMenuCore\xref-BIOSMenuCore.html
+4336 INFO: checking PYZ
+4337 INFO: Building PYZ because PYZ-00.toc is non existent
+4337 INFO: Building PYZ (ZlibArchive) D:\workspace\HWBootMaker\menu-studio\build\backend\BIOSMenuCore\PYZ-00.pyz
+4467 INFO: Building PYZ (ZlibArchive) D:\workspace\HWBootMaker\menu-studio\build\backend\BIOSMenuCore\PYZ-00.pyz completed successfully.
+4472 INFO: checking PKG
+4472 INFO: Building PKG because PKG-00.toc is non existent
+4472 INFO: Building PKG (CArchive) BIOSMenuCore.pkg
+7357 INFO: Building PKG (CArchive) BIOSMenuCore.pkg completed successfully.
+7359 INFO: Bootloader D:\workspace\FWAtlas\.builddeps\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+7359 INFO: checking EXE
+7359 INFO: Building EXE because EXE-00.toc is non existent
+7359 INFO: Building EXE from EXE-00.toc
+7359 INFO: Copying bootloader EXE to D:\workspace\HWBootMaker\menu-studio\dist\BIOSMenuCore.exe
+7437 INFO: Copying icon to EXE
+7501 INFO: Copying 0 resources to EXE
+7501 INFO: Embedding manifest in EXE
+7560 INFO: Appending PKG archive to EXE
+7646 INFO: Fixing EXE headers
+7989 INFO: Building EXE from EXE-00.toc completed successfully.
+7990 INFO: Build complete! The results are available in: D:\workspace\HWBootMaker\menu-studio\dist
+  正在确定要还原的项目…
+  已还原 D:\workspace\HWBootMaker\menu-studio\src\BIOSMenuStudio.Gui\BIOSMenuStudio.Gui.csproj (用时 196 毫秒)。
+  1 个项目(共 2 个)是最新的，无法还原。
+  BIOSMenuStudio.Core -> D:\workspace\HWBootMaker\menu-studio\src\BIOSMenuStudio.Core\bin\x64\Release\net8.0\BIOSMenuStudio.Core.dll
+  BIOSMenuStudio.Gui -> D:\workspace\HWBootMaker\menu-studio\src\BIOSMenuStudio.Gui\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\BIOSMenuStudio.dll
+  BIOSMenuStudio.Gui -> D:\workspace\HWBootMaker\menu-studio\publish\win-x64\
+single_exe=D:\workspace\HWBootMaker\release\BIOSMenuStudio_v1.10.1\BIOSMenuStudio.exe
+single_exe_bytes=107434496
+single_exe_sha256=1abf6de37b3d2afe076b2234e9b9c75fcec8177f5202500b6a3b83ad4cb67758
+payload_bytes=107408650
+payload_sha256=5bdee835f6cd74ee2f69650133e0d00e60ad12479a765dd2f8ba2f00c3e64626
+inner_exe_sha256=fe55c0a4898b6bc2106c38783abb07dbbca47c4f8f0ba85d113bf715eaeb7912

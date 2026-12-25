@@ -1,0 +1,38 @@
+BIOS Menu Studio v1.4.1 — portable single-file (clean EXE, adjacent data only)
+--- final single EXE ---
+outer_exe_bytes=107313152
+outer_exe_sha256=E683B0661F02778DDDD0A86C31F3776FFA8B2AD58EA70205420C4F8F6358719D
+outer_file_version=1.4.1.0
+outer_product=1.4.1-portable-single-file-win11
+outer_manifest_asInvoker=True
+outer_manifest_requireAdministrator=False
+--- embedded inner runtime ---
+inner_exe_sha256=88B4922D3460B3985668D5EA1B0E5F6263439D4AF404312E6B5CCBCD40A69A0D
+inner_file_version=1.4.1.0
+inner_manifest_requireAdministrator=True
+inner_manifest_asInvoker=False
+payload_zip_bytes=107287404
+payload_zip_sha256=56058d87a58634d0d32e726fc5fcad82697a675a66293c15f675bb21238a20d2
+runtime_publish_files=512
+--- same-source LAUNCHER_TEST build ---
+test_variant_exe_sha256=69E6A0C9FF50967B10AB6AC8E4DC09EB1D29ECCFC25F22747B6F986FE24DFD29
+win10_simulated_build=19045
+win10_policy_exit_code=86
+adjacent_BIOSMenuStudio_Data_after_win10=False
+first_prepare_exit=0 wall_seconds=12.3 (cold; observed range 5-12s under real-time scanning)
+extracted_runtime_version=v1.4.1
+extracted_runtime_files=513 (512 runtime + marker)
+extracted_all_key_binary_hashes_match_publish=True
+adjacent_data_top_entries=Runtime, Workspace
+workspace_created_adjacent=True
+second_prepare_cache_exit=0 wall_ms=168
+second_prepare_runtime_files_still=513
+--- no system-drive locations ---
+program_files_BIOSMenuStudio_exists=False
+localappdata_HWBootMaker_MenuStudio_exists=False
+--- default workspace test (inner asInvoker Debug copy, no --workspace) ---
+copied_program_directory_Workspace_created=True
+Workspace_library_records=1
+LocalAppData_workspace_created=False
+--- boundary ---
+actual_interactive_UAC_launch_of_final_outer_not_executed_in_automation=True

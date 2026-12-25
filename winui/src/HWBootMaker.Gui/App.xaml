@@ -1,0 +1,53 @@
+<Application
+    x:Class="HWBootMaker.Gui.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    RequestedTheme="Dark">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+            </ResourceDictionary.MergedDictionaries>
+            <SolidColorBrush x:Key="AppBgBrush" Color="#0A111A" />
+            <SolidColorBrush x:Key="SidebarBgBrush" Color="#0C1521" />
+            <SolidColorBrush x:Key="PanelBrush" Color="#101B29" />
+            <SolidColorBrush x:Key="PanelRaisedBrush" Color="#142235" />
+            <SolidColorBrush x:Key="PanelHoverBrush" Color="#182A3E" />
+            <SolidColorBrush x:Key="StrokeBrush" Color="#203247" />
+            <SolidColorBrush x:Key="StrokeSoftBrush" Color="#182839" />
+            <SolidColorBrush x:Key="TextPrimaryBrush" Color="#F2F7FD" />
+            <SolidColorBrush x:Key="TextSecondaryBrush" Color="#9CB0C8" />
+            <SolidColorBrush x:Key="TextMutedBrush" Color="#70869F" />
+            <SolidColorBrush x:Key="AccentBrush" Color="#4BD5F5" />
+            <SolidColorBrush x:Key="AccentDeepBrush" Color="#12354A" />
+            <SolidColorBrush x:Key="CodeBgBrush" Color="#08111B" />
+            <Style x:Key="CardBorderStyle" TargetType="Border">
+                <Setter Property="Background" Value="{StaticResource PanelBrush}" />
+                <Setter Property="BorderBrush" Value="{StaticResource StrokeBrush}" />
+                <Setter Property="BorderThickness" Value="1" />
+                <Setter Property="CornerRadius" Value="12" />
+                <Setter Property="Padding" Value="18" />
+            </Style>
+            <Style x:Key="SectionTitleStyle" TargetType="TextBlock">
+                <Setter Property="Foreground" Value="{StaticResource TextPrimaryBrush}" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="FontWeight" Value="SemiBold" />
+            </Style>
+            <Style x:Key="CaptionStyle" TargetType="TextBlock">
+                <Setter Property="Foreground" Value="{StaticResource TextSecondaryBrush}" />
+                <Setter Property="FontSize" Value="12" />
+            </Style>
+            <Style x:Key="MonoStyle" TargetType="TextBlock">
+                <Setter Property="FontFamily" Value="Cascadia Mono, Consolas" />
+                <Setter Property="Foreground" Value="{StaticResource TextPrimaryBrush}" />
+            </Style>
+            <Style x:Key="FlatListStyle" TargetType="ListViewItem">
+                <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                <Setter Property="Padding" Value="0" />
+                <Setter Property="Margin" Value="0,0,0,7" />
+                <Setter Property="MinHeight" Value="0" />
+                <Setter Property="CornerRadius" Value="11" />
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

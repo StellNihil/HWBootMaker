@@ -1,0 +1,8 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+VIRTUAL_SAMPLE old_sha=F68928CD26A681A9 old_refs=13 old_fake_returns=4 old_submenus=13 sim_saved=True simulated_key=D3A00002-1A2B-4C3D-8E4F-000000000002|0x120|1/D3A00002-1A2B-4C3D-8E4F-000000000002|0x120|1
+VIRTUAL_SAMPLE new_sha=4024F549A424CFEB new_refs=9 new_fake_returns=0 new_submenus=9 refreshed=1 same_record_id=True sha_updated=True simulated_count=1 sim_key_still_valid=True sim_label=Performance forms=15 questions=57 options=60
+VIRTUAL_FORM 0x150 启动设备顺序 items=5 refs=0 visible=5 submenus=0 prompts=虚拟启动设备 / 第一启动设备 / 从虚拟 USB 启动 / 从虚拟网络启动 / 虚拟磁盘
+VIRTUAL_FORM 0x210 存储设备密码 items=4 refs=0 visible=4 submenus=0 prompts=虚拟 NVMe 0 / 硬盘管理员密码 / 硬盘用户密码 / 安全存储状态
+VIRTUAL_FORM 0x310 EFI 启动顺序 items=3 refs=0 visible=3 submenus=0 prompts=EFI 设备顺序 / 第一 EFI 设备 / 第二 EFI 设备
+VIRTUAL_FORM 0x320 传统启动顺序 items=3 refs=0 visible=3 submenus=0 prompts=传统启动设备顺序（虚拟） / 第一传统设备 / 传统 USB 启动
+VIRTUAL_CLEAN_AND_MIGRATION_OK=True

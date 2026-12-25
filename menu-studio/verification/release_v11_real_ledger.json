@@ -1,0 +1,232 @@
+{
+  "SchemaVersion": 1,
+  "VirtualDemoSeeded": true,
+  "GuideCompleted": true,
+  "LastSelectedId": "",
+  "UpdatedUtc": "2026-12-25T15:03:03.6859851+00:00",
+  "Records": [
+    {
+      "Id": "r159b0b5ab55",
+      "DisplayName": "HookeG_BIOS_P02-02W-0S3_1.15.exe",
+      "Kind": "imported",
+      "OriginalPath": "D:\\workspace\\bios-mod\\original\\HookeG_BIOS_P02-02W-0S3_1.15.exe",
+      "SnapshotPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\source\\HookeG_BIOS_P02-02W-0S3_1.15.exe",
+      "Size": 5988408,
+      "Sha256": "4B527E81843E921803D42D8921F48022264D7130703FFB592E2DDD871E90E35D",
+      "ImportedUtc": "2026-12-25T15:02:35.6559113+00:00",
+      "LastAnalyzedUtc": "2026-12-25T15:02:51.1313082+00:00",
+      "Status": "ready",
+      "Error": "",
+      "RecordDirectory": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55",
+      "CatalogPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\artifacts\\menu_catalog.json",
+      "PathIndexPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\artifacts\\MENU_PATHS.txt",
+      "LastEngineLog": "[menu] Input: HookeG_BIOS_P02-02W-0S3_1.15.exe (5988408 bytes)\r\n[menu] Static unpack + raw UEFI module inventory (FWAtlas)...\r\n[menu] HII: E023X7 -> 1 FormSet(s), 2 Form(s)\r\n[menu] HII: BootManagerDxe -> 1 FormSet(s), 1 Form(s)\r\n[menu] HII: BootMaintDxe -> 2 FormSet(s), 29 Form(s)\r\n[menu] HII: DeviceManagerDxe -> 1 FormSet(s), 3 Form(s)\r\n[menu] HII: DriverHealthManagerDxe -> 2 FormSet(s), 2 Form(s)\r\n[menu] HII: SecureBootMgrDxe -> 1 FormSet(s), 20 Form(s)\r\n[menu] HII: H2OFormDialogDxe -> 8 FormSet(s), 8 Form(s)\r\n[menu] HII: Ip4Dxe -> 1 FormSet(s), 1 Form(s)\r\n[menu] HII: Ip6Dxe -> 1 FormSet(s), 3 Form(s)\r\n[menu] HII: SetupUtility -> 8 FormSet(s), 210 Form(s)\r\n[menu] HII: FrontPageDxe -> 1 FormSet(s), 1 Form(s)\r\n[menu] HII: H2OUveConfigUtilDxe -> 1 FormSet(s), 1 Form(s)\r\n[menu] HII: RtkUndiDxe.efi -> 1 FormSet(s), 7 Form(s)\r\n[menu] DONE: 8 FormSet(s), 210 Form(s), 4460 question(s), scanned 484 modules in 13.36s\r\n",
+      "Summary": {
+        "Family": "Insyde H2O",
+        "FirmwareId": "fw001",
+        "FirmwareVolumes": 30,
+        "PeModules": 484,
+        "ModulesScanned": 484,
+        "HiiModuleCount": 13,
+        "FormSetCount": 8,
+        "VisibleFormSetCount": 6,
+        "HiddenFormSetCount": 2,
+        "FormCount": 210,
+        "ReachableFormCount": 204,
+        "QuestionCount": 4460,
+        "OptionCount": 8283,
+        "SubmenuCount": 212,
+        "ConditionalCount": 4448,
+        "WarningCount": 1,
+        "OtherFormSetCount": 21,
+        "ElapsedSeconds": 13.36
+      },
+      "SimulatedSelections": {},
+      "Candidates": [
+        {
+          "FirmwareId": "fw001",
+          "FirmwareSha256": "A585E58F4F474F15F8B287F72BD7A4AAD274FB530BFB11201D8224784AB3C22B",
+          "Family": "Insyde H2O",
+          "ModuleName": "H2OFormBrowserDxe",
+          "ModuleSha256": "48225AF6372AA835926338DCD9B986F53F2555AC2B1D37FB3741144C60635436",
+          "ModuleSize": 200320,
+          "LaunchTarget": "SetupUtilityApp",
+          "Guid": "C1E0B01A-607E-4B75-B8BB-0631ECFAACF2",
+          "Status": "unverified_candidate",
+          "PatternHex": "1AB0E0C17E60754BB8BB0631ECFAACF200000000",
+          "ReplacementHex": "1AB0E0C17E60754BB8BB0631ECFAACF201000000",
+          "ConfigSha256": "6513727B1AC3AAB70CD8B74D1F740660B483E502AFA3900BA676E4C76DB24344",
+          "ConfidenceReason": "Hidden flag 0 in a contiguous H2OFormBrowserDxe-style table; target meaning and safety are NOT validated for this firmware.",
+          "Verified": false,
+          "Buildable": true,
+          "PatternOccurrences": 1,
+          "FileOffset": "0x2d5c8",
+          "Rva": "0x2d5c8"
+        },
+        {
+          "FirmwareId": "fw001",
+          "FirmwareSha256": "A585E58F4F474F15F8B287F72BD7A4AAD274FB530BFB11201D8224784AB3C22B",
+          "Family": "Insyde H2O",
+          "ModuleName": "H2OFormBrowserDxe",
+          "ModuleSha256": "48225AF6372AA835926338DCD9B986F53F2555AC2B1D37FB3741144C60635436",
+          "ModuleSize": 200320,
+          "LaunchTarget": "SetupUtilityApp",
+          "Guid": "C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC",
+          "Status": "verified_recipe",
+          "PatternHex": "9E76D4C6487F2A4D98E987ADCCF35CCC00000000",
+          "ReplacementHex": "9E76D4C6487F2A4D98E987ADCCF35CCC01000000",
+          "ConfigSha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA",
+          "ConfidenceReason": "Exact validated target firmware SHA-256, module SHA-256 and GUID; this recipe was previously verified on the real Huawei HKFG-XX BIOS 1.15 target.",
+          "Verified": true,
+          "Buildable": true,
+          "PatternOccurrences": 1,
+          "FileOffset": "0x2d5dc",
+          "Rva": "0x2d5dc"
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "kit-20261225-150303-8a5fa2",
+          "CreatedUtc": "2026-12-25T15:03:03.6850691+00:00",
+          "Profile": "srep",
+          "CandidateGuid": "C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC",
+          "Verified": true,
+          "Status": "verified_recipe",
+          "OutputDirectory": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\outputs\\20261225-230259_srep_C6D4769E_6d90",
+          "ManifestPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\outputs\\20261225-230259_srep_C6D4769E_6d90\\HWBOOT_KIT.json",
+          "ConfigPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\outputs\\20261225-230259_srep_C6D4769E_6d90\\SREP_Config.cfg",
+          "Files": [
+            {
+              "Path": "EFI/BOOT/BOOTX64.EFI",
+              "Size": 16704,
+              "Sha256": "53375D86BAAAB12E4D472F89E848D9958A2492B66019158E878392FE42F7DCD6"
+            },
+            {
+              "Path": "EFI/BOOT/SREP_Config.cfg",
+              "Size": 173,
+              "Sha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA"
+            },
+            {
+              "Path": "EFI/SREP_Config.cfg",
+              "Size": 173,
+              "Sha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA"
+            },
+            {
+              "Path": "SREP_Config.cfg",
+              "Size": 173,
+              "Sha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA"
+            },
+            {
+              "Path": "HWBOOT_KIT.json",
+              "Size": 2904,
+              "Sha256": "F8C406E82AEAA970D35E695B31BF4A50056674E1130F0714AD5D5E8FAA534AA9"
+            },
+            {
+              "Path": "README_TOOL.txt",
+              "Size": 1754,
+              "Sha256": "7E1C78914F2B3F27B890754512FC6A4C6FD36AF64EF3D69C388569F1B6F70555"
+            }
+          ]
+        },
+        {
+          "Id": "kit-20261225-150258-c50737",
+          "CreatedUtc": "2026-12-25T15:02:58.7318216+00:00",
+          "Profile": "full",
+          "CandidateGuid": "C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC",
+          "Verified": true,
+          "Status": "verified_recipe",
+          "OutputDirectory": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\outputs\\20261225-230254_full_C6D4769E_4231",
+          "ManifestPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\outputs\\20261225-230254_full_C6D4769E_4231\\HWBOOT_KIT.json",
+          "ConfigPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r159b0b5ab55\\outputs\\20261225-230254_full_C6D4769E_4231\\SREP_Config.cfg",
+          "Files": [
+            {
+              "Path": "EFI/BOOT/BIOSAUTO.EFI",
+              "Size": 69120,
+              "Sha256": "ED1F4C40D18E09A318C47C4610D5468FA7B7F854AEC7941FBBD5825C2C337C69"
+            },
+            {
+              "Path": "EFI/BOOT/BIOSSTATE.EFI",
+              "Size": 69120,
+              "Sha256": "306D5B811E55465114B63B4F1A9B0C333C575E7EA0BE05DDBC684FECF0EEED53"
+            },
+            {
+              "Path": "EFI/BOOT/BOOTX64.EFI",
+              "Size": 89600,
+              "Sha256": "D13728B53C3813E3CB3CA0763CAC3DBAB3753D6241C81DE07A5FEC85BD01D00B"
+            },
+            {
+              "Path": "EFI/BOOT/SREP.EFI",
+              "Size": 16704,
+              "Sha256": "53375D86BAAAB12E4D472F89E848D9958A2492B66019158E878392FE42F7DCD6"
+            },
+            {
+              "Path": "EFI/BOOT/SREP_Config.cfg",
+              "Size": 173,
+              "Sha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA"
+            },
+            {
+              "Path": "EFI/SREP_Config.cfg",
+              "Size": 173,
+              "Sha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA"
+            },
+            {
+              "Path": "SREP_Config.cfg",
+              "Size": 173,
+              "Sha256": "830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA"
+            },
+            {
+              "Path": "HWBOOT_KIT.json",
+              "Size": 3834,
+              "Sha256": "C362DC7F276E063202810518705E1988CBBB285F79FB7A9E89A9F0308A7EBB01"
+            },
+            {
+              "Path": "README_TOOL.txt",
+              "Size": 2237,
+              "Sha256": "4B9EF72875A96635549EFA6DFE10005830E95C0AD8106D4DD42A3B81D385A6E2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "r41800ab3fb7",
+      "DisplayName": "VirtualDemo_BIOS_1.0.vbios.json",
+      "Kind": "virtual",
+      "OriginalPath": "D:\\workspace\\HWBootMaker\\menu-studio\\publish\\win-x64\\Assets\\VirtualBIOS\\VirtualDemo_BIOS_1.0.vbios.json",
+      "SnapshotPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r41800ab3fb7\\source\\VirtualDemo_BIOS_1.0.vbios.json",
+      "Size": 91718,
+      "Sha256": "F68928CD26A681A91C6571C42E0AACFB56114F98ABAB94221CE3FB0417FFD122",
+      "ImportedUtc": "2026-12-25T15:02:35.5538262+00:00",
+      "LastAnalyzedUtc": "2026-12-25T15:02:35.6437188+00:00",
+      "Status": "ready",
+      "Error": "",
+      "RecordDirectory": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r41800ab3fb7",
+      "CatalogPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\release_v11_real_ws\\sources\\r41800ab3fb7\\catalog\\menu_catalog.json",
+      "PathIndexPath": "",
+      "LastEngineLog": "Virtual menu sample loaded directly (no firmware execution).",
+      "Summary": {
+        "Family": "Virtual H2O Demo",
+        "FirmwareId": "virtual001",
+        "FirmwareVolumes": 1,
+        "PeModules": 0,
+        "ModulesScanned": 1,
+        "HiiModuleCount": 1,
+        "FormSetCount": 6,
+        "VisibleFormSetCount": 5,
+        "HiddenFormSetCount": 1,
+        "FormCount": 15,
+        "ReachableFormCount": 14,
+        "QuestionCount": 57,
+        "OptionCount": 60,
+        "SubmenuCount": 13,
+        "ConditionalCount": 7,
+        "WarningCount": 1,
+        "OtherFormSetCount": 0,
+        "ElapsedSeconds": 0
+      },
+      "SimulatedSelections": {},
+      "Candidates": [],
+      "Outputs": []
+    }
+  ]
+}

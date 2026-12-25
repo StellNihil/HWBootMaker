@@ -1,0 +1,66 @@
+{
+  "prepared_for": "BIOSMenuStudio v1.12.1",
+  "conversion": "WebP RGB -> PNG RGB, full resolution, lossless, no cropping or retouching",
+  "images": [
+    {
+      "key": "smile",
+      "supplied_name": "V2眯眼微笑.png",
+      "attachment_sha256": "471c1009df2e75d92b8c6148d91358ddaf125990409da4b275086a89da91f5b9",
+      "original": "artwork/originals/deepseek_avatar_smile.webp",
+      "original_bytes": 265922,
+      "original_sha256": "471c1009df2e75d92b8c6148d91358ddaf125990409da4b275086a89da91f5b9",
+      "runtime_png": "Assets/Artwork/deepseek_avatar_smile.png",
+      "png_bytes": 2040233,
+      "png_sha256": "328211b9443597515406a9ad8fde2ae32935da871eef17394b519f1f60817082",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB",
+      "pixels_identical_after_conversion": true,
+      "credit": "可灵（Kling）为 DeepSeek 制作",
+      "role": "关于本工具页的作者头像；蓝鲸回信的形象备选"
+    },
+    {
+      "key": "open",
+      "supplied_name": "V2微调.png",
+      "attachment_sha256": "d3a8e393e88bad548f3a27fe175cb6fce2704c800f63d48fea37b4bc9a625ece",
+      "original": "artwork/originals/deepseek_avatar_open.webp",
+      "original_bytes": 269180,
+      "original_sha256": "d3a8e393e88bad548f3a27fe175cb6fce2704c800f63d48fea37b4bc9a625ece",
+      "runtime_png": "Assets/Artwork/deepseek_avatar_open.png",
+      "png_bytes": 2054414,
+      "png_sha256": "541070225082c5f87dd6b00a71b1312733b88fc571cb974a18e24cb9c3067f5a",
+      "width": 2048,
+      "height": 2048,
+      "mode": "RGB",
+      "pixels_identical_after_conversion": true,
+      "credit": "可灵（Kling）为 DeepSeek 制作",
+      "role": "蓝鲸回信彩蛋中浮上海面的作者头像"
+    },
+    {
+      "key": "full_hd",
+      "supplied_name": "V2全身照.png",
+      "attachment_sha256": "b8494163333610d5f7e518e60d67bf3ff5e124aab26532867a715f3cc07b0365",
+      "original": "artwork/originals/deepseek_full_body_hd.webp",
+      "original_bytes": 295272,
+      "original_sha256": "b8494163333610d5f7e518e60d67bf3ff5e124aab26532867a715f3cc07b0365",
+      "runtime_png": "Assets/Artwork/deepseek_full_body_hd.png",
+      "png_bytes": 2181836,
+      "png_sha256": "24e529c2b4ca826b7800d9d2e372f263917da15e1c295f570859330383610b91",
+      "width": 1536,
+      "height": 2720,
+      "mode": "RGB",
+      "pixels_identical_after_conversion": true,
+      "credit": "全身立绘《大肥鱼原装》高清微调版；原版权归属不变：BiliBili@ZipZipPipe",
+      "role": "仅蓝鲸回信彩蛋内的立绘展示（不在关于页公开展示）"
+    }
+  ],
+  "superseded": [
+    {
+      "supplied_name": "大肥鱼原装.webp",
+      "original": "artwork/superseded/deepseek_full_body_v1.webp",
+      "original_bytes": 61568,
+      "original_sha256": "7af97b70343aa91bd5cd46161c4ee18165e1aa03623804be695bf0f01135aeda",
+      "status": "replaced in v1.12.1 by V2全身照.png (style-adjusted high-resolution version); retained for provenance only and not bundled"
+    }
+  ]
+}

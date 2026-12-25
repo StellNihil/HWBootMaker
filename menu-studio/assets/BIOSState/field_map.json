@@ -1,0 +1,2709 @@
+{
+  "source_ifr": "D:\\workspace\\bios-mod\\extracted\\v115\\SetupUtility_pe32.bin.3.0.en-US.uefi.ifr.txt",
+  "fields": [
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1687,
+      "offset_hex": "0x697",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Active Trip Point 1",
+      "label": "Active Trip Point 1",
+      "category": "热管理与风扇保护",
+      "unit_hint": "°C；默认55",
+      "flags": "0x10",
+      "min": 15,
+      "max": 127,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 127
+        },
+        {
+          "label": "15 C",
+          "value": 15
+        },
+        {
+          "label": "23 C",
+          "value": 23
+        },
+        {
+          "label": "31 C",
+          "value": 31
+        },
+        {
+          "label": "39 C",
+          "value": 39
+        },
+        {
+          "label": "47 C",
+          "value": 47
+        },
+        {
+          "label": "55 C",
+          "value": 55
+        },
+        {
+          "label": "63 C",
+          "value": 63
+        },
+        {
+          "label": "71 C",
+          "value": 71
+        },
+        {
+          "label": "79 C",
+          "value": 79
+        },
+        {
+          "label": "87 C",
+          "value": 87
+        },
+        {
+          "label": "95 C",
+          "value": 95
+        },
+        {
+          "label": "103 C",
+          "value": 103
+        },
+        {
+          "label": "111 C",
+          "value": 111
+        },
+        {
+          "label": "119 C (POR)",
+          "value": 119
+        }
+      ],
+      "question_id": "0xedb",
+      "ifr_line": 27388
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1688,
+      "offset_hex": "0x698",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Active Trip Point 0",
+      "label": "Active Trip Point 0",
+      "category": "热管理与风扇保护",
+      "unit_hint": "°C；默认71",
+      "flags": "0x10",
+      "min": 15,
+      "max": 127,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 127
+        },
+        {
+          "label": "15 C",
+          "value": 15
+        },
+        {
+          "label": "23 C",
+          "value": 23
+        },
+        {
+          "label": "31 C",
+          "value": 31
+        },
+        {
+          "label": "39 C",
+          "value": 39
+        },
+        {
+          "label": "47 C",
+          "value": 47
+        },
+        {
+          "label": "55 C",
+          "value": 55
+        },
+        {
+          "label": "63 C",
+          "value": 63
+        },
+        {
+          "label": "71 C",
+          "value": 71
+        },
+        {
+          "label": "79 C",
+          "value": 79
+        },
+        {
+          "label": "87 C",
+          "value": 87
+        },
+        {
+          "label": "95 C",
+          "value": 95
+        },
+        {
+          "label": "103 C",
+          "value": 103
+        },
+        {
+          "label": "111 C",
+          "value": 111
+        },
+        {
+          "label": "119 C (POR)",
+          "value": 119
+        }
+      ],
+      "question_id": "0xed9",
+      "ifr_line": 27368
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1689,
+      "offset_hex": "0x699",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "Active Trip Point 1 Fan Speed",
+      "label": "Active Trip Point 1 Fan Speed",
+      "category": "热管理与风扇保护",
+      "unit_hint": "%；默认75",
+      "flags": "0x10",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 75,
+      "options": [],
+      "question_id": "0xedc",
+      "ifr_line": 27405
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1690,
+      "offset_hex": "0x69a",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "Active Trip Point 0 Fan Speed",
+      "label": "Active Trip Point 0 Fan Speed",
+      "category": "热管理与风扇保护",
+      "unit_hint": "%；默认100",
+      "flags": "0x10",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 100,
+      "options": [],
+      "question_id": "0xeda",
+      "ifr_line": 27385
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1691,
+      "offset_hex": "0x69b",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Passive Trip Point",
+      "label": "Passive Trip Point",
+      "category": "热管理与风扇保护",
+      "unit_hint": "°C；默认95",
+      "flags": "0x10",
+      "min": 15,
+      "max": 127,
+      "step": 0,
+      "default": 95,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 127
+        },
+        {
+          "label": "15 C",
+          "value": 15
+        },
+        {
+          "label": "23 C",
+          "value": 23
+        },
+        {
+          "label": "31 C",
+          "value": 31
+        },
+        {
+          "label": "39 C",
+          "value": 39
+        },
+        {
+          "label": "47 C",
+          "value": 47
+        },
+        {
+          "label": "55 C",
+          "value": 55
+        },
+        {
+          "label": "63 C",
+          "value": 63
+        },
+        {
+          "label": "71 C",
+          "value": 71
+        },
+        {
+          "label": "79 C",
+          "value": 79
+        },
+        {
+          "label": "87 C",
+          "value": 87
+        },
+        {
+          "label": "95 C",
+          "value": 95
+        },
+        {
+          "label": "103 C",
+          "value": 103
+        },
+        {
+          "label": "111 C",
+          "value": 111
+        },
+        {
+          "label": "119 C (POR)",
+          "value": 119
+        }
+      ],
+      "question_id": "0xedd",
+      "ifr_line": 27408
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1692,
+      "offset_hex": "0x69c",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Critical Trip Point",
+      "label": "Critical Trip Point",
+      "category": "热管理与风扇保护",
+      "unit_hint": "°C；默认119",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 119,
+      "options": [
+        {
+          "label": "15 C",
+          "value": 15
+        },
+        {
+          "label": "23 C",
+          "value": 23
+        },
+        {
+          "label": "31 C",
+          "value": 31
+        },
+        {
+          "label": "39 C",
+          "value": 39
+        },
+        {
+          "label": "47 C",
+          "value": 47
+        },
+        {
+          "label": "55 C",
+          "value": 55
+        },
+        {
+          "label": "63 C",
+          "value": 63
+        },
+        {
+          "label": "71 C",
+          "value": 71
+        },
+        {
+          "label": "79 C",
+          "value": 79
+        },
+        {
+          "label": "87 C",
+          "value": 87
+        },
+        {
+          "label": "95 C",
+          "value": 95
+        },
+        {
+          "label": "103 C",
+          "value": 103
+        },
+        {
+          "label": "111 C",
+          "value": 111
+        },
+        {
+          "label": "119 C (POR)",
+          "value": 119
+        },
+        {
+          "label": "127 C",
+          "value": 127
+        },
+        {
+          "label": "130 C",
+          "value": 130
+        }
+      ],
+      "question_id": "0xed8",
+      "ifr_line": 0
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1696,
+      "offset_hex": "0x6a0",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Active Trip Points",
+      "label": "Active Trip Points enable",
+      "category": "热管理与风扇保护",
+      "unit_hint": "ACPI主动冷却总开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xee1",
+      "ifr_line": 27437
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1697,
+      "offset_hex": "0x6a1",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Passive Trip Points",
+      "label": "Passive Trip Points enable",
+      "category": "热管理与风扇保护",
+      "unit_hint": "ACPI被动冷却总开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xee2",
+      "ifr_line": 27441
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1698,
+      "offset_hex": "0x6a2",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Critical Trip Points",
+      "label": "Critical Trip Points enable",
+      "category": "热管理与风扇保护",
+      "unit_hint": "临界关机保护开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xee3",
+      "ifr_line": 27445
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1711,
+      "offset_hex": "0x6af",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "CPU Temp",
+      "label": "CPU Temp (OS-hang fallback)",
+      "category": "热管理与风扇保护",
+      "unit_hint": "°C；卡死保护，默认72",
+      "flags": "0x10",
+      "min": 1,
+      "max": 110,
+      "step": 1,
+      "default": 72,
+      "options": [],
+      "question_id": "0xeea",
+      "ifr_line": 27472
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1712,
+      "offset_hex": "0x6b0",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "CPU Fan Speed",
+      "label": "CPU Fan Speed (OS-hang fallback)",
+      "category": "热管理与风扇保护",
+      "unit_hint": "%；卡死保护，默认65",
+      "flags": "0x10",
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "default": 65,
+      "options": [],
+      "question_id": "0xeeb",
+      "ifr_line": 27475
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1713,
+      "offset_hex": "0x6b1",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Intel(R) Dynamic Tuning Technology",
+      "label": "Intel Dynamic Tuning Technology",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "DTT 总开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": 1,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xeec",
+      "ifr_line": 27486
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1714,
+      "offset_hex": "0x6b2",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "Intel(R) Dynamic Tuning Technology Configuration",
+      "label": "DTT Configuration bitmap",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "位图配置",
+      "flags": "0x10",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "default": 0,
+      "options": [],
+      "question_id": "0xef0",
+      "ifr_line": 27511
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1715,
+      "offset_hex": "0x6b3",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Processor Thermal Device",
+      "label": "Processor Thermal Device",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "处理器热设备",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "SA Thermal Device",
+          "value": 1
+        }
+      ],
+      "question_id": "0xeee",
+      "ifr_line": 27498
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1723,
+      "offset_hex": "0x6bb",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "FAN1 Device",
+      "label": "FAN1 Device",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "风扇1参与者",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xef1",
+      "ifr_line": 27516
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 1729,
+      "offset_hex": "0x6c1",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "INT3400 Device",
+      "label": "INT3400 Device",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "DTT 设备",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xeed",
+      "ifr_line": 27494
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 2681,
+      "offset_hex": "0xa79",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "FAN2 Device",
+      "label": "FAN2 Device",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "风扇2参与者",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xef2",
+      "ifr_line": 27523
+    },
+    {
+      "var": "Setup",
+      "var_guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+      "varstore_id": "0x1",
+      "offset": 2682,
+      "offset_hex": "0xa7a",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "FAN3 Device",
+      "label": "FAN3 Device",
+      "category": "Intel DTT / 风扇设备",
+      "unit_hint": "风扇3参与者",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xef3",
+      "ifr_line": 27530
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 5,
+      "offset_hex": "0x5",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Hyper-Threading",
+      "label": "Hyper-Threading",
+      "category": "CPU 线程与核心",
+      "unit_hint": "逻辑处理器开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x1417",
+      "ifr_line": 1353
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 6,
+      "offset_hex": "0x6",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Active Performance-cores",
+      "label": "Active Performance-cores",
+      "category": "CPU 线程与核心",
+      "unit_hint": "启用的 P-core 数",
+      "flags": "0x10",
+      "min": 1,
+      "max": 255,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "All",
+          "value": 255
+        }
+      ],
+      "question_id": "0x8e",
+      "ifr_line": 1179
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 9,
+      "offset_hex": "0x9",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Intel(R) SpeedStep(tm)",
+      "label": "Intel SpeedStep",
+      "category": "Turbo 与节能控制",
+      "unit_hint": "多频段支持",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x140a",
+      "ifr_line": 1633
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 11,
+      "offset_hex": "0xb",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Intel(R) Speed Shift Technology",
+      "label": "Intel Speed Shift Technology",
+      "category": "Turbo 与节能控制",
+      "unit_hint": "硬件 P-state",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x1408",
+      "ifr_line": 1642
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 19,
+      "offset_hex": "0x13",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Boot performance mode",
+      "label": "Boot performance mode",
+      "category": "启动与其他",
+      "unit_hint": "只影响早期启动",
+      "flags": "0x10",
+      "min": 0,
+      "max": 2,
+      "step": 0,
+      "default": 2,
+      "options": [
+        {
+          "label": "Max Battery",
+          "value": 0
+        },
+        {
+          "label": "Max Non-Turbo Performance",
+          "value": 1
+        },
+        {
+          "label": "Turbo Performance",
+          "value": 2
+        }
+      ],
+      "question_id": "0x1578",
+      "ifr_line": 1622
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 20,
+      "offset_hex": "0x14",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "C states",
+      "label": "C states",
+      "category": "Turbo 与节能控制",
+      "unit_hint": "空闲 C-state",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": 1,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x1406",
+      "ifr_line": 1777
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 22,
+      "offset_hex": "0x16",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Turbo Mode",
+      "label": "Turbo Mode",
+      "category": "Turbo 与节能控制",
+      "unit_hint": "睿频总开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x1579",
+      "ifr_line": 1699
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 23,
+      "offset_hex": "0x17",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Power Limit 1",
+      "label": "Power Limit 1 (PACKAGE)",
+      "category": "CPU 功耗限制 PL1/PL2/PL4",
+      "unit_hint": "mW；0=默认/不覆盖；45W=45000",
+      "flags": "0x12",
+      "min": 0,
+      "max": 4095875,
+      "step": 125,
+      "default": 0,
+      "options": [],
+      "question_id": "0x113",
+      "ifr_line": 2636
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 27,
+      "offset_hex": "0x1b",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Power Limit 1 Override",
+      "label": "Power Limit 1 Override",
+      "category": "CPU 功耗限制 PL1/PL2/PL4",
+      "unit_hint": "PL1 覆盖开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x112",
+      "ifr_line": 2625
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 28,
+      "offset_hex": "0x1c",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Power Limit 1 Time Window",
+      "label": "Power Limit 1 Time Window",
+      "category": "CPU 功耗限制 PL1/PL2/PL4",
+      "unit_hint": "秒；0=移动默认约28s",
+      "flags": "0x10",
+      "min": 0,
+      "max": 128,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "0",
+          "value": 0
+        },
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "2",
+          "value": 2
+        },
+        {
+          "label": "3",
+          "value": 3
+        },
+        {
+          "label": "4",
+          "value": 4
+        },
+        {
+          "label": "5",
+          "value": 5
+        },
+        {
+          "label": "6",
+          "value": 6
+        },
+        {
+          "label": "7",
+          "value": 7
+        },
+        {
+          "label": "8",
+          "value": 8
+        },
+        {
+          "label": "10",
+          "value": 10
+        },
+        {
+          "label": "12",
+          "value": 12
+        },
+        {
+          "label": "14",
+          "value": 14
+        },
+        {
+          "label": "16",
+          "value": 16
+        },
+        {
+          "label": "20",
+          "value": 20
+        },
+        {
+          "label": "24",
+          "value": 24
+        },
+        {
+          "label": "28",
+          "value": 28
+        },
+        {
+          "label": "32",
+          "value": 32
+        },
+        {
+          "label": "40",
+          "value": 40
+        },
+        {
+          "label": "48",
+          "value": 48
+        },
+        {
+          "label": "56",
+          "value": 56
+        },
+        {
+          "label": "64",
+          "value": 64
+        },
+        {
+          "label": "80",
+          "value": 80
+        },
+        {
+          "label": "96",
+          "value": 96
+        },
+        {
+          "label": "112",
+          "value": 112
+        },
+        {
+          "label": "128",
+          "value": 128
+        }
+      ],
+      "question_id": "0x114",
+      "ifr_line": 2645
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 29,
+      "offset_hex": "0x1d",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Power Limit 2 Override",
+      "label": "Power Limit 2 Override",
+      "category": "CPU 功耗限制 PL1/PL2/PL4",
+      "unit_hint": "PL2 覆盖开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x115",
+      "ifr_line": 2676
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 30,
+      "offset_hex": "0x1e",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Power Limit 2",
+      "label": "Power Limit 2 (PACKAGE)",
+      "category": "CPU 功耗限制 PL1/PL2/PL4",
+      "unit_hint": "mW；0=平台默认",
+      "flags": "0x12",
+      "min": 0,
+      "max": 4095875,
+      "step": 125,
+      "default": 0,
+      "options": [],
+      "question_id": "0x116",
+      "ifr_line": 2686
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 42,
+      "offset_hex": "0x2a",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Power Limit 4 Override",
+      "label": "Power Limit 4 Override",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "瞬态保护覆盖开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xb2",
+      "ifr_line": 1757
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 43,
+      "offset_hex": "0x2b",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Power Limit 4",
+      "label": "Power Limit 4",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "mW；PL4",
+      "flags": "0x12",
+      "min": 0,
+      "max": 4095875,
+      "step": 125,
+      "default": 0,
+      "options": [],
+      "question_id": "0xb3",
+      "ifr_line": 1764
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 47,
+      "offset_hex": "0x2f",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Power Limit 4 Lock",
+      "label": "Power Limit 4 Lock",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "PL4 锁定",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xb4",
+      "ifr_line": 1770
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 48,
+      "offset_hex": "0x30",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Package Power Limit MSR Lock",
+      "label": "Package Power Limit MSR Lock",
+      "category": "CPU 功耗限制 PL1/PL2/PL4",
+      "unit_hint": "MSR 锁定",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x111",
+      "ifr_line": 2618
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 49,
+      "offset_hex": "0x31",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Platform PL1 Enable",
+      "label": "Platform PL1 Enable",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "整机平台 PL1 开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xad",
+      "ifr_line": 1710
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 50,
+      "offset_hex": "0x32",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Platform PL1 Power",
+      "label": "Platform PL1 Power",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "mW或百分比编码",
+      "flags": "0x12",
+      "min": 0,
+      "max": 4095875,
+      "step": 125,
+      "default": 0,
+      "options": [],
+      "question_id": "0xae",
+      "ifr_line": 1716
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 54,
+      "offset_hex": "0x36",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Platform PL1 Time Window",
+      "label": "Platform PL1 Time Window",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "秒",
+      "flags": "0x10",
+      "min": 0,
+      "max": 128,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "0",
+          "value": 0
+        },
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "2",
+          "value": 2
+        },
+        {
+          "label": "3",
+          "value": 3
+        },
+        {
+          "label": "4",
+          "value": 4
+        },
+        {
+          "label": "5",
+          "value": 5
+        },
+        {
+          "label": "6",
+          "value": 6
+        },
+        {
+          "label": "7",
+          "value": 7
+        },
+        {
+          "label": "8",
+          "value": 8
+        },
+        {
+          "label": "10",
+          "value": 10
+        },
+        {
+          "label": "12",
+          "value": 12
+        },
+        {
+          "label": "14",
+          "value": 14
+        },
+        {
+          "label": "16",
+          "value": 16
+        },
+        {
+          "label": "20",
+          "value": 20
+        },
+        {
+          "label": "24",
+          "value": 24
+        },
+        {
+          "label": "28",
+          "value": 28
+        },
+        {
+          "label": "32",
+          "value": 32
+        },
+        {
+          "label": "40",
+          "value": 40
+        },
+        {
+          "label": "48",
+          "value": 48
+        },
+        {
+          "label": "56",
+          "value": 56
+        },
+        {
+          "label": "64",
+          "value": 64
+        },
+        {
+          "label": "80",
+          "value": 80
+        },
+        {
+          "label": "96",
+          "value": 96
+        },
+        {
+          "label": "112",
+          "value": 112
+        },
+        {
+          "label": "128",
+          "value": 128
+        }
+      ],
+      "question_id": "0xaf",
+      "ifr_line": 1719
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 55,
+      "offset_hex": "0x37",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Platform PL2 Enable",
+      "label": "Platform PL2 Enable",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "整机平台 PL2 开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xb0",
+      "ifr_line": 1747
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 56,
+      "offset_hex": "0x38",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Platform PL2 Power",
+      "label": "Platform PL2 Power",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "mW或百分比编码",
+      "flags": "0x12",
+      "min": 0,
+      "max": 4095875,
+      "step": 125,
+      "default": 0,
+      "options": [],
+      "question_id": "0xb1",
+      "ifr_line": 1753
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 199,
+      "offset_hex": "0xc7",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "EC Turbo Control Mode",
+      "label": "EC Turbo Control Mode",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "EC 功耗策略开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0xcb",
+      "ifr_line": 1940
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 200,
+      "offset_hex": "0xc8",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "AC Brick Capacity",
+      "label": "AC Brick Capacity",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "适配器容量档位",
+      "flags": "0x10",
+      "min": 1,
+      "max": 3,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "90W AC Brick",
+          "value": 1
+        },
+        {
+          "label": "65W AC Brick",
+          "value": 2
+        },
+        {
+          "label": "75W AC Brick",
+          "value": 3
+        }
+      ],
+      "question_id": "0xcc",
+      "ifr_line": 1947
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 201,
+      "offset_hex": "0xc9",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "EC Polling Period",
+      "label": "EC Polling Period",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "10ms/计数",
+      "flags": "0x10",
+      "min": 1,
+      "max": 255,
+      "step": 1,
+      "default": 1,
+      "options": [],
+      "question_id": "0xcd",
+      "ifr_line": 1952
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 202,
+      "offset_hex": "0xca",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "EC Guard Band Value",
+      "label": "EC Guard Band Value",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "1W/计数",
+      "flags": "0x10",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 0,
+      "options": [],
+      "question_id": "0xce",
+      "ifr_line": 1955
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 203,
+      "offset_hex": "0xcb",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "EC Algorithm Selection",
+      "label": "EC Algorithm Selection",
+      "category": "平台功耗/EC 控制",
+      "unit_hint": "EC 算法编号",
+      "flags": "0x10",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 1,
+      "options": [],
+      "question_id": "0xcf",
+      "ifr_line": 1958
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 301,
+      "offset_hex": "0x12d",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "VR Config Enable",
+      "label": "VR Config Enable",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "VR 配置使能",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x13a",
+      "ifr_line": 2975
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 306,
+      "offset_hex": "0x132",
+      "size_bits": 16,
+      "kind": "numeric",
+      "prompt": "AC Loadline",
+      "label": "AC Loadline",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "1/100 mOhm；0=AUTO",
+      "flags": "0x11",
+      "min": 0,
+      "max": 62500,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x13b",
+      "ifr_line": 2991
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 316,
+      "offset_hex": "0x13c",
+      "size_bits": 16,
+      "kind": "numeric",
+      "prompt": "DC Loadline",
+      "label": "DC Loadline",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "1/100 mOhm；0=AUTO",
+      "flags": "0x11",
+      "min": 0,
+      "max": 62500,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x13c",
+      "ifr_line": 2994
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 391,
+      "offset_hex": "0x187",
+      "size_bits": 16,
+      "kind": "numeric",
+      "prompt": "VR Current Limit",
+      "label": "VR Current Limit (IccMax)",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "1/4A；400=100A；0=AUTO",
+      "flags": "0x11",
+      "min": 0,
+      "max": 2048,
+      "step": 1,
+      "default": 0,
+      "options": [],
+      "question_id": "0x145",
+      "ifr_line": 3026
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 401,
+      "offset_hex": "0x191",
+      "size_bits": 16,
+      "kind": "numeric",
+      "prompt": "TDC Current Limit",
+      "label": "TDC Current Limit",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "1/8A；1000=125A",
+      "flags": "0x11",
+      "min": 0,
+      "max": 32767,
+      "step": 125,
+      "default": 0,
+      "options": [],
+      "question_id": "0x148",
+      "ifr_line": 3052
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 411,
+      "offset_hex": "0x19b",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "TDC Enable",
+      "label": "TDC Enable",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "VR 热设计电流使能",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x147",
+      "ifr_line": 3046
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 416,
+      "offset_hex": "0x1a0",
+      "size_bits": 32,
+      "kind": "oneof",
+      "prompt": "TDC Time Window",
+      "label": "TDC Time Window",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "秒级窗口编码",
+      "flags": "0x12",
+      "min": 1000,
+      "max": 448000,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "1 sec",
+          "value": 1000
+        },
+        {
+          "label": "2 sec",
+          "value": 2000
+        },
+        {
+          "label": "3 sec",
+          "value": 3000
+        },
+        {
+          "label": "4 sec",
+          "value": 4000
+        },
+        {
+          "label": "5 sec",
+          "value": 5000
+        },
+        {
+          "label": "6 sec",
+          "value": 6000
+        },
+        {
+          "label": "7 sec",
+          "value": 7000
+        },
+        {
+          "label": "8 sec",
+          "value": 8000
+        },
+        {
+          "label": "10 sec",
+          "value": 10000
+        },
+        {
+          "label": "12 sec",
+          "value": 12000
+        },
+        {
+          "label": "14 sec",
+          "value": 14000
+        },
+        {
+          "label": "16 sec",
+          "value": 16000
+        },
+        {
+          "label": "20 sec",
+          "value": 20000
+        },
+        {
+          "label": "24 sec",
+          "value": 24000
+        },
+        {
+          "label": "28 sec",
+          "value": 28000
+        },
+        {
+          "label": "32 sec",
+          "value": 32000
+        },
+        {
+          "label": "40 sec",
+          "value": 40000
+        },
+        {
+          "label": "48 sec",
+          "value": 48000
+        },
+        {
+          "label": "56 sec",
+          "value": 56000
+        },
+        {
+          "label": "64 sec",
+          "value": 64000
+        },
+        {
+          "label": "80 sec",
+          "value": 80000
+        },
+        {
+          "label": "96 sec",
+          "value": 96000
+        },
+        {
+          "label": "112 sec",
+          "value": 112000
+        },
+        {
+          "label": "128 sec",
+          "value": 128000
+        },
+        {
+          "label": "160 sec",
+          "value": 160000
+        },
+        {
+          "label": "192 sec",
+          "value": 192000
+        },
+        {
+          "label": "224 sec",
+          "value": 224000
+        },
+        {
+          "label": "256 sec",
+          "value": 256000
+        },
+        {
+          "label": "320 sec",
+          "value": 320000
+        },
+        {
+          "label": "384 sec",
+          "value": 384000
+        },
+        {
+          "label": "448 sec",
+          "value": 448000
+        }
+      ],
+      "question_id": "0x149",
+      "ifr_line": 3055
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 446,
+      "offset_hex": "0x1be",
+      "size_bits": 16,
+      "kind": "numeric",
+      "prompt": "VR Voltage Limit",
+      "label": "VR Voltage Limit (VMAX)",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "mV",
+      "flags": "0x11",
+      "min": 0,
+      "max": 7999,
+      "step": 1,
+      "default": 0,
+      "options": [],
+      "question_id": "0x146",
+      "ifr_line": 3043
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 469,
+      "offset_hex": "0x1d5",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Energy Efficient Turbo",
+      "label": "Energy Efficient Turbo",
+      "category": "Turbo 与节能控制",
+      "unit_hint": "能效导向 turbo 策略",
+      "flags": "0x10",
+      "min": 0,
+      "max": 1,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x117",
+      "ifr_line": 2690
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 497,
+      "offset_hex": "0x1f1",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Enable All Thermal Functions",
+      "label": "Enable All Thermal Functions",
+      "category": "热管理与风扇保护",
+      "unit_hint": "自动热策略总开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 1,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x152f",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 559,
+      "offset_hex": "0x22f",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Active Efficient-cores",
+      "label": "Active Efficient-cores",
+      "category": "CPU 线程与核心",
+      "unit_hint": "启用的 E-core 数",
+      "flags": "0x10",
+      "min": 0,
+      "max": 255,
+      "step": 0,
+      "default": null,
+      "options": [
+        {
+          "label": "All",
+          "value": 255
+        }
+      ],
+      "question_id": "0x8f",
+      "ifr_line": 1237
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 810,
+      "offset_hex": "0x32a",
+      "size_bits": 16,
+      "kind": "numeric",
+      "prompt": "Fast Vmode Itrip ICC Limit",
+      "label": "Fast Vmode Itrip ICC Limit",
+      "category": "VR/EDP 电流与电压（保护参数）",
+      "unit_hint": "1/4A；保护阈值",
+      "flags": "0x11",
+      "min": 0,
+      "max": 2040,
+      "step": 1,
+      "default": 0,
+      "options": [],
+      "question_id": "0x10c6",
+      "ifr_line": 3038
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 551,
+      "offset_hex": "0x227",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Enable Configurable TDP",
+      "label": "Enable Configurable TDP",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "cTDP 总开关；1=应用cTDP",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 1,
+      "options": [
+        {
+          "label": "Applies to non-cTDP",
+          "value": 0
+        },
+        {
+          "label": "Applies to cTDP",
+          "value": 1
+        }
+      ],
+      "question_id": "0x175",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 68,
+      "offset_hex": "0x44",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Configurable TDP Boot Mode",
+      "label": "Configurable TDP Boot Mode",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "当前选用哪套预设；0=Nominal",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "Nominal",
+          "value": 0
+        },
+        {
+          "label": "Level1",
+          "value": 1
+        },
+        {
+          "label": "Level2",
+          "value": 2
+        },
+        {
+          "label": "Deactivate",
+          "value": 255
+        }
+      ],
+      "question_id": "0x176",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 69,
+      "offset_hex": "0x45",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Configurable TDP Lock",
+      "label": "Configurable TDP Lock",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "cTDP 锁",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x177",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 70,
+      "offset_hex": "0x46",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "CTDP BIOS control",
+      "label": "CTDP BIOS control",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "cTDP运行期ACPI控制开关",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "label": "Enabled",
+          "value": 1
+        }
+      ],
+      "question_id": "0x178",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 91,
+      "offset_hex": "0x5b",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Nominal PL1",
+      "label": "ConfigTDP Nominal Power Limit 1",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "mW；当前模式为Nominal时生效",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x179",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 95,
+      "offset_hex": "0x5f",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Nominal PL2",
+      "label": "ConfigTDP Nominal Power Limit 2",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "mW",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x17a",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 99,
+      "offset_hex": "0x63",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Nominal Time Window",
+      "label": "ConfigTDP Nominal PL1 Time Window",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "秒；0=移动默认28秒",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "0",
+          "value": 0
+        },
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "2",
+          "value": 2
+        },
+        {
+          "label": "3",
+          "value": 3
+        },
+        {
+          "label": "4",
+          "value": 4
+        },
+        {
+          "label": "5",
+          "value": 5
+        },
+        {
+          "label": "6",
+          "value": 6
+        },
+        {
+          "label": "7",
+          "value": 7
+        },
+        {
+          "label": "8",
+          "value": 8
+        },
+        {
+          "label": "10",
+          "value": 10
+        },
+        {
+          "label": "12",
+          "value": 12
+        },
+        {
+          "label": "14",
+          "value": 14
+        },
+        {
+          "label": "16",
+          "value": 16
+        },
+        {
+          "label": "20",
+          "value": 20
+        },
+        {
+          "label": "24",
+          "value": 24
+        },
+        {
+          "label": "28",
+          "value": 28
+        },
+        {
+          "label": "32",
+          "value": 32
+        },
+        {
+          "label": "40",
+          "value": 40
+        },
+        {
+          "label": "48",
+          "value": 48
+        },
+        {
+          "label": "56",
+          "value": 56
+        },
+        {
+          "label": "64",
+          "value": 64
+        },
+        {
+          "label": "80",
+          "value": 80
+        },
+        {
+          "label": "96",
+          "value": 96
+        },
+        {
+          "label": "112",
+          "value": 112
+        },
+        {
+          "label": "128",
+          "value": 128
+        }
+      ],
+      "question_id": "0x17b",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 100,
+      "offset_hex": "0x64",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "Nominal Turbo Activation Ratio",
+      "label": "ConfigTDP Nominal Turbo Activation Ratio",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "自定义turbo激活比；0=默认",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x17c",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 101,
+      "offset_hex": "0x65",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Level1 PL1",
+      "label": "ConfigTDP Level1 Power Limit 1",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "mW；仅Boot Mode=Level1时生效",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x17d",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 105,
+      "offset_hex": "0x69",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Level1 PL2",
+      "label": "ConfigTDP Level1 Power Limit 2",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "mW",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x17e",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 109,
+      "offset_hex": "0x6d",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Level1 Time Window",
+      "label": "ConfigTDP Level1 PL1 Time Window",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "秒",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "0",
+          "value": 0
+        },
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "2",
+          "value": 2
+        },
+        {
+          "label": "3",
+          "value": 3
+        },
+        {
+          "label": "4",
+          "value": 4
+        },
+        {
+          "label": "5",
+          "value": 5
+        },
+        {
+          "label": "6",
+          "value": 6
+        },
+        {
+          "label": "7",
+          "value": 7
+        },
+        {
+          "label": "8",
+          "value": 8
+        },
+        {
+          "label": "10",
+          "value": 10
+        },
+        {
+          "label": "12",
+          "value": 12
+        },
+        {
+          "label": "14",
+          "value": 14
+        },
+        {
+          "label": "16",
+          "value": 16
+        },
+        {
+          "label": "20",
+          "value": 20
+        },
+        {
+          "label": "24",
+          "value": 24
+        },
+        {
+          "label": "28",
+          "value": 28
+        },
+        {
+          "label": "32",
+          "value": 32
+        },
+        {
+          "label": "40",
+          "value": 40
+        },
+        {
+          "label": "48",
+          "value": 48
+        },
+        {
+          "label": "56",
+          "value": 56
+        },
+        {
+          "label": "64",
+          "value": 64
+        },
+        {
+          "label": "80",
+          "value": 80
+        },
+        {
+          "label": "96",
+          "value": 96
+        },
+        {
+          "label": "112",
+          "value": 112
+        },
+        {
+          "label": "128",
+          "value": 128
+        }
+      ],
+      "question_id": "0x17f",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 110,
+      "offset_hex": "0x6e",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "Level1 Turbo Activation Ratio",
+      "label": "ConfigTDP Level1 Turbo Activation Ratio",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "0=默认",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x180",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 111,
+      "offset_hex": "0x6f",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Level2 PL1",
+      "label": "ConfigTDP Level2 Power Limit 1",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "mW；仅Boot Mode=Level2时生效",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x181",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 115,
+      "offset_hex": "0x73",
+      "size_bits": 32,
+      "kind": "numeric",
+      "prompt": "Level2 PL2",
+      "label": "ConfigTDP Level2 Power Limit 2",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "mW",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x182",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 119,
+      "offset_hex": "0x77",
+      "size_bits": 8,
+      "kind": "oneof",
+      "prompt": "Level2 Time Window",
+      "label": "ConfigTDP Level2 PL1 Time Window",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "秒",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [
+        {
+          "label": "0",
+          "value": 0
+        },
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "2",
+          "value": 2
+        },
+        {
+          "label": "3",
+          "value": 3
+        },
+        {
+          "label": "4",
+          "value": 4
+        },
+        {
+          "label": "5",
+          "value": 5
+        },
+        {
+          "label": "6",
+          "value": 6
+        },
+        {
+          "label": "7",
+          "value": 7
+        },
+        {
+          "label": "8",
+          "value": 8
+        },
+        {
+          "label": "10",
+          "value": 10
+        },
+        {
+          "label": "12",
+          "value": 12
+        },
+        {
+          "label": "14",
+          "value": 14
+        },
+        {
+          "label": "16",
+          "value": 16
+        },
+        {
+          "label": "20",
+          "value": 20
+        },
+        {
+          "label": "24",
+          "value": 24
+        },
+        {
+          "label": "28",
+          "value": 28
+        },
+        {
+          "label": "32",
+          "value": 32
+        },
+        {
+          "label": "40",
+          "value": 40
+        },
+        {
+          "label": "48",
+          "value": 48
+        },
+        {
+          "label": "56",
+          "value": 56
+        },
+        {
+          "label": "64",
+          "value": 64
+        },
+        {
+          "label": "80",
+          "value": 80
+        },
+        {
+          "label": "96",
+          "value": 96
+        },
+        {
+          "label": "112",
+          "value": 112
+        },
+        {
+          "label": "128",
+          "value": 128
+        }
+      ],
+      "question_id": "0x183",
+      "ifr_line": 0
+    },
+    {
+      "var": "CpuSetup",
+      "var_guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32",
+      "varstore_id": "0x3",
+      "offset": 120,
+      "offset_hex": "0x78",
+      "size_bits": 8,
+      "kind": "numeric",
+      "prompt": "Level2 Turbo Activation Ratio",
+      "label": "ConfigTDP Level2 Turbo Activation Ratio",
+      "category": "ConfigTDP 三套预设（Nominal / Level1 / Level2）",
+      "unit_hint": "0=默认",
+      "flags": "0x10",
+      "min": 0,
+      "max": 0,
+      "step": 0,
+      "default": 0,
+      "options": [],
+      "question_id": "0x184",
+      "ifr_line": 0
+    }
+  ]
+}

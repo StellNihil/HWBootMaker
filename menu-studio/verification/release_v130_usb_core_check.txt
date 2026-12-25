@@ -1,0 +1,7 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+USB_DRIVES E:  BIOSTOOL · FAT32 · 14.6 / 14.6 GiB 可用
+USB_ARGS_NORMAL build --input D:\workspace\HWBootMaker\menu-studio\tests\release_v112_real_ws\sources\r3344307c5de\source\HookeG_BIOS_P02-02W-0S3_1.15.exe --profile full --candidate C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC --drive E: --work-dir D:\workspace\HWBootMaker\menu-studio\tests\release_v112_real_ws\sources\r3344307c5de\kitwork --replace-managed
+USB_ARGS_FORMAT build --input D:\workspace\HWBootMaker\menu-studio\tests\release_v112_real_ws\sources\r3344307c5de\source\HookeG_BIOS_P02-02W-0S3_1.15.exe --profile srep --candidate C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC --drive E: --work-dir D:\workspace\HWBootMaker\menu-studio\tests\release_v112_real_ws\sources\r3344307c5de\kitwork --format --erase-yes E:
+USB_ARGS_UNVERIFIED build --input D:\workspace\HWBootMaker\menu-studio\tests\release_v112_real_ws\sources\r3344307c5de\source\HookeG_BIOS_P02-02W-0S3_1.15.exe --profile srep --candidate C1E0B01A-607E-4B75-B8BB-0631ECFAACF2 --drive E: --work-dir D:\workspace\HWBootMaker\menu-studio\tests\release_v112_real_ws\sources\r3344307c5de\kitwork --allow-unverified --replace-managed
+USB_WRITE_GUARD 制作工具U盘需要管理员权限。请关闭本程序，重新运行 BIOSMenuStudio.exe，并在 Windows UAC 提示中选择“是”。
+USB_ARGUMENT_AND_GUARD_OK=True elevated=False removable_seen=1 normal=True format=True draft=True bad_confirm_rejected=True bad_drive_rejected=True nonadmin_write_blocked=True

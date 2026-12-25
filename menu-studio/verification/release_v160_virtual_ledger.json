@@ -1,0 +1,51 @@
+{
+  "SchemaVersion": 1,
+  "VirtualDemoSeeded": true,
+  "GuideCompleted": true,
+  "LastSelectedId": "",
+  "UpdatedUtc": "2026-12-25T17:04:41.0200992+00:00",
+  "Records": [
+    {
+      "Id": "r9730becb245",
+      "DisplayName": "VirtualDemo_BIOS_1.0.vbios.json",
+      "Kind": "virtual",
+      "OriginalPath": "D:\\workspace\\HWBootMaker\\menu-studio\\src\\BIOSMenuStudio.Gui\\bin\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\Assets\\VirtualBIOS\\VirtualDemo_BIOS_1.0.vbios.json",
+      "SnapshotPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\v160_virtual_ws\\sources\\r9730becb245\\source\\VirtualDemo_BIOS_1.0.vbios.json",
+      "Size": 91718,
+      "Sha256": "F68928CD26A681A91C6571C42E0AACFB56114F98ABAB94221CE3FB0417FFD122",
+      "ImportedUtc": "2026-12-25T17:04:37.0368755+00:00",
+      "LastAnalyzedUtc": "2026-12-25T17:04:37.1321747+00:00",
+      "Status": "ready",
+      "Error": "",
+      "RecordDirectory": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\v160_virtual_ws\\sources\\r9730becb245",
+      "CatalogPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\v160_virtual_ws\\sources\\r9730becb245\\catalog\\menu_catalog.json",
+      "PathIndexPath": "",
+      "LastEngineLog": "Virtual menu sample loaded directly (no firmware execution).",
+      "Summary": {
+        "Family": "Virtual H2O Demo",
+        "FirmwareId": "virtual001",
+        "FirmwareVolumes": 1,
+        "PeModules": 0,
+        "ModulesScanned": 1,
+        "HiiModuleCount": 1,
+        "FormSetCount": 6,
+        "VisibleFormSetCount": 5,
+        "HiddenFormSetCount": 1,
+        "FormCount": 15,
+        "ReachableFormCount": 14,
+        "QuestionCount": 57,
+        "OptionCount": 60,
+        "SubmenuCount": 13,
+        "ConditionalCount": 7,
+        "WarningCount": 1,
+        "OtherFormSetCount": 0,
+        "ElapsedSeconds": 0
+      },
+      "SimulatedSelections": {
+        "D3A00002-1A2B-4C3D-8E4F-000000000002|0x120|1": "Performance"
+      },
+      "Candidates": [],
+      "Outputs": []
+    }
+  ]
+}

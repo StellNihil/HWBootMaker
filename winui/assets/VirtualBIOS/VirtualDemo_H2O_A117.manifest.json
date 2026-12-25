@@ -1,0 +1,51 @@
+{
+  "kind": "synthetic-virtual-bios-demo",
+  "warning": "SYNTHETIC DEMO ONLY - NOT A REAL BIOS, NOT BOOTABLE, NOT FLASHABLE, NOT FOR USB.",
+  "file": "VirtualDemo_H2O_A117.fd",
+  "size": 524288,
+  "sha256": "867D2787EA2C6297070B390508C21D41A5EF62838651CA4F09E0CF99E5B58BA4",
+  "structure": {
+    "firmware_volumes": 1,
+    "ffs_files": 4,
+    "synthetic_pe_modules": 4
+  },
+  "form_records": [
+    {
+      "guid": "A1171001-2B3C-4D5E-8F60-000000000001",
+      "flag": 1
+    },
+    {
+      "guid": "A1170001-2B3C-4D5E-8F60-111111111111",
+      "flag": 0
+    },
+    {
+      "guid": "A1171003-2B3C-4D5E-8F60-000000000003",
+      "flag": 1
+    },
+    {
+      "guid": "A1170002-2B3C-4D5E-8F60-222222222222",
+      "flag": 0
+    },
+    {
+      "guid": "A1171005-2B3C-4D5E-8F60-000000000005",
+      "flag": 1
+    },
+    {
+      "guid": "A1171006-2B3C-4D5E-8F60-000000000006",
+      "flag": 1
+    },
+    {
+      "guid": "A1171007-2B3C-4D5E-8F60-000000000007",
+      "flag": 1
+    },
+    {
+      "guid": "A1171008-2B3C-4D5E-8F60-000000000008",
+      "flag": 1
+    }
+  ],
+  "expected_zero_flag_candidates": [
+    "A1170001-2B3C-4D5E-8F60-111111111111",
+    "A1170002-2B3C-4D5E-8F60-222222222222"
+  ],
+  "expected_status": "unverified_candidate for both fictional GUIDs; never verified_recipe"
+}

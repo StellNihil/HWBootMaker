@@ -1,0 +1,52 @@
+{
+  "SchemaVersion": 1,
+  "VirtualDemoSeeded": true,
+  "VirtualDemoRevision": "1.0.1",
+  "GuideCompleted": true,
+  "LastSelectedId": "",
+  "UpdatedUtc": "2026-12-25T18:08:07.8832642+00:00",
+  "Records": [
+    {
+      "Id": "r61a9c50d89d",
+      "DisplayName": "VirtualDemo_BIOS_1.0.vbios.json",
+      "Kind": "virtual",
+      "OriginalPath": "D:\\workspace\\HWBootMaker\\menu-studio\\src\\BIOSMenuStudio.Gui\\bin\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\Assets\\VirtualBIOS\\VirtualDemo_BIOS_1.0.vbios.json",
+      "SnapshotPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\v1100_virtual_ws\\sources\\r61a9c50d89d\\source\\VirtualDemo_BIOS_1.0.vbios.json",
+      "Size": 93287,
+      "Sha256": "4024F549A424CFEBFF120CAA939464A37ED29D4A8F9174AA70A9707252AEAEC4",
+      "ImportedUtc": "2026-12-25T18:08:02.3482835+00:00",
+      "LastAnalyzedUtc": "2026-12-25T18:08:02.4476507+00:00",
+      "Status": "ready",
+      "Error": "",
+      "RecordDirectory": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\v1100_virtual_ws\\sources\\r61a9c50d89d",
+      "CatalogPath": "D:\\workspace\\HWBootMaker\\menu-studio\\tests\\v1100_virtual_ws\\sources\\r61a9c50d89d\\catalog\\menu_catalog.json",
+      "PathIndexPath": "",
+      "LastEngineLog": "Virtual menu sample loaded directly (no firmware execution).",
+      "Summary": {
+        "Family": "Virtual H2O Demo",
+        "FirmwareId": "virtual001",
+        "FirmwareVolumes": 1,
+        "PeModules": 0,
+        "ModulesScanned": 1,
+        "HiiModuleCount": 1,
+        "FormSetCount": 6,
+        "VisibleFormSetCount": 5,
+        "HiddenFormSetCount": 1,
+        "FormCount": 15,
+        "ReachableFormCount": 14,
+        "QuestionCount": 57,
+        "OptionCount": 60,
+        "SubmenuCount": 9,
+        "ConditionalCount": 7,
+        "WarningCount": 1,
+        "OtherFormSetCount": 0,
+        "ElapsedSeconds": 0
+      },
+      "SimulatedSelections": {
+        "D3A00002-1A2B-4C3D-8E4F-000000000002|0x120|1": "Performance"
+      },
+      "Candidates": [],
+      "Outputs": []
+    }
+  ]
+}

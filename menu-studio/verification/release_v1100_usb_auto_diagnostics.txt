@@ -1,0 +1,16 @@
+TITLEBAR_CAPTION_COLORS applied=True normal=#FFEAF6FF inactive=#FFB8CDDF hover=#FFFFFFFF/#FF23526D pressed=#FFFFFFFF/#FF2F6D91 title_bg=#081520
+USB_TOOL_ENV elevated=False engine=BIOSMenuCore.exe
+USB_TOOL_ACTUAL_DRIVES count=1 | E: BIOSTOOL fs=FAT32 presence=NoToolEvidence sessions=0 detail=未发现解锁工具日志（无 SREP.log / TOOLDIAG / TOOLAUTO / BIOSSTATE 证据）。
+USB_AUTO_STARTUP_NO_PROMPT probes_total=1 prompt_delta=0 summary=trigger=diagnostic-startup preferred=HookeG_BIOS_P02-02W-0S3_1.15.exe drives=1 [E: BIOSTOOL presence=NoToolEvidence sessions=0 未发现解锁工具日志（无 SREP.log / TOOLDIAG / TOOLAUTO / BIOSSTATE 证据）。] | no_tool_evidence_no_prompt
+USB_AUTO_AFTER_ANALYSIS_PROMPT dialog_open=True shown_delta=1 action=showing title=未发现解锁工具日志，构建对应的工具 U 盘？ primary=前往构建工具 U 盘 close=稍后 status=固件分析完成 · 未发现可导入的工具U盘日志 · 等待确认是否构建对应的工具U盘 summary=trigger=diagnostic-analyzed preferred=HookeG_BIOS_P02-02W-0S3_1.15.exe drives=1 [E: BIOSTOOL presence=NoToolEvidence sessions=0 未发现解锁工具日志（无 SREP.log / TOOLDIAG / TOOLAUTO / BIOSSTATE 证据）。] | no_tool_evidence_prompt_build_kit
+CAPTURE 25-usb-build-prompt.png 2520x1584 259855 bytes
+USB_AUTO_PROMPT_DISMISSED dialog_open=False action=hidden-or-cancelled status=固件分析完成 · 已暂缓构建工具U盘 · 插入含解锁日志的工具U盘后会自动尝试导入
+USB_AUTO_TOOL_EVIDENCE_IMPORTED success_delta=1 duplicate_delta=1 failure_count=0 summary=trigger=diagnostic-tool-evidence preferred=HookeG_BIOS_P02-02W-0S3_1.15.exe drives=1 [E: TEST-TOOL presence=ToolEvidence sessions=9 发现 9 个解锁/状态采集批次。] | automatic_import=ok added=0 skipped=9 target=HookeG_BIOS_P02-02W-0S3_1.15.exe
+USB_AUTO_DUPLICATE_FEEDBACK header_open=True header_title=工具U盘日志已存在，未重复导入 header_message=已自动识别 HookeG_BIOS_P02-02W-0S3_1.15.exe 的工具U盘日志，但 9 个批次已经导入过；历史仍为 9 个批次，没有重复追加。 toast_visible=True toast_text=已识别工具U盘 · 日志已导入过 status=已自动识别 HookeG_BIOS_P02-02W-0S3_1.15.exe 的工具U盘日志，但 9 个批次已经导入过；历史仍为 9 个批次，没有重复追加。
+CAPTURE 26-usb-auto-existing-logs.png 2520x1584 298251 bytes
+USB_READY_RESTART_PROMPT dialog_open=True shown_delta=1 action=showing title=工具 U 盘制作完成，是否立即重启？ primary=立即重启 close=稍后重启 hint=重启后，在开机自检（厂商 Logo）出现时连续按 F12，进入 Boot Manager（启动管理器），选择 U 盘 E: BIOSTOOL 启动。
+CAPTURE 27-usb-ready-restart-prompt.png 2520x1584 359737 bytes
+USB_READY_LATER_CHOSEN restarted=False action=later restart_invocations=0 override_calls=0 result_hint_persisted=True status=工具U盘已完成 · 已选择稍后重启 · 开机时连续按 F12 进入 Boot Manager，选择 U 盘 E: BIOSTOOL
+CAPTURE 28-usb-ready-f12-persistent.png 2520x1584 354371 bytes
+USB_READY_RESTART_CONFIRMED applied=True action=restart-requested restart_invocations_delta=1 override_calls=1 plan=C:\WINDOWS\system32\shutdown.exe /r /t 3 /d p:4:1 /c "BIOS Menu Studio: Tool USB is ready. Restarting. At startup press F12 for Boot Manager and select the USB drive." status=已提交重启请求 · Windows 将在 3 秒后重启 · 开机时连续按 F12 进入 Boot Manager，选择 U 盘 E: BIOSTOOL
+USB_AUTO_DIAGNOSTICS_OK

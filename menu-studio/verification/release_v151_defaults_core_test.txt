@@ -1,0 +1,7 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+DEFAULT_COMPARE snapshot=2026-12-25 21:36 fields=4117 with_default=3803 no_explicit_default=314 same_as_default=3609 differs_from_default=194
+  ConfigTDP Level1 Power Limit 1: default=0（默认/不覆盖或 AUTO；不是无限） (raw=0) current=55000（55.000 W） (raw=55000) matches=False
+  Hyper-Threading: default=Enabled (raw=1) (raw=1) current=Disabled (raw=0) (raw=0) matches=False
+  Configurable TDP Boot Mode: default=Nominal (raw=0) (raw=0) current=Level1 (raw=1) (raw=1) matches=False
+  Charging Method: default=Normal Charging (raw=0) (raw=0) current=Normal Charging (raw=0) (raw=0) matches=True
+DEFAULT_DIFF_SAMPLE PCI Delay Optimization:Disabled (raw=0)->Enabled (raw=1); PEP SATA:Adapter D3 (raw=3)->No Constraint (raw=0); PEP VMD:Enabled (raw=1)->Disabled (raw=0); Hyper-Threading:Enabled (raw=1)->Disabled (raw=0); DPR Memory Size (MB):4->0; EPB override over PECI:Disabled (raw=0)->Enabled (raw=1); Power Limit 4:0（默认/不覆盖或 AUTO；不是无限）->155000（155.000 W）; P-core Turbo Ratio Limit Numcore0:0->1

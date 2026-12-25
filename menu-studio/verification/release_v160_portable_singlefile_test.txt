@@ -1,0 +1,44 @@
+BIOS Menu Studio v1.6.0 — portable single-file (clean EXE, adjacent data only)
+--- final single EXE ---
+outer_exe_bytes=107335680
+outer_exe_sha256=F5F6DA9A64AAF162A6E2B0DF77DB6528FB32CCB7BE6AD895C78E95E30ED7E732
+outer_file_version=1.6.0.0
+outer_product=1.6.0-portable-single-file-win11
+outer_manifest_asInvoker=True
+outer_manifest_requireAdministrator=False
+--- embedded inner runtime ---
+inner_exe_bytes=293376
+inner_exe_sha256=E62BE0D9EFB3175A78E8F8C3450EEDB2584B2761CF61C12F69A40809F1E9CB72
+inner_file_version=1.6.0.0
+inner_product=1.6.0-usb-tool-auto-import-caption-contrast
+inner_manifest_requireAdministrator=True
+inner_manifest_asInvoker=False
+payload_zip_bytes=107310196
+payload_zip_sha256=8139A325959B5563CBBE86899829800E7934D1BA16EA4EE466C874BCC1D880B3
+payload_entry_count=512
+--- same-source LAUNCHER_TEST build ---
+test_variant_exe_bytes=107322368
+test_variant_exe_sha256=01ED72FB23AAEE9306D163306C03F5CE8CC4AE8FE5713C148619986B3851DEC0
+win10_simulated_build=19045
+win10_policy_exit_code=86
+adjacent_BIOSMenuStudio_Data_after_win10=False
+win11_actual_embedded_payload_extract_exit=0
+five_fresh_cold_prepare_attempts=5/5 exit0 wall_ms=7471,1733,1867,1812,1798
+extracted_runtime_version=v1.6.0
+extracted_runtime_files=513 (512 runtime + marker)
+extracted_all_key_binary_hashes_match_publish=True
+adjacent_data_top_entries=Runtime, Workspace
+workspace_created_adjacent=True
+cached_prepare_exit=0 wall_ms=155
+cached_prepare_runtime_files_still=513
+test_variant_stderr_log_created=False
+--- transient observations ---
+earlier_first_attempt_after_build=exit2, no committed Runtime/v1.6.0, temporary directory cleaned
+subsequent_immediate_retry=exit0
+five_fresh_cold_attempts_before_this_evidence=5/5 exit0
+interpretation=one non-reproducible extraction failure after build; possibly transient scanner/file lock, root exception was not captured on that earlier test binary; final five fresh cold attempts and cached reuse passed
+--- no system-drive locations ---
+program_files_BIOSMenuStudio_exists=False
+localappdata_HWBootMaker_MenuStudio_exists=False
+--- boundary ---
+actual_interactive_UAC_launch_of_final_outer_not_executed_in_automation=True

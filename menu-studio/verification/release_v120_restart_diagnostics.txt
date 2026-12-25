@@ -1,0 +1,57 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe virtual=False formsets=8
+HISTORY_VIEW_OPEN source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 events=9 snapshots=9 changes=27 unlock_batches=5 stateful_events_with_changes=3 key_cards=5 show_all_visible=True headline=记录到 27 项设置修改 · 5 个批次含内存解锁证据
+HISTORY_EVENT captured=2026-12-25 21:36 srep=True srep_version=0.1.4c flow=collector_launched launcher=BioToolLauncher v3.1-auto state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=0 changes=0 previous=2026-12-25 21:21 match=HWBOOT_KIT.json 输入 SHA-256 精确匹配 · HookeG_BIOS_P02-02W-0S3_1.15.exe
+HISTORY_EVENT captured=2026-12-25 21:21 srep=True srep_version=0.1.4c flow=collector_launched launcher=BioToolLauncher v3.1-auto state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=0 changes=0 previous=2026-12-25 21:08 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 21:08 srep=True srep_version=0.1.4c flow=collector_launched launcher=BioToolLauncher v3.0-auto state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=0 changes=0 previous=2026-12-25 19:54 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 19:54 srep=True srep_version=0.1.4c flow=collector_launched launcher=BioToolLauncher v2.3-auto state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=0 changes=0 previous=2026-12-25 19:31 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 19:31 srep=False srep_version= flow=collector_launched launcher=BioToolLauncher v2.1-auto state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=1 changes=3 previous=2026-12-25 17:58 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 17:58 srep=True srep_version=0.1.4c flow=diagnostic launcher=BioToolLauncher v1.2 state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=2 changes=2 previous=2026-12-25 17:48 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 17:48 srep=False srep_version= flow=diagnostic launcher=BioToolLauncher v1.2 state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=0 changes=0 previous=2026-12-25 17:19 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 17:19 srep=False srep_version= flow= launcher= state=True vars=18/22 fields=4117 fieldmap=72 baseline=False changed_vars=4 changes=22 previous=2026-12-25 16:25 match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+HISTORY_EVENT captured=2026-12-25 16:25 srep=False srep_version= flow= launcher= state=True vars=18/22 fields=4117 fieldmap=72 baseline=True changed_vars=0 changes=0 previous= match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+CAPTURE 13-history-overview.png 2520x1584 403648 bytes
+HISTORY_SHOW_ALL toggled=true cards=9 content=仅看关键批次（5）
+CAPTURE 14-history-all-batches.png 2520x1584 398551 bytes
+HISTORY_LOCATE_FROM_LOG located=True label=ConfigTDP Level1 Power Limit 1 change=60000（60.000 W）->55000（55.000 W） history_visible=False formset=Advanced hidden_formset=True form=  Config TDP Configurations selected_item=Power Limit 1 question=0x17d var_offset=0x65 inspector_visible=True inspector_caption=历史采集值 · 2026-12-25 19:31 BIOSSTATE 快照 inspector_value=55000（55.000 W） status=已定位修改项：ConfigTDP Level1 Power Limit 1 · 60000（60.000 W） → 55000（55.000 W）
+CAPTURE 15-history-located-menu.png 2520x1584 438579 bytes
+real=HookeG_BIOS_P02-02W-0S3_1.15.exe formsets=8 visible=6 hidden=2 questions=4460 options=8283
+real_tabs_inline=true same_formset_row_buttons=8 expected_formset_tabs=8 hidden_tab_buttons=2
+CAPTURE 05-real-main.png 2520x1584 278957 bytes
+CAPTURE 06-real-boot.png 2520x1584 321452 bytes
+ANIMATION_TAB cues=2 toast_visible=True toast_text=切换页签  ·  Boot toast_bounds_in_window=(957,686)-(1237,744) window=1260x792 bottom_right=True alignment=Right/Bottom toast_opacity=1.00 page_opacity=1.00 page_x=0.0
+search_hit=Advanced › CPU Configuration › Hyper-Threading hidden_formset=True options=2 conditions=2 default=Enabled
+CAPTURE 07-real-search-hyper-threading.png 2520x1584 363458 bytes
+ANIMATION_SEARCH cues=3 toast_visible=True toast_text=已定位  ·  CPU Configuration toast_bounds_in_window=(957,686)-(1237,744) window=1260x792 bottom_right=True alignment=Right/Bottom toast_opacity=1.00 page_opacity=1.00 page_x=0.0
+real_source_simulation_allowed=False
+GENERATOR_VISIBLE=True candidates=C1E0B01A-607E-4B75-B8BB-0631ECFAACF2=unverified_candidate;C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC=verified_recipe selected=C6D4769E-7F48-4D2A-98E9-87ADCCF35CCC selected_verified=True
+CAPTURE 08-generator-options.png 2520x1584 271033 bytes
+UNVERIFIED_WITHOUT_CONFIRMATION_REJECTED=True output_count_still=2
+FULL_GENERATED=True dir=D:\workspace\HWBootMaker\menu-studio\tests\release_v120_real_ws\sources\r3c628ab0e39\outputs\20261225-234110_full_C6D4769E_ef6f files=9 efis=4 cfgs=3 verified=True config=D:\workspace\HWBootMaker\menu-studio\tests\release_v120_real_ws\sources\r3c628ab0e39\outputs\20261225-234110_full_C6D4769E_ef6f\SREP_Config.cfg
+  FILE EFI 69120 ED1F4C40D18E09A318C47C4610D5468FA7B7F854AEC7941FBBD5825C2C337C69 EFI/BOOT/BIOSAUTO.EFI
+  FILE EFI 69120 306D5B811E55465114B63B4F1A9B0C333C575E7EA0BE05DDBC684FECF0EEED53 EFI/BOOT/BIOSSTATE.EFI
+  FILE EFI 89600 D13728B53C3813E3CB3CA0763CAC3DBAB3753D6241C81DE07A5FEC85BD01D00B EFI/BOOT/BOOTX64.EFI
+  FILE EFI 16704 53375D86BAAAB12E4D472F89E848D9958A2492B66019158E878392FE42F7DCD6 EFI/BOOT/SREP.EFI
+  FILE CFG 173 830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA EFI/BOOT/SREP_Config.cfg
+  FILE CFG 173 830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA EFI/SREP_Config.cfg
+  FILE CFG 173 830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA SREP_Config.cfg
+  FILE 清单 3834 D779D492B728375DE6385E39A24FF8DF44370BAD86775DA00D831FEFCED67BB4 HWBOOT_KIT.json
+  FILE 说明 2237 4B9EF72875A96635549EFA6DFE10005830E95C0AD8106D4DD42A3B81D385A6E2 README_TOOL.txt
+CAPTURE 09-generated-full-efi-config.png 2520x1584 277406 bytes
+SREP_GENERATED=True files=6 efis=1 cfgs=3 verified=True outputs_total=4
+  SREP_FILE EFI 16704 53375D86BAAAB12E4D472F89E848D9958A2492B66019158E878392FE42F7DCD6 EFI/BOOT/BOOTX64.EFI
+  SREP_FILE CFG 173 830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA EFI/BOOT/SREP_Config.cfg
+  SREP_FILE CFG 173 830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA EFI/SREP_Config.cfg
+  SREP_FILE CFG 173 830458F98FF9A65C19E6B2F147BA76680801B92AA2625B35E5BB9A3A8158C0EA SREP_Config.cfg
+  SREP_FILE 清单 2904 358DEC51062079735040D90333F557F8E03EC871CDEBD5884D68EF5BA84A2C5D HWBOOT_KIT.json
+  SREP_FILE 说明 1754 7E1C78914F2B3F27B890754512FC6A4C6FD36AF64EF3D69C388569F1B6F70555 README_TOOL.txt
+CAPTURE 10-generated-srep-history.png 2520x1584 286438 bytes
+GUIDE_EXISTING_SOURCES_LOCATE_LIBRARY entry=side_button guide_visible=False highlighted=2 ready=2 selected=HookeG_BIOS_P02-02W-0S3_1.15.exe selected_highlighted=True stayed_on_current=True generator_was_visible=True generator_visible=False guide_completed=True targets=HookeG_BIOS_P02-02W-0S3_1.15.exe;VirtualDemo_BIOS_1.0.vbios.json
+CAPTURE 11-guide-existing-source-highlight.png 2520x1584 307202 bytes
+GUIDE_HIGHLIGHT_PULSE_FINISHED highlighted_after=0 guide_visible=False status=源文件库就绪 · 已有 2 个解析源
+GUIDE_REOPENED_FOR_DISMISS_TEST guide_visible=True highlighted_while_guide_open=0
+GUIDE_EXISTING_SOURCES_LOCATE_LIBRARY entry=dismiss_button guide_visible=False highlighted=2 ready=2 selected=HookeG_BIOS_P02-02W-0S3_1.15.exe selected_highlighted=True guide_completed=True
+CAPTURE 12-guide-dismiss-library-highlight.png 2520x1584 307202 bytes
+GUIDE_DISMISS_HIGHLIGHT_PULSE_FINISHED highlighted_after=0 guide_visible=False status=源文件库就绪 · 已有 2 个解析源
+GUIDE_COMPLETED_FINAL=True
+NAV_ANIMATION_CUES_TOTAL=3
+DIAGNOSTICS_OK

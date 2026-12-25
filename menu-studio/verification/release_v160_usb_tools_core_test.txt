@@ -1,0 +1,7 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+USBTools empty=Empty sessions=0 detail=可移动盘为空，未发现解锁工具日志。
+USBTools kit_only=NoToolEvidence sessions=0 detail=未发现解锁工具日志（无 SREP.log / TOOLDIAG / TOOLAUTO / BIOSSTATE 证据）。
+USBTools captures=ToolEvidence sessions=9 signature=3354D9FEAA2B23EB detail=发现 9 个解锁/状态采集批次。
+USBTools actual drive=E: label=BIOSTOOL presence=NoToolEvidence sessions=0 detail=未发现解锁工具日志（无 SREP.log / TOOLDIAG / TOOLAUTO / BIOSSTATE 证据）。
+USBTools_END_TO_END analyzed=True probe=ToolEvidence/1 first_added=1 first_skipped=0 first_events=1 second_added=0 second_skipped=1 total=1
+USB_TOOL_PROBE_OK=True probe_cases=True actual_removable_seen=True end_to_end_auto_import=True

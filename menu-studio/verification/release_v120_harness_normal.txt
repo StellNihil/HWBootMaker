@@ -1,0 +1,44 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+IMPORT added=9 skipped=0 total_events=9 total_changes=27 targets=1 warnings=0 elapsed_ms=1506
+EVENT 2026-12-25 16:25 | srep=False  | flow=  | state=True 原始变量已读取（目录格式无 PAK CRC） | vars=18/22 fields=4117 fieldmap=72 | baseline=True rawVars=0 changes=0
+  SAMPLE unlock= launch= match=BIOS 版本 1.15 匹配 · firmware_revision=0x00010015
+EVENT 2026-12-25 17:19 | srep=False  | flow=  | state=True 原始变量已读取（目录格式无 PAK CRC） | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=4 changes=22
+  CHANGE PCI Delay Optimization [Setup+0x19 q=0x63] Disabled (raw=0) -> Enabled (raw=1) | Advanced › ACPI Table/Features Control › ACPI Settings › PCI Delay Optimization
+  CHANGE VR Current Limit [CpuSetup+0x189 q=0x157] 220 -> 600 | Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › GT VR Settings › VR Current Limit
+  CHANGE TDC Current Limit [CpuSetup+0x193 q=0x15a] 300 -> 600 | Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › GT VR Settings › TDC Current Limit
+  CHANGE TDC Time Window [CpuSetup+0x1a4 q=0x15b] 1 sec (raw=1000) -> 20 sec (raw=20000) | Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › GT VR Settings › TDC Time Window
+  CHANGE RFI Spread Spectrum [CpuSetup+0x1fb q=0x16f] 1.5% (raw=8) -> 0.5% (raw=0) | Advanced › Power & Performance › CPU - Power Management Control › CPU VR Settings › RFI Settings › RFI Spread Spectrum
+  CHANGE Configurable TDP Boot Mode [CpuSetup+0x44 q=0x176] Nominal (raw=0) -> Level1 (raw=1) | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Configurable TDP Boot Mode
+  CHANGE ConfigTDP Nominal Power Limit 1 [CpuSetup+0x5b q=0x179] 35000（35.000 W） -> 45000（45.000 W） | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1
+  CHANGE ConfigTDP Level1 Power Limit 1 [CpuSetup+0x65 q=0x17d] 55625（55.625 W） -> 60000（60.000 W） | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1
+  CHANGE ConfigTDP Level1 PL1 Time Window [CpuSetup+0x6d q=0x17f] 40 (raw=40) -> 28 (raw=28) | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 Time Window
+  CHANGE ConfigTDP Level2 PL1 Time Window [CpuSetup+0x77 q=0x183] 128 (raw=128) -> 40 (raw=40) | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1 Time Window
+  CHANGE Safe Mode Support [SaSetup+0x19e q=0x3fb] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Memory Configuration › Safe Mode Support
+  CHANGE Control Iommu Pre-boot Behavior [Setup+0x976 q=0x46f] Disable IOMMU (raw=0) -> Enable IOMMU during boot (raw=1) | Advanced › System Agent (SA) Configuration › Control Iommu Pre-boot Behavior
+  CHANGE Aperture Size [SaSetup+0x34 q=0x48e] 256MB (raw=1) -> 512MB (raw=3) | Advanced › System Agent (SA) Configuration › Graphics Configuration › Aperture Size
+  CHANGE SenseAmp Offset Training [SaSetup+0x200 q=0x4fc] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Memory Configuration › Memory Training Algorithms › SenseAmp Offset Training
+  CHANGE Read MPR Training [SaSetup+0x202 q=0x4fe] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Memory Configuration › Memory Training Algorithms › Read MPR Training
+  CHANGE DIMM RON Training* [SaSetup+0x20b q=0x508] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Memory Configuration › Memory Training Algorithms › DIMM RON Training*
+  CHANGE Vddq Training [SaSetup+0x253 q=0x521] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Memory Configuration › Memory Training Algorithms › Vddq Training
+  CHANGE PCIe RP Location for IMR [SiSetup+0x5 q=0x889] 0 -> PCH PCIE (raw=1) | Advanced › PCIE Configuration › IMR Configuration › PCIe RP Location for IMR
+  CHANGE Charging Method [Setup+0x830 q=0xf17] Fast Charging (raw=1) -> Normal Charging (raw=0) | Advanced › Platform Settings › Charging Method
+  CHANGE Enable PowerMeter [Setup+0x84d q=0xf37] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Platform Settings › Enable PowerMeter
+  CHANGE Type C retimer TX Compliance Mode [Setup+0x9b3 q=0xf93] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Platform Settings › TCSS Platform Setting › Type C retimer TX Compliance Mode
+  CHANGE Os Native Resource Balance [Setup+0x7a4 q=0xfa3] Disabled (raw=0) -> Enabled (raw=1) | Advanced › Platform Settings › TCSS Platform Setting › Thunderbolt(TM) Configuration › Integrated Thunderbolt(TM) Configuration › Os Native Resource Balance
+EVENT 2026-12-25 17:48 | srep=False  | flow=diagnostic BioToolLauncher v1.2 | state=True 原始变量已读取（目录格式无 PAK CRC） | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=0 changes=0
+EVENT 2026-12-25 17:58 | srep=True 0.1.4c | flow=diagnostic BioToolLauncher v1.2 | state=True 原始变量已读取（目录格式无 PAK CRC） | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=2 changes=2
+  CHANGE Legacy IO Low Latency [PchSetup+0x76f q=0x1416] Disabled (raw=0) -> Enabled (raw=1) | Advanced › PCH-IO Configuration › Legacy IO Low Latency
+  CHANGE Type C retimer TX Compliance Mode [Setup+0x9b3 q=0xf93] Enabled (raw=1) -> Disabled (raw=0) | Advanced › Platform Settings › TCSS Platform Setting › Type C retimer TX Compliance Mode
+EVENT 2026-12-25 19:31 | srep=False  | flow=collector_launched BioToolLauncher v2.1-auto | state=True 原始变量已读取（目录格式无 PAK CRC） | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=1 changes=3
+  CHANGE ConfigTDP Level1 Power Limit 1 [CpuSetup+0x65 q=0x17d] 60000（60.000 W） -> 55000（55.000 W） | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › Power Limit 1
+  CHANGE ConfigTDP Level1 Turbo Activation Ratio [CpuSetup+0x6e q=0x180] 0 -> 26 | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › ConfigTDP Turbo Activation Ratio
+  CHANGE ConfigTDP Level2 Turbo Activation Ratio [CpuSetup+0x78 q=0x184] 0 -> 33 | Advanced › Power & Performance › CPU - Power Management Control › Config TDP Configurations › ConfigTDP Turbo Activation Ratio
+EVENT 2026-12-25 19:54 | srep=True 0.1.4c | flow=collector_launched BioToolLauncher v2.3-auto | state=True 原始变量已读取（目录格式无 PAK CRC） | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=0 changes=0
+EVENT 2026-12-25 21:08 | srep=True 0.1.4c | flow=collector_launched BioToolLauncher v3.0-auto | state=True PAK CRC32 通过 · 20 条载荷 | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=0 changes=0
+EVENT 2026-12-25 21:21 | srep=True 0.1.4c | flow=collector_launched BioToolLauncher v3.1-auto | state=True PAK CRC32 通过 · 20 条载荷 | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=0 changes=0
+EVENT 2026-12-25 21:36 | srep=True 0.1.4c | flow=collector_launched BioToolLauncher v3.1-auto | state=True PAK CRC32 通过 · 20 条载荷 | vars=18/22 fields=4117 fieldmap=72 | baseline=False rawVars=0 changes=0
+  SAMPLE unlock=SREP 0.1.4c 内存补丁已应用 · Patched ×1 @ 0x2D5DC · 仅当次启动有效 launch=自动回采已触发 · 只读采集器 BIOSAUTO/BIOSSTATE.EFI 加载成功 match=HWBOOT_KIT.json 输入 SHA-256 精确匹配 · HookeG_BIOS_P02-02W-0S3_1.15.exe
+OFFICIAL_COMPARE compared=72 missing=0 raw_mismatch=0 label_mismatch=0 display_mismatch=0
+REIMPORT added=0 skipped=9 total_events=9 total_changes=27
+EXPECTED ConfigTDP Level1 Power Limit 1 old=60000 new=55000 present=True
+FIELD_MAP hits_expected_72=True

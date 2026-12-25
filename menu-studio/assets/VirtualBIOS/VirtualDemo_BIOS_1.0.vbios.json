@@ -1,0 +1,2914 @@
+{
+  "schema": "biosmenu-catalog/1",
+  "virtual": true,
+  "virtualNotice": "完全合成的虚拟 BIOS 演示菜单，不属于任何真实电脑；不可启动、刷写或用于改写固件。所有选择仅是本应用内的界面模拟。",
+  "tool": {
+    "name": "VirtualBIOS Menu Demo Builder",
+    "version": "1.0.1",
+    "mode": "synthetic-demo"
+  },
+  "generatedUtc": "2026-01-01T08:00:00+08:00",
+  "elapsedSeconds": 0.0,
+  "input": {
+    "name": "VirtualDemo_BIOS_1.0.vbios.json",
+    "path": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+    "size": 0,
+    "sha256": ""
+  },
+  "outputDirectory": "",
+  "catalogPath": "",
+  "pathIndexPath": "",
+  "firmware": {
+    "id": "virtual001",
+    "sha256": "SYNTHETIC-DEMO-NOT-A-FIRMWARE-HASH",
+    "sourceName": "VirtualDemo_BIOS_1.0.vbios.json",
+    "family": "Virtual H2O Demo",
+    "confidence": "synthetic",
+    "firmwareVolumes": 1,
+    "peModules": 0
+  },
+  "modulesScanned": 1,
+  "hiiModules": [
+    {
+      "name": "VirtualDemoMenu",
+      "file": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "sha256": "",
+      "language": "zh-CN (virtual)",
+      "formPackages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "formSets": 6,
+      "forms": 15
+    }
+  ],
+  "visibilityTable": {
+    "module": "VirtualDemo Visibility Table",
+    "available": true,
+    "records": [
+      {
+        "guid": "D3A00001-1A2B-4C3D-8E4F-000000000001",
+        "flag": 1,
+        "order": 0,
+        "fileOffset": "0x100"
+      },
+      {
+        "guid": "D3A00002-1A2B-4C3D-8E4F-000000000002",
+        "flag": 1,
+        "order": 1,
+        "fileOffset": "0x114"
+      },
+      {
+        "guid": "D3A00003-1A2B-4C3D-8E4F-000000000003",
+        "flag": 1,
+        "order": 2,
+        "fileOffset": "0x128"
+      },
+      {
+        "guid": "D3A00004-1A2B-4C3D-8E4F-000000000004",
+        "flag": 1,
+        "order": 3,
+        "fileOffset": "0x13C"
+      },
+      {
+        "guid": "D3A00005-1A2B-4C3D-8E4F-000000000005",
+        "flag": 1,
+        "order": 4,
+        "fileOffset": "0x150"
+      },
+      {
+        "guid": "D3A0FFFF-1A2B-4C3D-8E4F-0000000000FF",
+        "flag": 0,
+        "order": 5,
+        "fileOffset": "0x164"
+      }
+    ]
+  },
+  "formSets": [
+    {
+      "guid": "D3A00001-1A2B-4C3D-8E4F-000000000001",
+      "title": "主页",
+      "help": "",
+      "forms": [
+        {
+          "formId": "0x1",
+          "title": "主页",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "虚拟设备信息 · 仅用于界面演示",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Text",
+              "prompt": "设备型号",
+              "help": "合成的演示机型，不对应任何真实电脑。",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "VirtualBook 14 DEMO"
+            },
+            {
+              "kind": "Text",
+              "prompt": "BIOS 版本",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "VirtualBIOS 1.00.00-demo"
+            },
+            {
+              "kind": "Text",
+              "prompt": "EC 版本",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "DEMO_EC_1.00"
+            },
+            {
+              "kind": "Text",
+              "prompt": "处理器",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "VirtualCore 8P+8E · 仅演示"
+            },
+            {
+              "kind": "Text",
+              "prompt": "内存",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "16 GiB Virtual Memory"
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "系统日期与时间",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Date",
+              "prompt": "系统日期",
+              "help": "演示用日期字段，不会写入 RTC。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1001",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x40",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Time",
+              "prompt": "系统时间",
+              "help": "演示用时间字段，不会写入 RTC。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1002",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x44",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "显示与启动",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "高分辨率 GOP 设置界面",
+              "help": "虚拟主机的界面演示开关；不调用任何真实显卡。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1003",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x48",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "主页"
+          ],
+          "submenuCount": 0,
+          "questionCount": 3,
+          "visibleItemCount": 11
+        }
+      ],
+      "varStores": [
+        {
+          "guid": "D3A0CAFE-0000-4000-8000-000000000001",
+          "id": "0x1",
+          "size": 512,
+          "name": "VirtualSetupData",
+          "efi": true
+        }
+      ],
+      "rootFormId": "0x1",
+      "stats": {
+        "forms": 1,
+        "reachableForms": 1,
+        "itemsByKind": {
+          "Subtitle": 3,
+          "Text": 5,
+          "Date": 1,
+          "Time": 1,
+          "CheckBox": 1
+        },
+        "questions": 3,
+        "options": 0,
+        "conditionalItems": 0,
+        "submenus": 0
+      },
+      "moduleName": "VirtualDemoMenu",
+      "moduleFile": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "moduleSha256": "",
+      "ifrTextPath": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "ifrFormPackage": 0,
+      "ifrStringPackage": 0,
+      "ifrLanguage": "zh-CN (virtual)",
+      "role": "setup",
+      "visibilityKnown": true,
+      "visibleByDefault": true,
+      "hiddenByFirmwareTable": false,
+      "browserFlag": 1,
+      "browserOrder": 0,
+      "firmwareId": "virtual001"
+    },
+    {
+      "guid": "D3A00002-1A2B-4C3D-8E4F-000000000002",
+      "title": "高级",
+      "help": "",
+      "forms": [
+        {
+          "formId": "0x100",
+          "title": "高级",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "固件与虚拟化",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "虚拟化技术 (VT-x)",
+              "help": "启用或禁用处理器虚拟化扩展（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1101",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x10",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "VT-d 重映射",
+              "help": "启用或禁用 Directed I/O 重映射（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1102",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x11",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "固件 BIOS Guard",
+              "help": "演示用固件保护开关。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1103",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x12",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "子菜单 · 点击进入查看更深层路径",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Ref",
+              "prompt": "处理器配置",
+              "help": "线程、核心、睿频与 C-State 演示选项。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x110",
+              "targetFound": true,
+              "targetTitle": "处理器配置"
+            },
+            {
+              "kind": "Ref",
+              "prompt": "电源与性能",
+              "help": "性能模式、功耗墙与 EC 策略演示。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x120",
+              "targetFound": true,
+              "targetTitle": "电源与性能"
+            },
+            {
+              "kind": "Ref",
+              "prompt": "图形与显示",
+              "help": "虚拟显示输出与共享显存演示。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x130",
+              "targetFound": true,
+              "targetTitle": "图形与显示"
+            },
+            {
+              "kind": "Ref",
+              "prompt": "存储配置",
+              "help": "虚拟 SATA/NVMe 与启动顺序演示。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x140",
+              "targetFound": true,
+              "targetTitle": "存储配置"
+            },
+            {
+              "kind": "Ref",
+              "prompt": "工程调试菜单",
+              "help": "仅在特定固件条件满足时显示；当前只是虚拟结构范例。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "SuppressIf",
+                  "expression": [
+                    "EqIdVal QuestionId: 0x11FF, Value: 0x0"
+                  ]
+                }
+              ],
+              "targetFormId": "0x1F0",
+              "targetFound": true,
+              "targetTitle": "工程调试菜单"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "高级"
+          ],
+          "submenuCount": 5,
+          "questionCount": 3,
+          "visibleItemCount": 9
+        },
+        {
+          "formId": "0x110",
+          "title": "处理器配置",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "处理器拓扑",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "Hyper-Threading",
+              "help": "每个物理核心启用两个逻辑线程（演示）。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "GrayOutIf",
+                  "expression": [
+                    "EqIdVal QuestionId: 0x1101, Value: 0x0"
+                  ]
+                }
+              ],
+              "questionId": "0x1110",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x20",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "活动性能核数量",
+              "help": "启用的 Performance-core 数量。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1111",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x21",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 1,
+              "max": 6,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 6,
+              "defaultLabel": "6",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "活动能效核数量",
+              "help": "启用的 Efficient-core 数量。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1112",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x22",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 1,
+              "max": 8,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 8,
+              "defaultLabel": "8",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "性能与节能",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "Turbo Mode",
+              "help": "启用处理器动态加速（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1113",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x24",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "Intel Virtual Speed Shift",
+              "help": "启用硬件控制的性能状态（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1114",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x25",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "C states",
+              "help": "启用处理器空闲 C 状态（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1115",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x26",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "Energy Efficient Turbo",
+              "help": "比默认睿频更积极节能的演示策略。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1116",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x27",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "Boot performance mode",
+              "help": "早期启动性能模式编号（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1117",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x28",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 0,
+              "max": 3,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 0,
+              "defaultLabel": "0",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "高级",
+            "处理器配置"
+          ],
+          "submenuCount": 0,
+          "questionCount": 8,
+          "visibleItemCount": 10
+        },
+        {
+          "formId": "0x120",
+          "title": "电源与性能",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "平台性能策略",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "平台性能模式",
+              "help": "演示的整机性能档位。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1200",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x30",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Power Saver",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Balanced",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "Performance",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Extreme Demo",
+                  "value": 3,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Balanced",
+              "optionCount": 4,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "EC Turbo Control",
+              "help": "启用演示的 EC 联动睿频策略。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1201",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x31",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "Power Limit 1 (W)",
+              "help": "PL1 持续功耗限制，单位 W（演示）。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "GrayOutIf",
+                  "expression": [
+                    "EqIdVal QuestionId: 0x1201, Value: 0x0"
+                  ]
+                }
+              ],
+              "questionId": "0x1202",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x32",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 5,
+              "max": 65,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 45,
+              "defaultLabel": "45",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "Power Limit 2 (W)",
+              "help": "PL2 短时睿频功耗限制，单位 W（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1203",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x33",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 5,
+              "max": 80,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 65,
+              "defaultLabel": "65",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "PL1 Time Window (s)",
+              "help": "PL1 平均功耗计算窗口，单位秒（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1204",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x34",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 1,
+              "max": 64,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 28,
+              "defaultLabel": "28",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "PL4 (W)",
+              "help": "瞬态保护限制的演示值。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1205",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x35",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 5,
+              "max": 100,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 90,
+              "defaultLabel": "90",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "条件显示示例",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "双散热模式风扇曲线",
+              "help": "仅在启用 EC 联动策略时可配置（演示）。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "SuppressIf",
+                  "expression": [
+                    "EqIdVal QuestionId: 0x1201, Value: 0x0"
+                  ]
+                }
+              ],
+              "questionId": "0x1206",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x36",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "静音",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "均衡",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "性能",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "均衡",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "自定义风扇表",
+              "help": "禁用自动风扇，允许编辑曲线（演示）。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "DisableIf",
+                  "expression": [
+                    "True"
+                  ]
+                }
+              ],
+              "questionId": "0x1207",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x37",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 0,
+              "defaultLabel": "Disabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "高级",
+            "电源与性能"
+          ],
+          "submenuCount": 0,
+          "questionCount": 8,
+          "visibleItemCount": 9
+        },
+        {
+          "formId": "0x130",
+          "title": "图形与显示",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "显示输出",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "UEFI GOP 输出",
+              "help": "启用高分辨率图形输出协议（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1300",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x50",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "共享显存 (MiB)",
+              "help": "演示的 DVMT 预分配大小。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1301",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x51",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 64,
+              "max": 4096,
+              "step": 64,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 512,
+              "defaultLabel": "512",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "2x 字形缩放",
+              "help": "在虚拟高分画面中使用双倍字形。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1302",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x52",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "显示输出优先级",
+              "help": "选择虚拟显示设备的优先顺序。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1303",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x53",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "内置屏幕",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "外接显示",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "自动",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "内置屏幕",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Text",
+              "prompt": "虚拟图形设备",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "Virtual GPU · Demo only"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "高级",
+            "图形与显示"
+          ],
+          "submenuCount": 0,
+          "questionCount": 4,
+          "visibleItemCount": 6
+        },
+        {
+          "formId": "0x140",
+          "title": "存储配置",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "存储控制器",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "SATA 模式",
+              "help": "选择虚拟 SATA 控制器的工作模式。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1400",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x60",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "AHCI",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "RAID Demo",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "AHCI",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "NVMe 支持",
+              "help": "启用虚拟 NVMe 控制器。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1401",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x61",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "NVMe 速度档位",
+              "help": "仅用于演示深层选项面板。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1402",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x62",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Gen3 x4",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Gen4 x4",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "Gen5 x4 Demo",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Gen4 x4",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "启动设备路径",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Ref",
+              "prompt": "启动设备顺序",
+              "help": "继续进入第三层菜单，查看虚拟存储启动项。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x150",
+              "targetFound": true,
+              "targetTitle": "启动设备顺序"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "高级",
+            "存储配置"
+          ],
+          "submenuCount": 1,
+          "questionCount": 3,
+          "visibleItemCount": 6
+        },
+        {
+          "formId": "0x150",
+          "title": "启动设备顺序",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "虚拟启动设备",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "第一启动设备",
+              "help": "选择虚拟机的首选启动介质（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1501",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x70",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "UEFI: Virtual NVMe",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "UEFI: Virtual USB",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "UEFI: Virtual Network",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Disabled",
+                  "value": 3,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "UEFI: Virtual NVMe",
+              "optionCount": 4,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "从虚拟 USB 启动",
+              "help": "允许虚拟 USB 设备作为启动项。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1502",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x71",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "从虚拟网络启动",
+              "help": "允许虚拟 PXE 网络启动。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1503",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x72",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 0,
+              "defaultLabel": "Disabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Text",
+              "prompt": "虚拟磁盘",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "Virtual NVMe 0 · 512 GiB (demo)"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "高级",
+            "存储配置",
+            "启动设备顺序"
+          ],
+          "submenuCount": 0,
+          "questionCount": 3,
+          "visibleItemCount": 5
+        },
+        {
+          "formId": "0x1F0",
+          "title": "工程调试菜单",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "工程调试（演示隐藏路径）",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "调试消息输出",
+              "help": "仅在打开条件项的演示分支中出现。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1F01",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x78",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "Disabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "调试日志级别",
+              "help": "0=关闭，7=最详细（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x1F02",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x79",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 0,
+              "max": 7,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 2,
+              "defaultLabel": "2",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": false,
+          "pathFormIds": [
+            "0x1F0"
+          ],
+          "pathTitles": [
+            "工程调试菜单"
+          ],
+          "submenuCount": 0,
+          "questionCount": 2,
+          "visibleItemCount": 3
+        }
+      ],
+      "varStores": [
+        {
+          "guid": "D3A0CAFE-0000-4000-8000-000000000001",
+          "id": "0x1",
+          "size": 512,
+          "name": "VirtualSetupData",
+          "efi": true
+        }
+      ],
+      "rootFormId": "0x100",
+      "stats": {
+        "forms": 7,
+        "reachableForms": 6,
+        "itemsByKind": {
+          "Subtitle": 11,
+          "OneOf": 15,
+          "Ref": 6,
+          "Numeric": 9,
+          "CheckBox": 7,
+          "Text": 2
+        },
+        "questions": 31,
+        "options": 38,
+        "conditionalItems": 5,
+        "submenus": 6
+      },
+      "moduleName": "VirtualDemoMenu",
+      "moduleFile": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "moduleSha256": "",
+      "ifrTextPath": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "ifrFormPackage": 1,
+      "ifrStringPackage": 0,
+      "ifrLanguage": "zh-CN (virtual)",
+      "role": "setup",
+      "visibilityKnown": true,
+      "visibleByDefault": true,
+      "hiddenByFirmwareTable": false,
+      "browserFlag": 1,
+      "browserOrder": 1,
+      "firmwareId": "virtual001"
+    },
+    {
+      "guid": "D3A00003-1A2B-4C3D-8E4F-000000000003",
+      "title": "安全",
+      "help": "",
+      "forms": [
+        {
+          "formId": "0x200",
+          "title": "安全",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "密码与安全启动",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Action",
+              "prompt": "设置管理员密码",
+              "help": "演示按钮，不会修改或保存任何密码。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2001",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": "SetAdminPassword"
+            },
+            {
+              "kind": "Action",
+              "prompt": "设置用户密码",
+              "help": "演示按钮，不会修改或保存任何密码。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2002",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": "SetUserPassword"
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "安全启动",
+              "help": "启用 UEFI Secure Boot 策略（演示）。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2003",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x80",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "TPM 2.0",
+              "help": "启用虚拟可信平台模块。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2004",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x81",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "固件更新策略",
+              "help": "模拟允许运行的固件更新类型。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2005",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x82",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "允许所有固件",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "仅官方签名固件",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "仅已授权签名固件",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "仅官方签名固件",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "存储设备安全",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Ref",
+              "prompt": "存储设备密码",
+              "help": "查看硬盘管理员和用户密码演示项。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x210",
+              "targetFound": true,
+              "targetTitle": "存储设备密码"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "安全"
+          ],
+          "submenuCount": 1,
+          "questionCount": 5,
+          "visibleItemCount": 8
+        },
+        {
+          "formId": "0x210",
+          "title": "存储设备密码",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "虚拟 NVMe 0",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Password",
+              "prompt": "硬盘管理员密码",
+              "help": "演示密码项，不读取、不显示、不设置任何真实密码。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2101",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Password",
+              "prompt": "硬盘用户密码",
+              "help": "演示密码项，不读取、不显示、不设置任何真实密码。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x2102",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Text",
+              "prompt": "安全存储状态",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "Virtual NVMe 0 · Demo"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "安全",
+            "存储设备密码"
+          ],
+          "submenuCount": 0,
+          "questionCount": 2,
+          "visibleItemCount": 4
+        }
+      ],
+      "varStores": [
+        {
+          "guid": "D3A0CAFE-0000-4000-8000-000000000001",
+          "id": "0x1",
+          "size": 512,
+          "name": "VirtualSetupData",
+          "efi": true
+        }
+      ],
+      "rootFormId": "0x200",
+      "stats": {
+        "forms": 2,
+        "reachableForms": 2,
+        "itemsByKind": {
+          "Subtitle": 3,
+          "Action": 2,
+          "OneOf": 2,
+          "CheckBox": 1,
+          "Ref": 1,
+          "Password": 2,
+          "Text": 1
+        },
+        "questions": 7,
+        "options": 5,
+        "conditionalItems": 0,
+        "submenus": 1
+      },
+      "moduleName": "VirtualDemoMenu",
+      "moduleFile": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "moduleSha256": "",
+      "ifrTextPath": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "ifrFormPackage": 2,
+      "ifrStringPackage": 0,
+      "ifrLanguage": "zh-CN (virtual)",
+      "role": "setup",
+      "visibilityKnown": true,
+      "visibleByDefault": true,
+      "hiddenByFirmwareTable": false,
+      "browserFlag": 1,
+      "browserOrder": 2,
+      "firmwareId": "virtual001"
+    },
+    {
+      "guid": "D3A00004-1A2B-4C3D-8E4F-000000000004",
+      "title": "启动",
+      "help": "",
+      "forms": [
+        {
+          "formId": "0x300",
+          "title": "启动",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "启动设置",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "启动类型",
+              "help": "选择虚拟固件的启动类型。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3001",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x90",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Legacy Boot Type",
+                  "value": 0,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "UEFI Boot Type",
+                  "value": 1,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "Dual Boot Type",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 1,
+              "defaultLabel": "UEFI Boot Type",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "快速启动",
+              "help": "跳过部分虚拟硬件检查以缩短启动时间。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3002",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x91",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "静音启动",
+              "help": "隐藏虚拟 POST 画面。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3003",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x92",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "启动超时 (秒)",
+              "help": "虚拟启动菜单等待时间。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3004",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x93",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 0,
+              "max": 30,
+              "step": 1,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 5,
+              "defaultLabel": "5",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "USB 启动支持",
+              "help": "允许虚拟 USB 启动。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3005",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x94",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "网络 PXE 启动",
+              "help": "启用虚拟网络启动。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "GrayOutIf",
+                  "expression": [
+                    "EqIdVal QuestionId: 0x3002, Value: 0x0"
+                  ]
+                }
+              ],
+              "questionId": "0x3006",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x95",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 0,
+              "defaultLabel": "Disabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Subtitle",
+              "prompt": "启动顺序子菜单",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Ref",
+              "prompt": "EFI 启动顺序",
+              "help": "调整虚拟 UEFI 启动设备优先级。",
+              "sourceLine": 0,
+              "conditions": [],
+              "targetFormId": "0x310",
+              "targetFound": true,
+              "targetTitle": "EFI 启动顺序"
+            },
+            {
+              "kind": "Ref",
+              "prompt": "传统启动顺序",
+              "help": "仅在兼容模式下有意义的演示设备顺序。",
+              "sourceLine": 0,
+              "conditions": [
+                {
+                  "kind": "SuppressIf",
+                  "expression": [
+                    "EqIdVal QuestionId: 0x3001, Value: 0x1"
+                  ]
+                }
+              ],
+              "targetFormId": "0x320",
+              "targetFound": true,
+              "targetTitle": "传统启动顺序"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "启动"
+          ],
+          "submenuCount": 2,
+          "questionCount": 6,
+          "visibleItemCount": 9
+        },
+        {
+          "formId": "0x310",
+          "title": "EFI 启动顺序",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "EFI 设备顺序",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "第一 EFI 设备",
+              "help": "选择首选 UEFI 启动设备。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3101",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xA0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "UEFI: Virtual NVMe",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "UEFI: Virtual USB",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "UEFI: Virtual Network",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Disabled",
+                  "value": 3,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "UEFI: Virtual NVMe",
+              "optionCount": 4,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "第二 EFI 设备",
+              "help": "选择备用 UEFI 启动设备。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3102",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xA1",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "UEFI: Virtual USB",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "UEFI: Virtual Network",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Disabled",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "UEFI: Virtual USB",
+              "optionCount": 3,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "启动",
+            "EFI 启动顺序"
+          ],
+          "submenuCount": 0,
+          "questionCount": 2,
+          "visibleItemCount": 3
+        },
+        {
+          "formId": "0x320",
+          "title": "传统启动顺序",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "传统启动设备顺序（虚拟）",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "第一传统设备",
+              "help": "选择首选 Legacy 启动设备。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3201",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xB0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Hard Drive",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "CD/DVD-ROM",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "USB",
+                  "value": 2,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Network",
+                  "value": 3,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                },
+                {
+                  "label": "Disabled",
+                  "value": 4,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "Hard Drive",
+              "optionCount": 5,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "传统 USB 启动",
+              "help": "允许传统模式枚举虚拟 USB。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x3202",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xB1",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 1,
+              "defaultLabel": "Enabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "启动",
+            "传统启动顺序"
+          ],
+          "submenuCount": 0,
+          "questionCount": 2,
+          "visibleItemCount": 3
+        }
+      ],
+      "varStores": [
+        {
+          "guid": "D3A0CAFE-0000-4000-8000-000000000001",
+          "id": "0x1",
+          "size": 512,
+          "name": "VirtualSetupData",
+          "efi": true
+        }
+      ],
+      "rootFormId": "0x300",
+      "stats": {
+        "forms": 3,
+        "reachableForms": 3,
+        "itemsByKind": {
+          "Subtitle": 4,
+          "OneOf": 4,
+          "CheckBox": 5,
+          "Numeric": 1,
+          "Ref": 2
+        },
+        "questions": 10,
+        "options": 15,
+        "conditionalItems": 2,
+        "submenus": 2
+      },
+      "moduleName": "VirtualDemoMenu",
+      "moduleFile": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "moduleSha256": "",
+      "ifrTextPath": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "ifrFormPackage": 3,
+      "ifrStringPackage": 0,
+      "ifrLanguage": "zh-CN (virtual)",
+      "role": "setup",
+      "visibilityKnown": true,
+      "visibleByDefault": true,
+      "hiddenByFirmwareTable": false,
+      "browserFlag": 1,
+      "browserOrder": 3,
+      "firmwareId": "virtual001"
+    },
+    {
+      "guid": "D3A00005-1A2B-4C3D-8E4F-000000000005",
+      "title": "退出",
+      "help": "",
+      "forms": [
+        {
+          "formId": "0x400",
+          "title": "退出",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "保存与退出 · 仅演示按钮",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "Action",
+              "prompt": "保存更改并退出",
+              "help": "模拟 BIOS 的保存退出操作；不会写入 NVRAM、磁盘或固件。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x4001",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": "SaveExit"
+            },
+            {
+              "kind": "Action",
+              "prompt": "放弃更改并退出",
+              "help": "模拟退出且不保存。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x4002",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": "DiscardExit"
+            },
+            {
+              "kind": "Action",
+              "prompt": "恢复固件默认值",
+              "help": "模拟加载 Setup 默认值，不改变任何真实设置。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x4003",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0x0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": null,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": null,
+              "defaultLabel": null,
+              "optionCount": 0,
+              "isInteractiveQuestion": false,
+              "text": "",
+              "questionConfig": "LoadDefaults"
+            },
+            {
+              "kind": "Text",
+              "prompt": "提示",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": [],
+              "text": "此虚拟 BIOS 的全部选择只影响界面内的模拟预览。"
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "退出"
+          ],
+          "submenuCount": 0,
+          "questionCount": 3,
+          "visibleItemCount": 5
+        }
+      ],
+      "varStores": [
+        {
+          "guid": "D3A0CAFE-0000-4000-8000-000000000001",
+          "id": "0x1",
+          "size": 512,
+          "name": "VirtualSetupData",
+          "efi": true
+        }
+      ],
+      "rootFormId": "0x400",
+      "stats": {
+        "forms": 1,
+        "reachableForms": 1,
+        "itemsByKind": {
+          "Subtitle": 1,
+          "Action": 3,
+          "Text": 1
+        },
+        "questions": 3,
+        "options": 0,
+        "conditionalItems": 0,
+        "submenus": 0
+      },
+      "moduleName": "VirtualDemoMenu",
+      "moduleFile": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "moduleSha256": "",
+      "ifrTextPath": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "ifrFormPackage": 4,
+      "ifrStringPackage": 0,
+      "ifrLanguage": "zh-CN (virtual)",
+      "role": "setup",
+      "visibilityKnown": true,
+      "visibleByDefault": true,
+      "hiddenByFirmwareTable": false,
+      "browserFlag": 1,
+      "browserOrder": 4,
+      "firmwareId": "virtual001"
+    },
+    {
+      "guid": "D3A0FFFF-1A2B-4C3D-8E4F-0000000000FF",
+      "title": "工程调试（隐藏）",
+      "help": "",
+      "forms": [
+        {
+          "formId": "0x500",
+          "title": "工程调试（隐藏）",
+          "sourceLine": 0,
+          "items": [
+            {
+              "kind": "Subtitle",
+              "prompt": "固件默认隐藏的 FormSet · 虚拟演示",
+              "help": "",
+              "sourceLine": 0,
+              "conditions": []
+            },
+            {
+              "kind": "OneOf",
+              "prompt": "工程调试模式",
+              "help": "用于展示隐藏/锁定页签的样式；不对应真实解锁。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x5001",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xC0",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [
+                {
+                  "label": "Disabled",
+                  "value": 0,
+                  "isDefault": true,
+                  "isManufacturingDefault": true,
+                  "conditions": []
+                },
+                {
+                  "label": "Enabled",
+                  "value": 1,
+                  "isDefault": false,
+                  "isManufacturingDefault": false,
+                  "conditions": []
+                }
+              ],
+              "defaultValue": 0,
+              "defaultLabel": "Disabled",
+              "optionCount": 2,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "CheckBox",
+              "prompt": "显示详细枚举日志",
+              "help": "演示隐藏菜单内的子项。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x5002",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xC1",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": null,
+              "max": null,
+              "step": null,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 0,
+              "defaultLabel": "Disabled",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            },
+            {
+              "kind": "Numeric",
+              "prompt": "枚举延迟 (ms)",
+              "help": "演示数值范围。",
+              "sourceLine": 0,
+              "conditions": [],
+              "questionId": "0x5003",
+              "questionFlags": "0x0",
+              "varStoreId": "0x1",
+              "varOffset": "0xC2",
+              "varStoreInfo": null,
+              "flags": "0x10",
+              "size": 8,
+              "min": 0,
+              "max": 500,
+              "step": 10,
+              "minSize": null,
+              "maxSize": null,
+              "options": [],
+              "defaultValue": 0,
+              "defaultLabel": "0",
+              "optionCount": 0,
+              "isInteractiveQuestion": true,
+              "text": "",
+              "questionConfig": ""
+            }
+          ],
+          "reachable": true,
+          "pathFormIds": null,
+          "pathTitles": [
+            "工程调试（隐藏）"
+          ],
+          "submenuCount": 0,
+          "questionCount": 3,
+          "visibleItemCount": 4
+        }
+      ],
+      "varStores": [
+        {
+          "guid": "D3A0CAFE-0000-4000-8000-000000000001",
+          "id": "0x1",
+          "size": 512,
+          "name": "VirtualSetupData",
+          "efi": true
+        }
+      ],
+      "rootFormId": "0x500",
+      "stats": {
+        "forms": 1,
+        "reachableForms": 1,
+        "itemsByKind": {
+          "Subtitle": 1,
+          "OneOf": 1,
+          "CheckBox": 1,
+          "Numeric": 1
+        },
+        "questions": 3,
+        "options": 2,
+        "conditionalItems": 0,
+        "submenus": 0
+      },
+      "moduleName": "VirtualDemoMenu",
+      "moduleFile": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "moduleSha256": "",
+      "ifrTextPath": "bundled://VirtualDemo_BIOS_1.0.vbios.json",
+      "ifrFormPackage": 5,
+      "ifrStringPackage": 0,
+      "ifrLanguage": "zh-CN (virtual)",
+      "role": "setup",
+      "visibilityKnown": true,
+      "visibleByDefault": false,
+      "hiddenByFirmwareTable": true,
+      "browserFlag": 0,
+      "browserOrder": 5,
+      "firmwareId": "virtual001"
+    }
+  ],
+  "otherFormSets": [],
+  "warnings": [
+    "虚拟 BIOS：所有标签、字段、选项及隐藏页签均为合成的演示内容。"
+  ],
+  "errors": [],
+  "stats": {
+    "formsets": 6,
+    "visibleFormSets": 5,
+    "forms": 15,
+    "questions": 57,
+    "options": 60
+  },
+  "sampleRevision": "1.0.1"
+}

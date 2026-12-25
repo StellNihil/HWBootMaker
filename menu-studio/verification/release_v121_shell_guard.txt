@@ -1,0 +1,7 @@
+BIOS Menu Studio v1.2.1 — in-app evidence viewer / no external shell launch guard
+evidence_button_label=查看日志证据
+evidence_container=ContentDialog (in-app read-only preview)
+shellservice_refs_in_MainWindow=0
+process_start_refs_in_MainWindow=0
+explorer_refs_in_MainWindow=0
+ShellService_source_present=False

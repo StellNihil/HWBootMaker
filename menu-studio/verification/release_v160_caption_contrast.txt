@@ -1,0 +1,15 @@
+BIOS Menu Studio v1.6.0 — native title-bar caption button color readback
+Source: final v1.6.0 debug diagnostic, AppWindow.TitleBar properties assigned in ConfigureWindow and read back.
+Title bar background in XAML AppTitleBar: #FF081520 (RGB 8,21,32).
+
+Applied and read back:
+normal button foreground   #FFEAF6FF (234,246,255), background transparent -> 16.80:1 against #081520
+inactive button foreground #FFB8CDDF (184,205,223), background transparent -> 11.28:1 against #081520
+hover foreground            #FFFFFFFF, hover background #FF23526D -> 8.40:1
+pressed foreground          #FFFFFFFF, pressed background #FF2F6D91 -> 5.65:1
+
+Contrast ratios use WCAG relative luminance: (L1+0.05)/(L2+0.05) for sRGB channels.
+Diagnostic line:
+TITLEBAR_CAPTION_COLORS applied=True normal=#FFEAF6FF inactive=#FFB8CDDF hover=#FFFFFFFF/#FF23526D pressed=#FFFFFFFF/#FF2F6D91 title_bg=#081520
+
+Boundary: programmatic color assignment and readback succeeded on the actual AppWindow.TitleBar. External CUA desktop capture authorization timed out, so the native non-client caption glyph rendering was not visually inspected via CUA; the app's own RenderTargetBitmap screenshots also exclude the native caption button layer. No claim of a captured native-button screenshot is made.

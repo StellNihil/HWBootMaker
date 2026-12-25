@@ -1,0 +1,37 @@
+BIOS Menu Studio — Firmware Menu Structure Browser
+Copyright (C) 2026 DeepSeek (author / design and implementation)
+Project initiator: StellNihil
+Provided test device: MateBook14s 2023 (HKFG-16)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+The complete, unmodified GNU General Public License version 3 text is
+included in COPYING in this distribution. It was obtained from:
+https://www.gnu.org/licenses/gpl-3.0.txt
+
+Third-party components and optional tool-kit components remain under
+their own licenses; see THIRD_PARTY_NOTICES.md and the licenses/ directory.
+The GPL applies to this project's original source code, not to grant a
+different license for third-party works.
+
+Additional project notice (a statement of how this project is offered,
+not an additional restriction on the rights granted by the GPL):
+
+BIOS Menu Studio is offered for free use. No payment, subscription or paid
+licence key is required to use the official build. If you obtained an
+official copy for a fee, you may have paid someone else for redistribution.
+The GPL permits charging for copies; this project simply chooses not to
+require payment for normal use.

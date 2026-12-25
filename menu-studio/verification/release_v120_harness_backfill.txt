@@ -1,0 +1,6 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe version=1.15 sha=4B527E81843E
+BACKFILL_STEP1 imported=1 first_capture=2026-12-25 19:31 baseline=True changes=0
+BACKFILL_STEP2 imported=1 skipped=0 order=2026-12-25 17:19 -> 2026-12-25 19:31 baseline=2026-12-25 17:19/True newer_changes=5 newer_previous=2026-12-25 17:19
+BACKFILL_STEP3 added=7 skipped=2 order_changes=2026-12-25 16:25:0,2026-12-25 17:19:22,2026-12-25 17:48:0,2026-12-25 17:58:2,2026-12-25 19:31:3,2026-12-25 19:54:0,2026-12-25 21:08:0,2026-12-25 21:21:0,2026-12-25 21:36:0 warnings=0
+CHECK first=True second=True d2count=True label0=True base0=True label1=True changes1=True add3=True skip3=True d3count=True sum=True insertedChanges=True
+BACKFILL_RECOMPUTE_OK=True final_events=9 final_changes=27

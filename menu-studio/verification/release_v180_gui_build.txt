@@ -1,0 +1,8 @@
+  BIOSMenuStudio.Core -> D:\workspace\HWBootMaker\menu-studio\src\BIOSMenuStudio.Core\bin\x64\Debug\net8.0\BIOSMenuStudio.Core.dll
+  BIOSMenuStudio.Gui -> D:\workspace\HWBootMaker\menu-studio\src\BIOSMenuStudio.Gui\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\BIOSMenuStudio.dll
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:08.48

@@ -1,0 +1,8 @@
+source=HookeG_BIOS_P02-02W-0S3_1.15.exe virtual=False formsets=8
+real=HookeG_BIOS_P02-02W-0S3_1.15.exe formsets=8 visible=6 hidden=2 questions=4460 options=8283
+CAPTURE 05-real-main.png 2520x1584 506573 bytes
+CAPTURE 06-real-boot.png 2520x1584 518526 bytes
+search_hit=Advanced › CPU Configuration › Hyper-Threading hidden_formset=True options=2 conditions=2 default=Enabled
+CAPTURE 07-real-search-hyper-threading.png 2520x1584 485554 bytes
+real_source_simulation_allowed=False
+DIAGNOSTICS_OK
