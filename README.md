@@ -6,6 +6,8 @@
 
 面向华为 / Insyde H2O 固件的本地工具箱：静态解析官方 BIOS 升级包 → 还原 HII/IFR 菜单 → 对照解锁与状态采集记录 → 生成可启动的 EFI / SREP 配置 → 制作工具 U 盘。
 
+**免费分享，禁止商用，请遵循 GPL 协议，共建开放的社区环境。**
+
 [![最新版本](https://img.shields.io/badge/release-V1.0__DS-2f81f7?style=flat-square)](https://github.com/StellNihil/HWBootMaker/releases/tag/V1.0_DS)
 ![平台](https://img.shields.io/badge/platform-Windows%2011%20x64-0078d4?style=flat-square)
 [![许可](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](menu-studio/COPYING)
@@ -133,6 +135,8 @@ HWBootMaker/
 ## 许可与致谢
 
 `menu-studio` 的原创源代码自 v1.10.0 起采用 **GNU GPL v3 或更新版本（GPL-3.0-or-later）**，GNU 官方未修改全文见 [COPYING](menu-studio/COPYING)，版权、发起人与免费使用声明见 [LICENSE](menu-studio/LICENSE)。此前按 MIT 发布的旧版本所授权利不追溯撤销。
+
+> **许可边界说明**：“免费分享、禁止商用”是项目发起人的社区倡议，不构成对 GPL-3.0-or-later 的修改或额外限制。GPL 本身允许商业使用，但必须遵守其相应条款；已按 GPL 发布的版本不能撤回其授权。第三方组件与画像仍按各自的许可处理。
 
 画像与第三方组件不因源码采用 GPL 而改按 GPL 授权：两枚圆形头像由**可灵（Kling）**为 DeepSeek 制作；全身立绘《大肥鱼原装》高清微调版的版权归 **BiliBili@ZipZipPipe**，详见 [画像声明](menu-studio/ARTWORK_NOTICES.md)。7-Zip、IFRExtractor、SREP 等第三方组件遵循各自的许可，完整清单与文本见 [menu-studio/THIRD_PARTY_NOTICES.md](menu-studio/THIRD_PARTY_NOTICES.md) 与 [licenses/](menu-studio/licenses/)。
 
