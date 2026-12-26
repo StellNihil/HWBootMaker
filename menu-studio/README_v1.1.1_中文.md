@@ -1,5 +1,7 @@
 # BIOS Menu Studio v1.1.1
 
+> **追加测试**：已在 2022–2026 年款的华为 / 联想官方 BIOS 更新包上实测，固件浏览解析功能可以正常使用；Intel、AMD 双平台均可解析并浏览固件结构，但尚未进行真机测试。目前真实的全功能平台测试仅在 HKFG-XX 平台确认完成。
+
 原生 WinUI 3 的 BIOS 菜单浏览器，同时能从真实升级固件生成可启动的 EFI 与 SREP 配置。
 
 ![真实1.15生成Full套件](docs/screenshots/09-generated-full-efi-config.png)
