@@ -1,6 +1,6 @@
 # HWBootMaker v1.0.0 — 华为/Insyde官方BIOS升级程序 → 自动提取表 → 生成SREP配置 → 制作启动U盘
 
-**一个约9.94 MB、无需安装 Python/7-Zip、无需安装FWAtlas的Windows x64单文件EXE：**
+**一个约9.94 MB的Windows x64单文件EXE：**
 
 ```text
 HWBootMaker.exe
